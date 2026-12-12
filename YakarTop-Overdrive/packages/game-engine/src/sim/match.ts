@@ -20,6 +20,10 @@ export interface MatchConfig {
   players: PlayerInfo[];
 }
 
+/** Girdi açlığında oyuncunun bekletileceği en uzun süre (tick) ve ek girdi işlemeye başlanacak kuyruk eşiği */
+const STARVE_HOLD_TICKS = 10;
+const CATCHUP_QUEUE = 3;
+
 export class MatchSim {
   readonly R: Rapier;
   readonly cfg: MatchConfig;
@@ -99,7 +103,7 @@ export class MatchSim {
       cds: [0, 0, 0, 0], castSlot: -1, castAim: { x: 0, y: 0, z: 0 }, castDir: { x: 0, y: 0, z: 1 }, castFired: false, pendingEffects: [],
       statuses: [], shield: 0, shieldT: 0, empower: null, passEmpower: null, counterT: 0, counterStanceT: 0, counterMod: null, staticCharge: 0,
       dashEndThrow: null, dashContact: null,
-      input: { ...emptyInput(0), yaw }, inputQueue: [], lastSeq: 0, lastInputTick: 0, history: [], lastDamagers: [], lastPasser: null,
+      input: { ...emptyInput(0), yaw }, inputQueue: [], starve: 0, stepsThisTick: 1, lastSeq: 0, lastInputTick: 0, history: [], lastDamagers: [], lastPasser: null,
       stats: emptyStats(), afkT: 0, wentAfk: false, pendingHits: [], rttTicks: 0, respawnT: 0, dodgedBalls: new Set(), roundDamage: 0,
       checkpoint: 0, parkourStart: 0, parkourTargets: 0,
     };
@@ -137,7 +141,7 @@ export class MatchSim {
     if (sb?.standIn && p.info.connected && (input.buttons !== 0 || Math.abs(input.mx) + Math.abs(input.mz) > 0.2)) { this.bots.delete(idx); p.afkT = 0; }
     p.inputQueue.push(input);
     p.inputQueue.sort((a, b) => a.seq - b.seq);
-    if (p.inputQueue.length > 8) p.inputQueue.splice(0, p.inputQueue.length - 8);
+    if (p.inputQueue.length > 20) p.inputQueue.splice(0, p.inputQueue.length - 20);
   }
 
   setRtt(idx: number, rttMs: number): void {
@@ -151,6 +155,27 @@ export class MatchSim {
     p.info.connected = connected;
     if (!connected && !this.bots.has(idx)) this.bots.set(idx, new BotBrain(this, p, 'normal', false, true));
     if (connected && this.bots.get(idx)?.standIn) { this.bots.delete(idx); p.inputQueue = []; }
+  }
+
+  /**
+   * Bu tick oyuncu için kaç girdi adımı işleneceğine karar verir ve ilkini tüketir.
+   * - Kuyruk kısa süre boşsa (ağ titremesi / TCP yeniden iletimi) oyuncu bekletilir (0 adım): sunucu, istemcinin
+   *   tahmin ettiği girdi dizisinden sapmaz; girdiler gelince kaldığı yerden işlenir.
+   * - Uzun açlıkta son girdi tekrarlanır (eski davranış).
+   * - Kuyruk birikmişse tick başına bir ek girdi işlenir (gecikme birikmesin, girdi düşürülmesin).
+   */
+  private planInputs(p: SimPlayer, playing: boolean): number {
+    const bot = this.bots.get(p.idx);
+    if (bot || p.info.isBot) { this.consumeInput(p); return 1; }
+    if (p.inputQueue.length === 0) {
+      p.starve++;
+      if (playing && p.info.connected && p.starve <= STARVE_HOLD_TICKS) return 0;
+      return 1; // önceki girdi tekrarlanır
+    }
+    p.starve = 0;
+    const n = p.inputQueue.length > CATCHUP_QUEUE ? 2 : 1;
+    this.consumeInput(p);
+    return n;
   }
 
   private consumeInput(p: SimPlayer): void {
@@ -328,7 +353,7 @@ export class MatchSim {
     if (playing) this.roundTick++;
 
     // Girdiler
-    for (const p of this.players) this.consumeInput(p);
+    for (const p of this.players) p.stepsThisTick = this.planInputs(p, playing);
 
     // Hareketli platformlar + fizik adımı (toplar, CCD)
     this.phys.updateMovers(this.tick * DT);
@@ -337,17 +362,24 @@ export class MatchSim {
     handleBallEvents(this);
 
     // Savaş girdileri (atış, yakalama, pas, yetenekler)
-    if (playing) for (const p of this.players) if (p.alive) combatPreMove(this, p);
+    if (playing) for (const p of this.players) if (p.alive && p.stepsThisTick > 0) combatPreMove(this, p);
     if (playing) updateAbilities(this);
 
     // Oyuncu hareketi (paylaşılan deterministik hareket kodu)
     const locked = !playing;
     for (const p of this.players) {
-      const mods = computeMoveMods({ statuses: p.statuses, characterId: p.char.id, charging: p.charging, action: p.ms.action, castSlot: p.castSlot, alive: p.alive }, locked && p.ms.action !== Action.Victory);
-      if (this.phase === Phase.RoundEnd || this.phase === Phase.MatchEnd) mods.locked = true;
-      const evs: MoveEvent[] = [];
-      stepMovement(p.ms, p.input, this.phys, p.collider, this.tick, mods, evs);
-      for (const e of evs) this.onMoveEvent(p, e);
+      for (let k = 0; k < p.stepsThisTick; k++) {
+        if (k > 0) {
+          // birikmiş ek girdi: aynı tick içinde ikinci adım
+          this.consumeInput(p);
+          if (playing && p.alive) combatPreMove(this, p);
+        }
+        const mods = computeMoveMods({ statuses: p.statuses, characterId: p.char.id, charging: p.charging, action: p.ms.action, castSlot: p.castSlot, alive: p.alive }, locked && p.ms.action !== Action.Victory);
+        if (this.phase === Phase.RoundEnd || this.phase === Phase.MatchEnd) mods.locked = true;
+        const evs: MoveEvent[] = [];
+        stepMovement(p.ms, p.input, this.phys, p.collider, this.tick, mods, evs);
+        for (const e of evs) this.onMoveEvent(p, e);
+      }
       p.history.push({ ...p.ms.pos });
       if (p.history.length > 150) p.history.shift();
     }

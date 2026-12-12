@@ -48,6 +48,9 @@ export interface SimPlayer {
   dashContact: { damage: number; knockback: number; status?: { type: StatusType; ticks: number; magnitude?: number }; hit: Set<number> } | null;
   input: InputFrame;
   inputQueue: InputFrame[];
+  /** Girdi kuyruğu boş kaldığı ardışık tick sayısı ve bu tick işlenecek girdi adımı (0 = kısa açlıkta beklet) */
+  starve: number;
+  stepsThisTick: number;
   lastSeq: number;
   lastInputTick: number;
   history: Vec3[];

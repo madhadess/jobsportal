@@ -17,3 +17,4 @@ __pycache__/
 tests/reports/replays/
 tests/reports/net-server.log
 renders/characters/*_preview_*.png
+dump.rdb

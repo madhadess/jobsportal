@@ -300,11 +300,13 @@ async function customRoomTest(): Promise<void> {
     const look = await guest.api.get<{ roomId: string }>(`/rooms/code/${created.code}`);
     guest.attachRoom(await guest.hub.joinMatch(look.roomId, {}), 'yuki');
     stop = runLoop([host, guest, spec]);
-    await waitFor(() => !!host.lobby && host.lobby.seats.filter((s) => s.userId).length === 2, 8000, 'iki oyuncu lobide');
+    await waitFor(() => !!host.lobby && !!guest.lobby && guest.lobby.you >= 0 && host.lobby.seats.filter((s) => s.userId).length === 2, 8000, 'iki oyuncu lobide');
     host.session!.send(MsgC.Configure, { roundsToWin: 1, roundTimeSec: 60, arenaId: 'neon_tokyo' });
     // Konuğu karşı takıma al
     const gseat = guest.lobby!.seats[guest.lobby!.you]!;
     if (gseat.team === host.lobby!.seats[host.lobby!.you]!.team) guest.session!.send(MsgC.SwitchTeam, { team: 1 - gseat.team });
+    // Takım değişikliği sunucuda işlenmeden bot eklenirse koltuk yarışı olur — önce değişikliği bekle
+    await waitFor(() => { const h = host.lobby!, g = guest.lobby!; return g.you >= 0 && h.you >= 0 && g.seats[g.you]!.team !== h.seats[h.you]!.team; }, 5000, 'konuk karşı takımda');
     host.session!.send(MsgC.AddBot, { team: 0, level: 'normal' });
     host.session!.send(MsgC.AddBot, { team: 1, level: 'hard' });
     await waitFor(() => host.lobby!.seats.filter((s) => s.isBot).length === 2 && host.lobby!.config?.roundsToWin === 1, 5000, 'bot + ayar');
