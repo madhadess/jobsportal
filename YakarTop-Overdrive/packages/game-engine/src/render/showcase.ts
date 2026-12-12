@@ -12,7 +12,8 @@ const idlePlayer = (yaw: number, x = 0): SnapPlayer => ({
   statuses: [], shield: 0, empower: 0, empowerAb: 0, ack: 0, castSlot: -1, staticCharge: 0, counterT: 0,
 });
 
-export interface ShowcaseOptions { assetBase?: string; transparent?: boolean; bloom?: boolean; preserveDrawingBuffer?: boolean; msaa?: number }
+/** portrait: platform/gökyüzü/parçacık yok, son işlem atlanır, alfa korunur (şeffaf PNG portre üretimi için). */
+export interface ShowcaseOptions { assetBase?: string; transparent?: boolean; bloom?: boolean; preserveDrawingBuffer?: boolean; msaa?: number; portrait?: boolean }
 
 /**
  * Menü sahnesi: tek (veya birden çok) karakteri sahne ışığında, döner platform üzerinde gösterir.
@@ -42,9 +43,17 @@ export class CharacterShowcase {
   w = 1; h = 1;
   /** Çoklu karakter dizilişinde aralık (m) */
   spacing = 1.25;
+  readonly portrait: boolean;
+  /** Kadraj geçersiz kılma: y = boy oranı, d = mesafe (m) */
+  frame: { y: number; d: number } | null = null;
+  /** Baş kemiğini takip eden yakın kadraj (portre): d = mesafe, dy = baştan dikey kaydırma */
+  headFrame: { d: number; dy: number } | null = null;
+  private headPos = new THREE.Vector3();
+  private headInit = false;
 
   constructor(readonly canvas: HTMLCanvasElement, opts: ShowcaseOptions = {}) {
-    this.renderer = new THREE.WebGLRenderer({ canvas, alpha: !!opts.transparent, antialias: false, preserveDrawingBuffer: opts.preserveDrawingBuffer ?? false });
+    this.portrait = !!opts.portrait;
+    this.renderer = new THREE.WebGLRenderer({ canvas, alpha: !!opts.transparent || this.portrait, antialias: this.portrait, premultipliedAlpha: !this.portrait, preserveDrawingBuffer: opts.preserveDrawingBuffer ?? false });
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
     this.renderer.shadowMap.enabled = true;
     this.renderer.shadowMap.type = THREE.PCFShadowMap;
@@ -72,10 +81,10 @@ export class CharacterShowcase {
     const ring = new THREE.Mesh(new THREE.TorusGeometry(1.36, 0.025, 8, 96), this.ringMat);
     ring.rotation.x = Math.PI / 2; ring.position.y = 0.005;
     this.stage.add(disc, ring);
-    this.scene.add(this.stage);
+    if (!this.portrait) this.scene.add(this.stage);
     this.sky = createSky({ top: '#070816', horizon: '#26144a', bottom: '#090614', sunDir: new THREE.Vector3(0.3, 0.6, -1), sunColor: '#ff7ad8', stars: 0.6, glow: '#5a2aff', glowAmt: 0.5, sunSize: 3 }, 80);
-    if (!opts.transparent) this.scene.add(this.sky);
-    else this.scene.background = null;
+    if (!opts.transparent && !this.portrait) this.scene.add(this.sky);
+    else { this.scene.background = null; this.renderer.setClearColor(0x000000, 0); }
   }
 
   /** Gösterilen karakteri değiştirir (yükleme bitince eskisi kaldırılır). */
@@ -85,6 +94,7 @@ export class CharacterShowcase {
     if (token !== this.loadToken) { views.forEach((v) => v.dispose()); return; }
     for (const v of this.views) v.dispose();
     this.views = views;
+    this.headInit = false;
     const n = views.length;
     views.forEach((v) => {
       this.scene.add(v.root);
@@ -127,9 +137,17 @@ export class CharacterShowcase {
     const v0 = this.views[0];
     const hgt = v0?.info?.height ?? 1.7;
     const n = Math.max(1, this.views.length);
-    const fr = this.focus === 'face' ? { y: hgt * 0.9, d: 1.3 } : this.focus === 'bust' ? { y: hgt * 0.75, d: 2.6 } : { y: hgt * 0.5, d: Math.max(5.4, (n * this.spacing + 0.6) / (2 * Math.tan(THREE.MathUtils.degToRad(this.camera.fov) / 2) * this.camera.aspect)) };
-    this.camera.position.set(0, fr.y + 0.15, fr.d);
-    this.camera.lookAt(0, fr.y, 0);
+    const fr = this.frame ? { y: hgt * this.frame.y, d: this.frame.d } : this.focus === 'face' ? { y: hgt * 0.9, d: 1.3 } : this.focus === 'bust' ? { y: hgt * 0.75, d: 2.6 } : { y: hgt * 0.5, d: Math.max(5.4, (n * this.spacing + 0.6) / (2 * Math.tan(THREE.MathUtils.degToRad(this.camera.fov) / 2) * this.camera.aspect)) };
+    if (this.headFrame && v0) {
+      const h = v0.headWorld(new THREE.Vector3());
+      if (!this.headInit) { this.headPos.copy(h); this.headInit = true; } else this.headPos.lerp(h, Math.min(1, dt * 6));
+      const t = this.headPos.clone().add(new THREE.Vector3(0, this.headFrame.dy, 0));
+      this.camera.position.set(t.x, t.y + 0.03, t.z + this.headFrame.d);
+      this.camera.lookAt(t);
+    } else {
+      this.camera.position.set(0, fr.y + 0.15, fr.d);
+      this.camera.lookAt(0, fr.y, 0);
+    }
     if (this.ball && v0) {
       const hand = v0.handWorld(new THREE.Vector3());
       this.ball.position.copy(hand);
@@ -137,6 +155,7 @@ export class CharacterShowcase {
     }
     this.vfx.update(dt);
     // hafif yükselen parçacıklar
+    if (this.portrait) { this.renderer.render(this.scene, this.camera); return; }
     if (Math.random() < dt * 20 && v0) this.vfx.emit(new THREE.Vector3((Math.random() - 0.5) * 2.4, 0.05, (Math.random() - 0.5) * 2.4), new THREE.Vector3(0, 0.5 + Math.random() * 0.6, 0), v0.def.palette.emissive, v0.def.palette.accent, 0.035, 2.2, Shape.Soft);
     this.post.render(this.scene, this.camera, dt);
   }

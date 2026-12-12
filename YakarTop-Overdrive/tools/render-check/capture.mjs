@@ -1,7 +1,7 @@
 // Gerçek oyun istemcisinden ekran görüntüleri + konsol hataları + render istatistikleri.
 // Kullanım:
 //   node tools/render-check/capture.mjs <url> <out-prefix> [--wait 6] [--shots 1] [--interval 2]
-//        [--size 1280x720] [--eval "js; hazır olduktan sonra sayfada çalışır"] [--each "js; her çekimden önce"]
+//        [--size 1280x720] [--eval "js; hazır olduktan sonra sayfada çalışır"] [--each "js; her çekimden önce"] [--transparent]
 // Çıktı: <out-prefix>.png (tek çekim) veya <out-prefix>_0.png, _1.png ...
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
@@ -30,7 +30,7 @@ for (let i = 0; i < shots; i++) {
   if (each) await page.evaluate(each.replaceAll('$i', String(i))).catch((e) => errors.push(`[each] ${e.message}`));
   if (each) await page.waitForTimeout(300);
   const file = shots === 1 ? `${out}.png` : `${out}_${i}.png`;
-  await page.screenshot({ path: file });
+  await page.screenshot({ path: file, omitBackground: process.argv.includes('--transparent') });
   const stats = await page.evaluate(() => window.__yt?.stats?.()).catch(() => null);
   console.log(file, JSON.stringify(stats?.render ?? null));
   if (i < shots - 1) await page.waitForTimeout(interval * 1000);

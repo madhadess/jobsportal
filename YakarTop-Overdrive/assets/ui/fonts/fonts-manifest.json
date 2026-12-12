@@ -1,0 +1,55 @@
+{
+ "license": "SIL Open Font License 1.1",
+ "files": {
+  "ChakraPetch-italic-700-latin-ext.woff2": {
+   "source": "https://fonts.gstatic.com/s/chakrapetch/v13/cIfnMapbsEk7TDLdtEz1BwkWmpLZRa_J9AIU0g.woff2",
+   "sha256": "e8f8b07a55bdab5f4ace2a80098df05151a6b3d7177507b0252f8a15c6d6db1f",
+   "bytes": 9604
+  },
+  "ChakraPetch-italic-700-latin.woff2": {
+   "source": "https://fonts.gstatic.com/s/chakrapetch/v13/cIfnMapbsEk7TDLdtEz1BwkWmpLZRa_H9AI.woff2",
+   "sha256": "b0a5a6e73cf5f8ac40dcacd3eaaac1808039ae1b0ca7b949044fd4e801f3f460",
+   "bytes": 10656
+  },
+  "ChakraPetch-normal-600-latin-ext.woff2": {
+   "source": "https://fonts.gstatic.com/s/chakrapetch/v13/cIflMapbsEk7TDLdtEz1BwkeQI51SZ_F7AY.woff2",
+   "sha256": "eb128c93678bd6b08fc3f0a7b5a44e73a6a4e374d0f449f9d26cf8ad48964d40",
+   "bytes": 9056
+  },
+  "ChakraPetch-normal-600-latin.woff2": {
+   "source": "https://fonts.gstatic.com/s/chakrapetch/v13/cIflMapbsEk7TDLdtEz1BwkeQI51R5_F.woff2",
+   "sha256": "a5888696e9eb1b4bbbecc8eb3922b8369f49d4bddb72263e033cbd17f399be76",
+   "bytes": 9968
+  },
+  "ChakraPetch-normal-700-latin-ext.woff2": {
+   "source": "https://fonts.gstatic.com/s/chakrapetch/v13/cIflMapbsEk7TDLdtEz1BwkeJI91SZ_F7AY.woff2",
+   "sha256": "3b237255d05e401601c1c566a5d65aeb1a65c65eea514e2ec0130cc9de0b5a96",
+   "bytes": 9068
+  },
+  "ChakraPetch-normal-700-latin.woff2": {
+   "source": "https://fonts.gstatic.com/s/chakrapetch/v13/cIflMapbsEk7TDLdtEz1BwkeJI91R5_F.woff2",
+   "sha256": "ce5095dc1cb200aaa939e38067a0677018d10e9f26ec38cdcf1557ac524fc775",
+   "bytes": 9900
+  },
+  "Exo2-italic-700_900-latin-ext.woff2": {
+   "source": "https://fonts.gstatic.com/s/exo2/v26/7cHov4okm5zmbtYtG-Ic5UIo.woff2",
+   "sha256": "82ff7689d48add8fd05ca7b5510deb253a58c4f644bc988ac2843cea4222659e",
+   "bytes": 30884
+  },
+  "Exo2-italic-700_900-latin.woff2": {
+   "source": "https://fonts.gstatic.com/s/exo2/v26/7cHov4okm5zmbtYtG-wc5Q.woff2",
+   "sha256": "26a4dc84a13ae17366fcd188e354530db070234c038370df9ee47f1b0d611a7a",
+   "bytes": 43048
+  },
+  "Exo2-normal-400_800-latin-ext.woff2": {
+   "source": "https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYmK-4E4Q.woff2",
+   "sha256": "a3b66800e9aa36bd8f3cc59f29024c9e063a2ac607d955dd27e149c29cac8410",
+   "bytes": 30832
+  },
+  "Exo2-normal-400_800-latin.woff2": {
+   "source": "https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYoK-4.woff2",
+   "sha256": "4a259dde317e08aa5d37e6eb684e222ae833516b2a0fccba36ee5e36224f16be",
+   "bytes": 40896
+  }
+ }
+}

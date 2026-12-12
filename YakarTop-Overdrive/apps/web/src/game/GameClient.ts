@@ -29,6 +29,10 @@ export interface GameClientOptions {
   manual?: boolean;
   fov?: number;
   shake?: number;
+  /** Oturum saati (replay: sanal saat) */
+  now?: () => number;
+  /** Görsel zaman ölçeği (replay hızı; 0 = duraklatılmış) */
+  timeScale?: () => number;
 }
 
 /**
@@ -51,11 +55,17 @@ export class GameClient {
     const src: InputSource = opts.input ?? this.input!;
     this.renderer = new GameRenderer(canvas, { quality: opts.quality, cinematic: opts.cinematic, overlay, preserveDrawingBuffer: opts.preserveDrawingBuffer, camera: { fov: opts.fov ?? 78, shake: opts.shake ?? 1 } });
     this.renderer.onHud = (h) => this.events.emit('hud', h);
-    this.session = new GameSession(transport, src);
+    this.session = new GameSession(transport, src, opts.now);
     const ev = this.session.events;
     ev.on('welcome', (w) => void this.onWelcome(w));
     ev.on('event', (e) => { if (this.ready) this.renderer.event(e); this.events.emit('event', e); });
-    ev.on('localMove', (m) => { if (this.ready && this.welcome) this.renderer.event({ t: 'move', p: this.session.you, m: m.m } as SimEvent); });
+    ev.on('localMove', (m) => {
+      // tahminle üretilen yerel hareket olayları (zıplama, atılma…): görsel + ses hemen, sunucu onayını beklemeden
+      if (!this.ready || !this.welcome) return;
+      const e = { t: 'move', p: this.session.you, m } as SimEvent;
+      this.renderer.event(e);
+      this.events.emit('event', e);
+    });
     ev.on('lobby', (l) => this.events.emit('lobby', l));
     ev.on('result', (r) => this.events.emit('result', r as ResultMsg));
     ev.on('chat', (c) => this.events.emit('chat', c));
@@ -107,7 +117,7 @@ export class GameClient {
     const now = performance.now();
     const dt = this.last ? (now - this.last) / 1000 : 1 / 60;
     this.last = now;
-    this.step(dt);
+    this.step(dt * (this.opts.timeScale?.() ?? 1));
   };
 
   setQuality(q: QualityLevel): void { this.renderer.setQuality(q); }

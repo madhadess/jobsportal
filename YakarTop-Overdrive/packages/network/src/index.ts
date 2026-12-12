@@ -7,3 +7,4 @@ export * from './session';
 export * from './api';
 export * from './hub';
 export * from './autopilot';
+export * from './replay';

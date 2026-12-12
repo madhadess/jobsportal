@@ -1,0 +1,111 @@
+{
+ "generator": "tools/asset-generation/audio/gen_music.py",
+ "tracks": {
+  "menu": {
+   "title": "Overdrive Ana Tema",
+   "bpm": 118,
+   "bars": 32,
+   "durationSec": 65.085,
+   "loop": true,
+   "loopStartSec": 8.1356,
+   "loopEndSec": 65.085,
+   "key": "61:minor",
+   "files": "music/menu"
+  },
+  "lobby": {
+   "title": "Soyunma Odası",
+   "bpm": 96,
+   "bars": 32,
+   "durationSec": 80.0,
+   "loop": true,
+   "loopStartSec": 0.0,
+   "loopEndSec": 80.0,
+   "key": "65:dorian",
+   "files": "music/lobby"
+  },
+  "neon_tokyo": {
+   "title": "Neon Yağmuru",
+   "bpm": 112,
+   "bars": 32,
+   "durationSec": 68.571,
+   "loop": true,
+   "loopStartSec": 8.5714,
+   "loopEndSec": 68.571,
+   "key": "57:minor",
+   "files": "music/neon_tokyo"
+  },
+  "sky_temple": {
+   "title": "Bulut Mabedi",
+   "bpm": 92,
+   "bars": 32,
+   "durationSec": 83.478,
+   "loop": true,
+   "loopStartSec": 10.4348,
+   "loopEndSec": 83.478,
+   "key": "62:major",
+   "files": "music/sky_temple"
+  },
+  "volcanic_core": {
+   "title": "Döküm Kalbi",
+   "bpm": 140,
+   "bars": 32,
+   "durationSec": 54.857,
+   "loop": true,
+   "loopStartSec": 6.8571,
+   "loopEndSec": 54.857,
+   "key": "52:phrygian",
+   "files": "music/volcanic_core"
+  },
+  "frozen_kingdom": {
+   "title": "Kristal Saray",
+   "bpm": 100,
+   "bars": 32,
+   "durationSec": 76.8,
+   "loop": true,
+   "loopStartSec": 9.6,
+   "loopEndSec": 76.8,
+   "key": "62:harmonic",
+   "files": "music/frozen_kingdom"
+  },
+  "overdrive_stadium": {
+   "title": "Final Gecesi",
+   "bpm": 128,
+   "bars": 32,
+   "durationSec": 60.0,
+   "loop": true,
+   "loopStartSec": 7.5,
+   "loopEndSec": 60.0,
+   "key": "66:minor",
+   "files": "music/overdrive_stadium"
+  },
+  "training": {
+   "title": "Laboratuvar Isınması",
+   "bpm": 88,
+   "bars": 32,
+   "durationSec": 87.273,
+   "loop": true,
+   "loopStartSec": 0.0,
+   "loopEndSec": 87.273,
+   "key": "53:dorian",
+   "files": "music/training"
+  }
+ },
+ "stingers": {
+  "victory": {
+   "durationSec": 6.5,
+   "files": "music/stinger_victory"
+  },
+  "defeat": {
+   "durationSec": 5.5,
+   "files": "music/stinger_defeat"
+  },
+  "round_win": {
+   "durationSec": 2.8,
+   "files": "music/stinger_round_win"
+  },
+  "round_lose": {
+   "durationSec": 2.8,
+   "files": "music/stinger_round_lose"
+  }
+ }
+}

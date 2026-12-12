@@ -24,10 +24,12 @@ export type TransportEvents = {
   pong: (p: { t: number; st: number; q: number; now: number }) => void;
   kicked: (k: { reason: string }) => void;
   closed: (code: number) => void;
+  /** Zaman çizelgesi sıfırlandı (replay'de ileri/geri sarma): tampon ve olay kuyruğu boşaltılmalı */
+  reset: () => void;
 };
 
 export interface GameTransport {
-  readonly kind: 'colyseus' | 'local';
+  readonly kind: 'colyseus' | 'local' | 'replay';
   readonly events: Emitter<TransportEvents>;
   send(type: string, msg?: unknown): void;
   sendInput(i: InputFrame): void;
@@ -38,10 +40,13 @@ export class ColyseusMatchTransport implements GameTransport {
   readonly kind = 'colyseus' as const;
   readonly events = new Emitter<TransportEvents>();
   bytesIn = 0;
+  /** Arayüz abone olmadan önce gelen son lobi/hoş geldin mesajları (bağlanır bağlanmaz gönderilirler). */
+  lastLobby: LobbyStateMsg | null = null;
+  lastWelcome: WelcomeMsg | null = null;
   constructor(public room: Room) {
-    room.onMessage(MsgS.Welcome, (m: WelcomeMsg) => this.events.emit('welcome', m));
+    room.onMessage(MsgS.Welcome, (m: WelcomeMsg) => { this.lastWelcome = m; this.events.emit('welcome', m); });
     room.onMessage(MsgS.Snapshot, (m: SnapshotMsg) => this.events.emit('snapshot', decodeSnapshot(m[0]), m[1]));
-    room.onMessage(MsgS.LobbyState, (m: LobbyStateMsg) => this.events.emit('lobby', m));
+    room.onMessage(MsgS.LobbyState, (m: LobbyStateMsg) => { this.lastLobby = m; this.events.emit('lobby', m); });
     room.onMessage(MsgS.Result, (m: unknown) => this.events.emit('result', m));
     room.onMessage(MsgS.Chat, (m: Parameters<TransportEvents['chat']>[0]) => this.events.emit('chat', m));
     room.onMessage(MsgS.Notice, (m: { level: string; text: string }) => this.events.emit('notice', m));
@@ -68,6 +73,8 @@ export interface LocalMatchOptions {
   latencyMs?: number;             // tek yön yapay gecikme
   jitterMs?: number;
   record?: boolean;
+  /** Replay kaydında kaç tickte bir anlık görüntü (varsayılan 2 = 30 Hz, sunucuyla aynı) */
+  recordEvery?: number;
   /** true: zaman gerçek saatle akar; false: step() elle çağrılır (fragman/test). */
   realtime?: boolean;
 }
@@ -93,7 +100,7 @@ export class LocalMatchTransport implements GameTransport {
     const o = this.opts;
     const rules = rulesFor(o.kind, o.teamSize, o.rules ?? {});
     this.sim = await MatchSim.create({ matchId: `local-${Date.now()}`, arenaId: o.arenaId, teamSize: o.teamSize, kind: o.kind, rules, seed: o.seed ?? ((Math.random() * 2 ** 31) | 0), players: o.players });
-    if (o.record) this.recorder = new ReplayRecorder(this.sim, 1);
+    if (o.record) this.recorder = new ReplayRecorder(this.sim, o.recordEvery ?? 2);
     this.sim.startMatch();
     const w: WelcomeMsg = {
       protocol: PROTOCOL_VERSION, you: o.you, matchId: this.sim.cfg.matchId, arenaId: o.arenaId, teamSize: o.teamSize, kind: o.kind, rules, tickRate: TICK_RATE,

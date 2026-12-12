@@ -1,0 +1,86 @@
+{
+ "rai": {
+  "speaker": 772,
+  "reason": "parlak/enerjik: iyi CER’li erkekler içinde en yüksek F0",
+  "f0": 146.5,
+  "centroid": 2074.0,
+  "cer_sample": 0.244
+ },
+ "kaen": {
+  "speaker": 564,
+  "reason": "sert/ateşli: orta F0, düşük CER; drive ile pürüzlendirilir",
+  "f0": 132.8,
+  "centroid": 2266.0,
+  "cer_sample": 0.216
+ },
+ "kage": {
+  "speaker": 892,
+  "reason": "serin/sakin: orta F0, parlak tını",
+  "f0": 138.7,
+  "centroid": 2677.0,
+  "cer_sample": 0.233
+ },
+ "goran": {
+  "speaker": 332,
+  "reason": "derin: düşük F0 (113.7 Hz), en anlaşılır pes ses",
+  "f0": 113.7,
+  "centroid": 2395.0,
+  "cer_sample": 0.325
+ },
+ "ren": {
+  "speaker": 700,
+  "reason": "serin/ölçülü: en düşük CER (0.171)",
+  "f0": 139.6,
+  "centroid": 2181.0,
+  "cer_sample": 0.171
+ },
+ "zen": {
+  "speaker": 724,
+  "reason": "boğuk/sakin: dar perde aralığı (IQR 17.5)",
+  "f0": 131.2,
+  "centroid": 2308.0,
+  "cer_sample": 0.215
+ },
+ "oni": {
+  "speaker": 496,
+  "reason": "sert/vahşi: koyu tını (spektral merkez 1859 Hz)",
+  "f0": 127.5,
+  "centroid": 1859.0,
+  "cer_sample": 0.328
+ },
+ "yuki": {
+  "speaker": 64,
+  "reason": "serin/zarif: kadınlar içinde en düşük CER (0.203)",
+  "f0": 246.4,
+  "centroid": 2632.0,
+  "cer_sample": 0.203
+ },
+ "akari": {
+  "speaker": 840,
+  "reason": "yumuşak/yüksek perde",
+  "f0": 259.4,
+  "centroid": 2694.0,
+  "cer_sample": 0.272
+ },
+ "sora": {
+  "speaker": 12,
+  "reason": "parlak/yüksek perde",
+  "f0": 259.4,
+  "centroid": 2436.0,
+  "cer_sample": 0.286
+ },
+ "mika": {
+  "speaker": 424,
+  "reason": "en parlak tını (spektral merkez 3728 Hz), yüksek F0",
+  "f0": 268.9,
+  "centroid": 3728.0,
+  "cer_sample": 0.301
+ },
+ "nami": {
+  "speaker": 540,
+  "reason": "yumuşak/en pes kadın sesi (180.7 Hz)",
+  "f0": 180.7,
+  "centroid": 2399.0,
+  "cer_sample": 0.265
+ }
+}

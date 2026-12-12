@@ -11,9 +11,12 @@ export function ShowcaseTest() {
     const q = new URLSearchParams(location.search);
     const chars = (q.get('chars') ?? 'rai').split(',').filter(Boolean);
     const transparent = q.get('transparent') === '1';
-    const sc = new CharacterShowcase(canvas.current!, { transparent, preserveDrawingBuffer: true, bloom: q.get('bloom') !== '0' });
+    const sc = new CharacterShowcase(canvas.current!, { transparent, preserveDrawingBuffer: true, bloom: q.get('bloom') !== '0', portrait: q.get('portrait') === '1' });
     sc.focus = (q.get('focus') ?? 'full') as 'full' | 'bust' | 'face';
     sc.yaw = sc.targetYaw = Number(q.get('yaw') ?? 0.35);
+    if (q.get('hd')) sc.headFrame = { d: Number(q.get('hd')), dy: Number(q.get('hdy') ?? -0.06) };
+    if (q.get('portrait') === '1') for (const el of [document.documentElement, document.body, document.getElementById('root')!]) el.style.background = 'transparent';
+    if (q.get('fy') && q.get('fd')) sc.frame = { y: Number(q.get('fy')), d: Number(q.get('fd')) };
     let ready = false, raf = 0, last = performance.now();
     const resize = () => sc.resize(innerWidth, innerHeight, 1);
     resize();

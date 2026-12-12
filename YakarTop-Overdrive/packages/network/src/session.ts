@@ -82,7 +82,16 @@ export class GameSession {
       ev.on('emote', (e) => this.events.emit('emote', e)),
       ev.on('kicked', (k) => this.events.emit('kicked', k)),
       ev.on('closed', (c) => this.events.emit('closed', c)),
+      ev.on('reset', () => this.resetTimeline()),
     );
+  }
+
+  /** Replay sarma: tampon, olay kuyruğu ve görüntü zamanı sıfırlanır (yeni anlık görüntüler hemen gösterilir). */
+  resetTimeline(): void {
+    this.buffer.clear();
+    this.eventQueue = [];
+    this.snapTimes = [];
+    this.renderTickSmoothed = 0;
   }
 
   private onWelcome(w: WelcomeMsg): void {

@@ -1,0 +1,2033 @@
+{
+ "method": "faster-whisper small (int8, CPU), dil zorlamalı transkripsiyon; CER = karakter düzeyi Levenshtein / referans uzunluğu",
+ "lines": {
+  "tr/rai/select_1": {
+   "text": "Şimşek çakmaya hazır!",
+   "heard": "Şimşekçuk, Mio Hazir.",
+   "cer": 0.35,
+   "grunt": false
+  },
+  "tr/rai/throw_1": {
+   "text": "Hah!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/rai/throw_2": {
+   "text": "Al bakalım!",
+   "heard": "Alba kalim",
+   "cer": 0.3,
+   "grunt": false
+  },
+  "tr/rai/charged_1": {
+   "text": "Tam yük!",
+   "heard": "Tüm Yerk.",
+   "cer": 0.429,
+   "grunt": false
+  },
+  "tr/rai/hit_1": {
+   "text": "Ugh!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/rai/hit_2": {
+   "text": "Tch!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/rai/catch_1": {
+   "text": "Yakaladım!",
+   "heard": "Kulladın.",
+   "cer": 0.556,
+   "grunt": false
+  },
+  "tr/rai/perfect_1": {
+   "text": "Çok yavaş!",
+   "heard": "Çok yavaş.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "tr/rai/ability_1": {
+   "text": "Volt!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/rai/ultimate_1": {
+   "text": "Gök gürlesin — THUNDERSTORM!",
+   "heard": "GERK DERLİSİN  THUNDERSTORM",
+   "cer": 0.2,
+   "grunt": false
+  },
+  "tr/rai/elim_1": {
+   "text": "Kapandı şalter!",
+   "heard": "Pundisyal tir.",
+   "cer": 0.571,
+   "grunt": false
+  },
+  "tr/rai/victory_1": {
+   "text": "Kimse beni durduramaz!",
+   "heard": "Kimse beni durdurmaz.",
+   "cer": 0.048,
+   "grunt": false
+  },
+  "tr/rai/defeat_1": {
+   "text": "Bir dahaki sefere...",
+   "heard": "Bir daki sefere.",
+   "cer": 0.118,
+   "grunt": false
+  },
+  "tr/rai/taunt_1": {
+   "text": "Hadi, yakala beni!",
+   "heard": "Hadi yukala beni.",
+   "cer": 0.062,
+   "grunt": false
+  },
+  "tr/kaen/select_1": {
+   "text": "Ateşimi hissedin!",
+   "heard": "Atashimi hissedin.",
+   "cer": 0.188,
+   "grunt": false
+  },
+  "tr/kaen/throw_1": {
+   "text": "Ooraa!",
+   "heard": "Ora.",
+   "cer": 0.4,
+   "grunt": false
+  },
+  "tr/kaen/throw_2": {
+   "text": "Yan!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/kaen/charged_1": {
+   "text": "Kor gibi!",
+   "heard": "Korgi Bey.",
+   "cer": 0.5,
+   "grunt": false
+  },
+  "tr/kaen/hit_1": {
+   "text": "Grr!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/kaen/hit_2": {
+   "text": "Hah, bu mu?",
+   "heard": "Ha, bombo.",
+   "cer": 0.556,
+   "grunt": false
+  },
+  "tr/kaen/catch_1": {
+   "text": "Sıcak geldi!",
+   "heard": "Sıcak el de.",
+   "cer": 0.273,
+   "grunt": false
+  },
+  "tr/kaen/perfect_1": {
+   "text": "Alevim söndürülemez!",
+   "heard": "Alevim sindrülü mez.",
+   "cer": 0.211,
+   "grunt": false
+  },
+  "tr/kaen/ability_1": {
+   "text": "Alev!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/kaen/ultimate_1": {
+   "text": "Güneş benimle — SOLAR IMPACT!",
+   "heard": "Ginesh Benimullah, Solar Impact",
+   "cer": 0.269,
+   "grunt": false
+  },
+  "tr/kaen/elim_1": {
+   "text": "Kül oldun!",
+   "heard": "Golden.",
+   "cer": 0.556,
+   "grunt": false
+  },
+  "tr/kaen/victory_1": {
+   "text": "Ateş daima kazanır!",
+   "heard": "Ateshtay makuzanir.",
+   "cer": 0.444,
+   "grunt": false
+  },
+  "tr/kaen/defeat_1": {
+   "text": "Kor hâlâ yanıyor...",
+   "heard": "KOR HALAYI NİYOR.",
+   "cer": 0.333,
+   "grunt": false
+  },
+  "tr/kaen/taunt_1": {
+   "text": "Isındın mı?",
+   "heard": "senden mi?",
+   "cer": 0.4,
+   "grunt": false
+  },
+  "tr/yuki/select_1": {
+   "text": "Kar taneleri kadar zarif.",
+   "heard": "Kar Tamaliri Kadar Zerif",
+   "cer": 0.167,
+   "grunt": false
+  },
+  "tr/yuki/throw_1": {
+   "text": "Hah.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/yuki/throw_2": {
+   "text": "Don!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/yuki/charged_1": {
+   "text": "Kristalleş.",
+   "heard": "Kristallış",
+   "cer": 0.1,
+   "grunt": false
+  },
+  "tr/yuki/hit_1": {
+   "text": "Kh...",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/yuki/hit_2": {
+   "text": "Nasıl cüret edersin!",
+   "heard": "Nisilderet Eder Sin.",
+   "cer": 0.316,
+   "grunt": false
+  },
+  "tr/yuki/catch_1": {
+   "text": "Yakalandı.",
+   "heard": "Yuklandı",
+   "cer": 0.222,
+   "grunt": false
+  },
+  "tr/yuki/perfect_1": {
+   "text": "Tahmin edilebilir.",
+   "heard": "Tüm in idil bilir.",
+   "cer": 0.294,
+   "grunt": false
+  },
+  "tr/yuki/ability_1": {
+   "text": "Buz!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/yuki/ultimate_1": {
+   "text": "Her şey dursun — ABSOLUTE ZERO!",
+   "heard": "Her şey duysun.  Absolute zero.",
+   "cer": 0.036,
+   "grunt": false
+  },
+  "tr/yuki/elim_1": {
+   "text": "Sonsuza dek donuk.",
+   "heard": "Sonsuz, Dektanok.",
+   "cer": 0.294,
+   "grunt": false
+  },
+  "tr/yuki/victory_1": {
+   "text": "Taç bana yakışıyor.",
+   "heard": "Teç bana yakışıyor.",
+   "cer": 0.056,
+   "grunt": false
+  },
+  "tr/yuki/defeat_1": {
+   "text": "Bu... sadece bir çözülme.",
+   "heard": "Bölse de gibirçiz ormey.",
+   "cer": 0.619,
+   "grunt": false
+  },
+  "tr/yuki/taunt_1": {
+   "text": "Üşüdün mü?",
+   "heard": "Şudürnmür?",
+   "cer": 0.556,
+   "grunt": false
+  },
+  "tr/kage/select_1": {
+   "text": "...Gölgeler hazır.",
+   "heard": "Göküller Hizir.",
+   "cer": 0.357,
+   "grunt": false
+  },
+  "tr/kage/throw_1": {
+   "text": "Hm.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/kage/throw_2": {
+   "text": "Şşt.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/kage/charged_1": {
+   "text": "Karanlık.",
+   "heard": "Koranlık",
+   "cer": 0.125,
+   "grunt": false
+  },
+  "tr/kage/hit_1": {
+   "text": "...!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/kage/hit_2": {
+   "text": "Tsk.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/kage/catch_1": {
+   "text": "Tahmin ettim.",
+   "heard": "Tamin etim.",
+   "cer": 0.167,
+   "grunt": false
+  },
+  "tr/kage/perfect_1": {
+   "text": "Çok açık.",
+   "heard": "Çakaçık",
+   "cer": 0.25,
+   "grunt": false
+  },
+  "tr/kage/ability_1": {
+   "text": "Gölge.",
+   "heard": "Kolge.",
+   "cer": 0.4,
+   "grunt": false
+  },
+  "tr/kage/ultimate_1": {
+   "text": "Işık sönsün — ECLIPSE.",
+   "heard": "Şixin Sir, Eclipse",
+   "cer": 0.526,
+   "grunt": false
+  },
+  "tr/kage/elim_1": {
+   "text": "Gece seni yuttu.",
+   "heard": "Geydisi'ni yuturo.",
+   "cer": 0.533,
+   "grunt": false
+  },
+  "tr/kage/victory_1": {
+   "text": "Hiç burada değildim.",
+   "heard": "hiç bu redde deyildim.",
+   "cer": 0.263,
+   "grunt": false
+  },
+  "tr/kage/defeat_1": {
+   "text": "Gölgeler geri çekilir...",
+   "heard": "Göküller geri çekilir.",
+   "cer": 0.143,
+   "grunt": false
+  },
+  "tr/kage/taunt_1": {
+   "text": "Neredeyim?",
+   "heard": "Nerediyem.",
+   "cer": 0.222,
+   "grunt": false
+  },
+  "tr/akari/select_1": {
+   "text": "Işık bizimle olsun!",
+   "heard": "Şekbizimle olsun.",
+   "cer": 0.167,
+   "grunt": false
+  },
+  "tr/akari/throw_1": {
+   "text": "Hey!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/akari/throw_2": {
+   "text": "Yaa!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/akari/charged_1": {
+   "text": "Parla!",
+   "heard": "Parla",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "tr/akari/hit_1": {
+   "text": "Kyaa!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/akari/hit_2": {
+   "text": "Ah!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/akari/catch_1": {
+   "text": "Yakaladım!",
+   "heard": "Yıkaladım.",
+   "cer": 0.111,
+   "grunt": false
+  },
+  "tr/akari/perfect_1": {
+   "text": "Işık yolu gösterdi!",
+   "heard": "Çekil o gösterdi.",
+   "cer": 0.444,
+   "grunt": false
+  },
+  "tr/akari/ability_1": {
+   "text": "İyileş!",
+   "heard": "Yileş.",
+   "cer": 0.167,
+   "grunt": false
+  },
+  "tr/akari/ultimate_1": {
+   "text": "Kutsal alan — DIVINE ARENA!",
+   "heard": "Hutsal alone. Divine arena.",
+   "cer": 0.208,
+   "grunt": false
+  },
+  "tr/akari/elim_1": {
+   "text": "Üzgünüm!",
+   "heard": "Gönlüm.",
+   "cer": 0.571,
+   "grunt": false
+  },
+  "tr/akari/victory_1": {
+   "text": "Hep birlikte başardık!",
+   "heard": "Hep birlikte başardık.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "tr/akari/defeat_1": {
+   "text": "Işık yine doğacak...",
+   "heard": "Şiki. Ne dağcak.",
+   "cer": 0.412,
+   "grunt": false
+  },
+  "tr/akari/taunt_1": {
+   "text": "Pes etme!",
+   "heard": "Pes etme.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "tr/goran/select_1": {
+   "text": "Kütle hazır.",
+   "heard": "Kirli haziyer.",
+   "cer": 0.545,
+   "grunt": false
+  },
+  "tr/goran/throw_1": {
+   "text": "Hmph!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/goran/throw_2": {
+   "text": "Hoo!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/goran/charged_1": {
+   "text": "Ağırlık!",
+   "heard": "Hayır, lık.",
+   "cer": 0.429,
+   "grunt": false
+  },
+  "tr/goran/hit_1": {
+   "text": "Hn.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/goran/hit_2": {
+   "text": "Bu kadar mı?",
+   "heard": "O kadar mı?",
+   "cer": 0.182,
+   "grunt": false
+  },
+  "tr/goran/catch_1": {
+   "text": "Kalsın.",
+   "heard": "Kalsın.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "tr/goran/perfect_1": {
+   "text": "Çekim kaçınılmaz.",
+   "heard": "Çekim kaçın o.  Maz.",
+   "cer": 0.188,
+   "grunt": false
+  },
+  "tr/goran/ability_1": {
+   "text": "Çek!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/goran/ultimate_1": {
+   "text": "Her şey merkeze — BLACK CORE!",
+   "heard": "Herşey Merkeze, Black Core.",
+   "cer": 0.038,
+   "grunt": false
+  },
+  "tr/goran/elim_1": {
+   "text": "Yerine otur.",
+   "heard": "Yeri, Net Tour.",
+   "cer": 0.364,
+   "grunt": false
+  },
+  "tr/goran/victory_1": {
+   "text": "Sağlam durduk.",
+   "heard": "Salam Durduk.",
+   "cer": 0.077,
+   "grunt": false
+  },
+  "tr/goran/defeat_1": {
+   "text": "Ağır bir ders...",
+   "heard": "Ayur bir deriz.",
+   "cer": 0.308,
+   "grunt": false
+  },
+  "tr/goran/taunt_1": {
+   "text": "Gel bakalım.",
+   "heard": "Gel bakalım.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "tr/sora/select_1": {
+   "text": "Rüzgârı yakala!",
+   "heard": "Ruz, körü yukala!",
+   "cer": 0.429,
+   "grunt": false
+  },
+  "tr/sora/throw_1": {
+   "text": "Fuu!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/sora/throw_2": {
+   "text": "Uç!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/sora/charged_1": {
+   "text": "Fırtına!",
+   "heard": "Fırtınağı.",
+   "cer": 0.286,
+   "grunt": false
+  },
+  "tr/sora/hit_1": {
+   "text": "Ay!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/sora/hit_2": {
+   "text": "Hey!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/sora/catch_1": {
+   "text": "Kaptım!",
+   "heard": "Kaptım.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "tr/sora/perfect_1": {
+   "text": "Rüzgâr fısıldadı!",
+   "heard": "Rüzgar fısıldı dey.",
+   "cer": 0.312,
+   "grunt": false
+  },
+  "tr/sora/ability_1": {
+   "text": "Esinti!",
+   "heard": "Sinti.",
+   "cer": 0.167,
+   "grunt": false
+  },
+  "tr/sora/ultimate_1": {
+   "text": "Gökten iniyor — TEMPEST DIVE!",
+   "heard": "Burk'tan in yer. Tempest dive!",
+   "cer": 0.308,
+   "grunt": false
+  },
+  "tr/sora/elim_1": {
+   "text": "Uçtun gittin!",
+   "heard": "Burçun Gütüyan.",
+   "cer": 0.583,
+   "grunt": false
+  },
+  "tr/sora/victory_1": {
+   "text": "Gökyüzü benim!",
+   "heard": "Bu kez erbenim.",
+   "cer": 0.615,
+   "grunt": false
+  },
+  "tr/sora/defeat_1": {
+   "text": "Rüzgâr döner...",
+   "heard": "Rezgar Jener.",
+   "cer": 0.333,
+   "grunt": false
+  },
+  "tr/sora/taunt_1": {
+   "text": "Yukarı bak!",
+   "heard": "Yukarı bak!",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "tr/ren/select_1": {
+   "text": "Saat işliyor.",
+   "heard": "Saat-ı şuviyor.",
+   "cer": 0.333,
+   "grunt": false
+  },
+  "tr/ren/throw_1": {
+   "text": "Hah!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/ren/throw_2": {
+   "text": "Kes!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/ren/charged_1": {
+   "text": "An geldi.",
+   "heard": "An Gölde.",
+   "cer": 0.25,
+   "grunt": false
+  },
+  "tr/ren/hit_1": {
+   "text": "Nh.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/ren/hit_2": {
+   "text": "Hesapta yoktu.",
+   "heard": "Hesab Tayyak'to.",
+   "cer": 0.462,
+   "grunt": false
+  },
+  "tr/ren/catch_1": {
+   "text": "Zamanında.",
+   "heard": "Zamanında",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "tr/ren/perfect_1": {
+   "text": "Kusursuz an.",
+   "heard": "Pursersizen.",
+   "cer": 0.545,
+   "grunt": false
+  },
+  "tr/ren/ability_1": {
+   "text": "Dur!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/ren/ultimate_1": {
+   "text": "Zaman kırılsın — CHRONO BREAK!",
+   "heard": "Zaman Kirilsen, Grono Breik",
+   "cer": 0.222,
+   "grunt": false
+  },
+  "tr/ren/elim_1": {
+   "text": "Vaktin doldu.",
+   "heard": "Vaktin Toldo.",
+   "cer": 0.167,
+   "grunt": false
+  },
+  "tr/ren/victory_1": {
+   "text": "Her saniye hesaplanmıştı.",
+   "heard": "Her saniyeye hesplamıştı.",
+   "cer": 0.167,
+   "grunt": false
+  },
+  "tr/ren/defeat_1": {
+   "text": "Bir sonraki an benim.",
+   "heard": "Bir sınırki anbanim.",
+   "cer": 0.25,
+   "grunt": false
+  },
+  "tr/ren/taunt_1": {
+   "text": "Acele etme.",
+   "heard": "avalıyetme",
+   "cer": 0.4,
+   "grunt": false
+  },
+  "tr/mika/select_1": {
+   "text": "Sistemler çevrimiçi!",
+   "heard": "Sistemler çevebi şi.",
+   "cer": 0.263,
+   "grunt": false
+  },
+  "tr/mika/throw_1": {
+   "text": "Hop!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/mika/throw_2": {
+   "text": "Hesaplandı!",
+   "heard": "Esplendi",
+   "cer": 0.4,
+   "grunt": false
+  },
+  "tr/mika/charged_1": {
+   "text": "Yükleme tamam!",
+   "heard": "Yokluma tamam.",
+   "cer": 0.231,
+   "grunt": false
+  },
+  "tr/mika/hit_1": {
+   "text": "Hata!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/mika/hit_2": {
+   "text": "Ah, veri kaybı!",
+   "heard": "Ah, çok iyi.",
+   "cer": 0.615,
+   "grunt": false
+  },
+  "tr/mika/catch_1": {
+   "text": "Kayıt alındı!",
+   "heard": "Yatılın D",
+   "cer": 0.583,
+   "grunt": false
+  },
+  "tr/mika/perfect_1": {
+   "text": "Tam beklediğim gibi!",
+   "heard": "Tam bekledi, inki, de",
+   "cer": 0.368,
+   "grunt": false
+  },
+  "tr/mika/ability_1": {
+   "text": "Dağıt!",
+   "heard": "Dalit.",
+   "cer": 0.4,
+   "grunt": false
+  },
+  "tr/mika/ultimate_1": {
+   "text": "Aşırı hız modu — OVERCLOCK GRID!",
+   "heard": "Şere his maddo, overclock grid",
+   "cer": 0.31,
+   "grunt": false
+  },
+  "tr/mika/elim_1": {
+   "text": "Bağlantı kesildi!",
+   "heard": "Balinti Kesselde",
+   "cer": 0.375,
+   "grunt": false
+  },
+  "tr/mika/victory_1": {
+   "text": "Deney başarılı!",
+   "heard": "Deney Beşerli.",
+   "cer": 0.286,
+   "grunt": false
+  },
+  "tr/mika/defeat_1": {
+   "text": "Hata ayıklamam lazım...",
+   "heard": "Hattai'e klamam lazım.",
+   "cer": 0.25,
+   "grunt": false
+  },
+  "tr/mika/taunt_1": {
+   "text": "Seni taradım!",
+   "heard": "Sini taradım.",
+   "cer": 0.083,
+   "grunt": false
+  },
+  "tr/zen/select_1": {
+   "text": "Zihin sakin, el kararlı.",
+   "heard": "Zihin Sikin, Al-Karali.",
+   "cer": 0.182,
+   "grunt": false
+  },
+  "tr/zen/throw_1": {
+   "text": "Ha.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/zen/throw_2": {
+   "text": "Şimdi.",
+   "heard": "Cimdi.",
+   "cer": 0.2,
+   "grunt": false
+  },
+  "tr/zen/charged_1": {
+   "text": "Odaklan.",
+   "heard": "O da klan.",
+   "cer": 0.286,
+   "grunt": false
+  },
+  "tr/zen/hit_1": {
+   "text": "Mm.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/zen/hit_2": {
+   "text": "Güzel atış.",
+   "heard": "Huzla Tiş.",
+   "cer": 0.6,
+   "grunt": false
+  },
+  "tr/zen/catch_1": {
+   "text": "Akış.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/zen/perfect_1": {
+   "text": "Bir olduk.",
+   "heard": "Bir ol Duk.",
+   "cer": 0.111,
+   "grunt": false
+  },
+  "tr/zen/ability_1": {
+   "text": "Ki!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/zen/ultimate_1": {
+   "text": "Bin noktaya tek nefes — THOUSAND POINTS!",
+   "heard": "Ve naktiyatik mefes, 1000 points.",
+   "cer": 0.486,
+   "grunt": false
+  },
+  "tr/zen/elim_1": {
+   "text": "Huzur bul.",
+   "heard": "Huzur bull.",
+   "cer": 0.111,
+   "grunt": false
+  },
+  "tr/zen/victory_1": {
+   "text": "Denge korundu.",
+   "heard": "ve kornu alın.",
+   "cer": 0.769,
+   "grunt": false
+  },
+  "tr/zen/defeat_1": {
+   "text": "Öğrenecek çok şey var.",
+   "heard": "Ernecek çakşay var.",
+   "cer": 0.286,
+   "grunt": false
+  },
+  "tr/zen/taunt_1": {
+   "text": "Acele, yanlış hedefe götürür.",
+   "heard": "Ağzıla yemiş haddifektirir.",
+   "cer": 0.593,
+   "grunt": false
+  },
+  "tr/oni/select_1": {
+   "text": "İblis uyandı!",
+   "heard": "Eblis yandı.",
+   "cer": 0.167,
+   "grunt": false
+  },
+  "tr/oni/throw_1": {
+   "text": "Gaaah!",
+   "heard": "Tamam",
+   "cer": 0.6,
+   "grunt": false
+  },
+  "tr/oni/throw_2": {
+   "text": "Al!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/oni/charged_1": {
+   "text": "Kan kaynıyor!",
+   "heard": "Kankaniyor.",
+   "cer": 0.25,
+   "grunt": false
+  },
+  "tr/oni/hit_1": {
+   "text": "Haha! Daha!",
+   "heard": "Aha, deha.",
+   "cer": 0.222,
+   "grunt": false
+  },
+  "tr/oni/hit_2": {
+   "text": "Grah!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/oni/catch_1": {
+   "text": "Benim!",
+   "heard": "PENEM",
+   "cer": 0.4,
+   "grunt": false
+  },
+  "tr/oni/perfect_1": {
+   "text": "Zayıf!",
+   "heard": "CF",
+   "cer": 0.8,
+   "grunt": false
+  },
+  "tr/oni/ability_1": {
+   "text": "Kükre!",
+   "heard": "Kıkre.",
+   "cer": 0.2,
+   "grunt": false
+  },
+  "tr/oni/ultimate_1": {
+   "text": "Zincirler koptu — RAMPAGE!",
+   "heard": "Zinjer, Lericapto, Rampage.",
+   "cer": 0.304,
+   "grunt": false
+  },
+  "tr/oni/elim_1": {
+   "text": "Ezildin!",
+   "heard": "Edildin.",
+   "cer": 0.143,
+   "grunt": false
+  },
+  "tr/oni/victory_1": {
+   "text": "İblis doydu!",
+   "heard": "iblis.du",
+   "cer": 0.273,
+   "grunt": false
+  },
+  "tr/oni/defeat_1": {
+   "text": "Bu... bitmedi!",
+   "heard": "Bu bitmedi",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "tr/oni/taunt_1": {
+   "text": "Korkuyor musun?",
+   "heard": "Korku'ya mısın?",
+   "cer": 0.357,
+   "grunt": false
+  },
+  "tr/nami/select_1": {
+   "text": "Dalgalar benimle.",
+   "heard": "Delgalar Benimle",
+   "cer": 0.062,
+   "grunt": false
+  },
+  "tr/nami/throw_1": {
+   "text": "Hah!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/nami/throw_2": {
+   "text": "Ak!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/nami/charged_1": {
+   "text": "Gelgit!",
+   "heard": "Ta o git.",
+   "cer": 0.833,
+   "grunt": false
+  },
+  "tr/nami/hit_1": {
+   "text": "Ah!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/nami/hit_2": {
+   "text": "Islandım...",
+   "heard": "İslendim",
+   "cer": 0.375,
+   "grunt": false
+  },
+  "tr/nami/catch_1": {
+   "text": "Akıntıya kapıldı.",
+   "heard": "Kinti yok, kapılde.",
+   "cer": 0.438,
+   "grunt": false
+  },
+  "tr/nami/perfect_1": {
+   "text": "Akış benden yana.",
+   "heard": "Kiş bendeğen ya now.",
+   "cer": 0.438,
+   "grunt": false
+  },
+  "tr/nami/ability_1": {
+   "text": "Su!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "tr/nami/ultimate_1": {
+   "text": "Okyanus kükresin — TSUNAMI!",
+   "heard": "İki anız kıkırsın.  Tsunami.",
+   "cer": 0.417,
+   "grunt": false
+  },
+  "tr/nami/elim_1": {
+   "text": "Dalgalar seni aldı.",
+   "heard": "Deglar Senelde.",
+   "cer": 0.389,
+   "grunt": false
+  },
+  "tr/nami/victory_1": {
+   "text": "Gelgit döndü.",
+   "heard": "Gelgit dündür.",
+   "cer": 0.167,
+   "grunt": false
+  },
+  "tr/nami/defeat_1": {
+   "text": "Deniz sabırlıdır...",
+   "heard": "Deniz Speerlidir",
+   "cer": 0.312,
+   "grunt": false
+  },
+  "tr/nami/taunt_1": {
+   "text": "Yüzmeyi bilir misin?",
+   "heard": "Yüzmeyibiy, lir misin?",
+   "cer": 0.158,
+   "grunt": false
+  },
+  "en/rai/select_1": {
+   "text": "Ready to strike like lightning!",
+   "heard": "Ready to strike like lightning.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/rai/throw_1": {
+   "text": "Hah!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/rai/throw_2": {
+   "text": "Take this!",
+   "heard": "Take this.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/rai/charged_1": {
+   "text": "Fully charged!",
+   "heard": "fully charged.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/rai/hit_1": {
+   "text": "Ugh!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/rai/hit_2": {
+   "text": "Tch!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/rai/catch_1": {
+   "text": "Got it!",
+   "heard": "Got it.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/rai/perfect_1": {
+   "text": "Way too slow!",
+   "heard": "way too slow.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/rai/ability_1": {
+   "text": "Volt!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/rai/ultimate_1": {
+   "text": "Let the sky roar! Thunderstorm!",
+   "heard": "Let the sky roar, Thunderstorm.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/rai/elim_1": {
+   "text": "Breaker's tripped!",
+   "heard": "Breakers tripped.",
+   "cer": 0.059,
+   "grunt": false
+  },
+  "en/rai/victory_1": {
+   "text": "Nobody can stop me!",
+   "heard": "Nobody can stop me.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/rai/defeat_1": {
+   "text": "Next time...",
+   "heard": "next time.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/rai/taunt_1": {
+   "text": "Come on, catch me!",
+   "heard": "Come on, catch me.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kaen/select_1": {
+   "text": "Feel my fire!",
+   "heard": "Feel my fire.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kaen/throw_1": {
+   "text": "Ooraa!",
+   "heard": "Hoorah!",
+   "cer": 0.4,
+   "grunt": false
+  },
+  "en/kaen/throw_2": {
+   "text": "Burn!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/kaen/charged_1": {
+   "text": "White hot!",
+   "heard": "White hot.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kaen/hit_1": {
+   "text": "Grr!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/kaen/hit_2": {
+   "text": "Hah, is that it?",
+   "heard": "Ha, is that it?",
+   "cer": 0.071,
+   "grunt": false
+  },
+  "en/kaen/catch_1": {
+   "text": "That one's hot!",
+   "heard": "that one's hot.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kaen/perfect_1": {
+   "text": "My flame can't be put out!",
+   "heard": "My flame can't be put out.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kaen/ability_1": {
+   "text": "Blaze!",
+   "heard": "blaze.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kaen/ultimate_1": {
+   "text": "The sun is with me! Solar Impact!",
+   "heard": "The sun is with me. Solar impact.",
+   "cer": 0.032,
+   "grunt": false
+  },
+  "en/kaen/elim_1": {
+   "text": "You're ashes!",
+   "heard": "your ashes.",
+   "cer": 0.167,
+   "grunt": false
+  },
+  "en/kaen/victory_1": {
+   "text": "Fire always wins!",
+   "heard": "Fire always wins.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kaen/defeat_1": {
+   "text": "The embers still burn...",
+   "heard": "The embers still burn.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kaen/taunt_1": {
+   "text": "Warmed up yet?",
+   "heard": "Warmed up yet.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/yuki/select_1": {
+   "text": "Graceful as falling snow.",
+   "heard": "graceful as falling snow.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/yuki/throw_1": {
+   "text": "Hah.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/yuki/throw_2": {
+   "text": "Freeze!",
+   "heard": "Freeze.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/yuki/charged_1": {
+   "text": "Crystallize.",
+   "heard": "Crystallize.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/yuki/hit_1": {
+   "text": "Kh...",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/yuki/hit_2": {
+   "text": "How dare you!",
+   "heard": "How dare you?",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/yuki/catch_1": {
+   "text": "Caught.",
+   "heard": "caught.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/yuki/perfect_1": {
+   "text": "Predictable.",
+   "heard": "predictable.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/yuki/ability_1": {
+   "text": "Ice!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/yuki/ultimate_1": {
+   "text": "Let everything stop. Absolute Zero!",
+   "heard": "Let everything stop.  Absolute zero.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/yuki/elim_1": {
+   "text": "Frozen forever.",
+   "heard": "Frozen forever.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/yuki/victory_1": {
+   "text": "The crown suits me.",
+   "heard": "The crown suits me.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/yuki/defeat_1": {
+   "text": "This is... merely a thaw.",
+   "heard": "This is merely a thaw.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/yuki/taunt_1": {
+   "text": "Feeling cold?",
+   "heard": "Feeling cold?",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kage/select_1": {
+   "text": "...The shadows are ready.",
+   "heard": "The shadows are ready.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kage/throw_1": {
+   "text": "Hm.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/kage/throw_2": {
+   "text": "Shh.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/kage/charged_1": {
+   "text": "Darkness.",
+   "heard": "darkness.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kage/hit_1": {
+   "text": "...!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/kage/hit_2": {
+   "text": "Tsk.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/kage/catch_1": {
+   "text": "Saw it coming.",
+   "heard": "Site coming.",
+   "cer": 0.308,
+   "grunt": false
+  },
+  "en/kage/perfect_1": {
+   "text": "Too obvious.",
+   "heard": "too obvious.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kage/ability_1": {
+   "text": "Shadow.",
+   "heard": "Shadow.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kage/ultimate_1": {
+   "text": "Let the light die. Eclipse.",
+   "heard": "Let the light die. Eclipse.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kage/elim_1": {
+   "text": "The night swallowed you.",
+   "heard": "the night swallowed you.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kage/victory_1": {
+   "text": "I was never here.",
+   "heard": "I was never here.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kage/defeat_1": {
+   "text": "The shadows withdraw...",
+   "heard": "The shadows withdraw.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/kage/taunt_1": {
+   "text": "Where am I?",
+   "heard": "Where am I?",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/akari/select_1": {
+   "text": "May the light be with us!",
+   "heard": "May the light be with us.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/akari/throw_1": {
+   "text": "Hey!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/akari/throw_2": {
+   "text": "Yah!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/akari/charged_1": {
+   "text": "Shine!",
+   "heard": "Shine.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/akari/hit_1": {
+   "text": "Kyah!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/akari/hit_2": {
+   "text": "Ah!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/akari/catch_1": {
+   "text": "Got it!",
+   "heard": "Got it!",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/akari/perfect_1": {
+   "text": "The light showed the way!",
+   "heard": "The light showed the way.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/akari/ability_1": {
+   "text": "Heal!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/akari/ultimate_1": {
+   "text": "Sacred ground! Divine Arena!",
+   "heard": "Sacred Ground, Divine Arena",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/akari/elim_1": {
+   "text": "I'm sorry!",
+   "heard": "I'm sorry.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/akari/victory_1": {
+   "text": "We did it together!",
+   "heard": "We did it together.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/akari/defeat_1": {
+   "text": "The light will rise again...",
+   "heard": "The light will rise again.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/akari/taunt_1": {
+   "text": "Don't give up!",
+   "heard": "Don't give up!",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/goran/select_1": {
+   "text": "Mass is ready.",
+   "heard": "Mass is ready.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/goran/throw_1": {
+   "text": "Hmph!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/goran/throw_2": {
+   "text": "Hoo!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/goran/charged_1": {
+   "text": "Weight!",
+   "heard": "Wait.",
+   "cer": 0.5,
+   "grunt": false
+  },
+  "en/goran/hit_1": {
+   "text": "Hn.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/goran/hit_2": {
+   "text": "Is that all?",
+   "heard": "Is that all?",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/goran/catch_1": {
+   "text": "It stays.",
+   "heard": "It stays.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/goran/perfect_1": {
+   "text": "Gravity is inevitable.",
+   "heard": "Gravity is inevitable.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/goran/ability_1": {
+   "text": "Pull!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/goran/ultimate_1": {
+   "text": "Everything to the center! Black Core!",
+   "heard": "Everything to the center. Black core.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/goran/elim_1": {
+   "text": "Sit down.",
+   "heard": "Sit down.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/goran/victory_1": {
+   "text": "We stood firm.",
+   "heard": "We stood firm.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/goran/defeat_1": {
+   "text": "A heavy lesson...",
+   "heard": "A heavy lesson.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/goran/taunt_1": {
+   "text": "Come on then.",
+   "heard": "Well then.",
+   "cer": 0.5,
+   "grunt": false
+  },
+  "en/sora/select_1": {
+   "text": "Catch the wind!",
+   "heard": "Catch the wind!",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/sora/throw_1": {
+   "text": "Fuu!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/sora/throw_2": {
+   "text": "Fly!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/sora/charged_1": {
+   "text": "Storm!",
+   "heard": "Storm.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/sora/hit_1": {
+   "text": "Ow!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/sora/hit_2": {
+   "text": "Hey!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/sora/catch_1": {
+   "text": "Snatched it!",
+   "heard": "Snatched it.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/sora/perfect_1": {
+   "text": "The wind whispered to me!",
+   "heard": "The wind whispered to me.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/sora/ability_1": {
+   "text": "Breeze!",
+   "heard": "freeze.",
+   "cer": 0.167,
+   "grunt": false
+  },
+  "en/sora/ultimate_1": {
+   "text": "Coming down from the sky! Tempest Dive!",
+   "heard": "Coming down from the sky, Tempest dive.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/sora/elim_1": {
+   "text": "Blown away!",
+   "heard": "Blow it away!",
+   "cer": 0.3,
+   "grunt": false
+  },
+  "en/sora/victory_1": {
+   "text": "The sky is mine!",
+   "heard": "The sky is mine.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/sora/defeat_1": {
+   "text": "The wind will turn...",
+   "heard": "The wind will turn.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/sora/taunt_1": {
+   "text": "Look up!",
+   "heard": "Look up!",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/ren/select_1": {
+   "text": "The clock is ticking.",
+   "heard": "The clock is ticking.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/ren/throw_1": {
+   "text": "Hah!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/ren/throw_2": {
+   "text": "Cut!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/ren/charged_1": {
+   "text": "The moment has come.",
+   "heard": "The moment has come.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/ren/hit_1": {
+   "text": "Nh.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/ren/hit_2": {
+   "text": "That wasn't in the plan.",
+   "heard": "that wasn't in the plan.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/ren/catch_1": {
+   "text": "Right on time.",
+   "heard": "Right on time.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/ren/perfect_1": {
+   "text": "A flawless moment.",
+   "heard": "A flawless moment.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/ren/ability_1": {
+   "text": "Halt!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/ren/ultimate_1": {
+   "text": "Let time shatter! Chrono Break!",
+   "heard": "Let time shatter. Chrono break.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/ren/elim_1": {
+   "text": "Your time is up.",
+   "heard": "Your time is up.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/ren/victory_1": {
+   "text": "Every second was calculated.",
+   "heard": "Every second was calculated.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/ren/defeat_1": {
+   "text": "The next moment is mine.",
+   "heard": "The next moment is mine.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/ren/taunt_1": {
+   "text": "No need to rush.",
+   "heard": "No need to rush.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/mika/select_1": {
+   "text": "Systems online!",
+   "heard": "Systems Online.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/mika/throw_1": {
+   "text": "Hop!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/mika/throw_2": {
+   "text": "Calculated!",
+   "heard": "Calculated.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/mika/charged_1": {
+   "text": "Upload complete!",
+   "heard": "Upload complete.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/mika/hit_1": {
+   "text": "Error!",
+   "heard": "error.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/mika/hit_2": {
+   "text": "Ah, data loss!",
+   "heard": "a day to loss.",
+   "cer": 0.333,
+   "grunt": false
+  },
+  "en/mika/catch_1": {
+   "text": "Record saved!",
+   "heard": "Record saved.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/mika/perfect_1": {
+   "text": "Exactly as I predicted!",
+   "heard": "exactly as I predicted.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/mika/ability_1": {
+   "text": "Deploy!",
+   "heard": "Deploy.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/mika/ultimate_1": {
+   "text": "Overdrive mode! Overclock Grid!",
+   "heard": "Overdrive mode, overclock grid.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/mika/elim_1": {
+   "text": "Connection lost!",
+   "heard": "Connection lost.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/mika/victory_1": {
+   "text": "Experiment successful!",
+   "heard": "Experiment successful.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/mika/defeat_1": {
+   "text": "I need to debug...",
+   "heard": "I need to debug.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/mika/taunt_1": {
+   "text": "I've scanned you!",
+   "heard": "I've scanned you.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/zen/select_1": {
+   "text": "Calm mind, steady hand.",
+   "heard": "Calm mind, steady hand.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/zen/throw_1": {
+   "text": "Ha.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/zen/throw_2": {
+   "text": "Now.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/zen/charged_1": {
+   "text": "Focus.",
+   "heard": "Focus.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/zen/hit_1": {
+   "text": "Mm.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/zen/hit_2": {
+   "text": "Nice shot.",
+   "heard": "Nice shot.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/zen/catch_1": {
+   "text": "Flow.",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/zen/perfect_1": {
+   "text": "We became one.",
+   "heard": "We became one.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/zen/ability_1": {
+   "text": "Ki!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/zen/ultimate_1": {
+   "text": "A thousand points, one breath. Thousand Points!",
+   "heard": "A thousand points. One breath.  Thousand points.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/zen/elim_1": {
+   "text": "Find peace.",
+   "heard": "Find peace.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/zen/victory_1": {
+   "text": "Balance is kept.",
+   "heard": "balance is kept.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/zen/defeat_1": {
+   "text": "Much left to learn.",
+   "heard": "much left to learn.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/zen/taunt_1": {
+   "text": "Haste leads to the wrong target.",
+   "heard": "Haste leads to the wrong target.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/oni/select_1": {
+   "text": "The demon awakens!",
+   "heard": "The Demon Awakens",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/oni/throw_1": {
+   "text": "Gaaah!",
+   "heard": "Ah.",
+   "cer": 0.6,
+   "grunt": false
+  },
+  "en/oni/throw_2": {
+   "text": "Take it!",
+   "heard": "Take it.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/oni/charged_1": {
+   "text": "My blood is boiling!",
+   "heard": "My blood is boiling.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/oni/hit_1": {
+   "text": "Haha! More!",
+   "heard": "Haha, more.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/oni/hit_2": {
+   "text": "Grah!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/oni/catch_1": {
+   "text": "Mine!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/oni/perfect_1": {
+   "text": "Weak!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/oni/ability_1": {
+   "text": "Roar!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/oni/ultimate_1": {
+   "text": "The chains are broken! Rampage!",
+   "heard": "The chains are broken. Rampage.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/oni/elim_1": {
+   "text": "Crushed!",
+   "heard": "Crushed.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/oni/victory_1": {
+   "text": "The demon is fed!",
+   "heard": "The demon is fed.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/oni/defeat_1": {
+   "text": "This... isn't over!",
+   "heard": "This isn't over.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/oni/taunt_1": {
+   "text": "Are you scared?",
+   "heard": "Are you scared?",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/nami/select_1": {
+   "text": "The waves are with me.",
+   "heard": "The waves are with me.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/nami/throw_1": {
+   "text": "Hah!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/nami/throw_2": {
+   "text": "Flow!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/nami/charged_1": {
+   "text": "High tide!",
+   "heard": "High tide.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/nami/hit_1": {
+   "text": "Ah!",
+   "heard": "",
+   "cer": null,
+   "grunt": true
+  },
+  "en/nami/hit_2": {
+   "text": "I'm soaked...",
+   "heard": "I'm soaked.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/nami/catch_1": {
+   "text": "Caught in the current.",
+   "heard": "caught in the current.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/nami/perfect_1": {
+   "text": "The current is on my side.",
+   "heard": "The current is on my side.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/nami/ability_1": {
+   "text": "Water!",
+   "heard": "water.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/nami/ultimate_1": {
+   "text": "Let the ocean roar! Tsunami!",
+   "heard": "Let the ocean roar.  Tsunami.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/nami/elim_1": {
+   "text": "The waves took you.",
+   "heard": "the waves took you.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/nami/victory_1": {
+   "text": "The tide has turned.",
+   "heard": "The tide has turned.",
+   "cer": 0.0,
+   "grunt": false
+  },
+  "en/nami/defeat_1": {
+   "text": "The sea is patient...",
+   "heard": "The CO is patient.",
+   "cer": 0.167,
+   "grunt": false
+  },
+  "en/nami/taunt_1": {
+   "text": "Do you know how to swim?",
+   "heard": "Do you know how to swim?",
+   "cer": 0.0,
+   "grunt": false
+  }
+ },
+ "summary_tr": {
+  "lines": 125,
+  "meanCER": 0.3,
+  "medianCER": 0.286,
+  "under0.2": 0.32
+ },
+ "summary_en": {
+  "lines": 125,
+  "meanCER": 0.029,
+  "medianCER": 0.0,
+  "under0.2": 0.944
+ }
+}

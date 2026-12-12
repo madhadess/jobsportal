@@ -1,0 +1,2386 @@
+{
+ "generator": "tools/asset-generation/audio/gen_voice.py",
+ "model": "piper en_US-libritts_r-medium (MIT) / LibriTTS-R (CC BY 4.0)",
+ "packs": {
+  "tr": {
+   "rai": {
+    "speaker": 772,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/tr/rai/select_1",
+       "text": "Şimşek çakmaya hazır!",
+       "durationSec": 1.78
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/tr/rai/throw_1",
+       "text": "Hah!",
+       "durationSec": 0.42
+      },
+      {
+       "file": "voice/tr/rai/throw_2",
+       "text": "Al bakalım!",
+       "durationSec": 0.76
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/tr/rai/charged_1",
+       "text": "Tam yük!",
+       "durationSec": 0.6
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/tr/rai/hit_1",
+       "text": "Ugh!",
+       "durationSec": 0.49
+      },
+      {
+       "file": "voice/tr/rai/hit_2",
+       "text": "Tch!",
+       "durationSec": 0.69
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/tr/rai/catch_1",
+       "text": "Yakaladım!",
+       "durationSec": 0.74
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/tr/rai/perfect_1",
+       "text": "Çok yavaş!",
+       "durationSec": 1.01
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/tr/rai/ability_1",
+       "text": "Volt!",
+       "durationSec": 0.38
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/tr/rai/ultimate_1",
+       "text": "Gök gürlesin — THUNDERSTORM!",
+       "durationSec": 1.9
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/tr/rai/elim_1",
+       "text": "Kapandı şalter!",
+       "durationSec": 0.97
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/tr/rai/victory_1",
+       "text": "Kimse beni durduramaz!",
+       "durationSec": 1.49
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/tr/rai/defeat_1",
+       "text": "Bir dahaki sefere...",
+       "durationSec": 1.23
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/tr/rai/taunt_1",
+       "text": "Hadi, yakala beni!",
+       "durationSec": 1.39
+      }
+     ]
+    }
+   },
+   "kaen": {
+    "speaker": 564,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/tr/kaen/select_1",
+       "text": "Ateşimi hissedin!",
+       "durationSec": 1.06
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/tr/kaen/throw_1",
+       "text": "Ooraa!",
+       "durationSec": 0.45
+      },
+      {
+       "file": "voice/tr/kaen/throw_2",
+       "text": "Yan!",
+       "durationSec": 0.61
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/tr/kaen/charged_1",
+       "text": "Kor gibi!",
+       "durationSec": 0.76
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/tr/kaen/hit_1",
+       "text": "Grr!",
+       "durationSec": 0.57
+      },
+      {
+       "file": "voice/tr/kaen/hit_2",
+       "text": "Hah, bu mu?",
+       "durationSec": 0.7
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/tr/kaen/catch_1",
+       "text": "Sıcak geldi!",
+       "durationSec": 0.99
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/tr/kaen/perfect_1",
+       "text": "Alevim söndürülemez!",
+       "durationSec": 1.55
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/tr/kaen/ability_1",
+       "text": "Alev!",
+       "durationSec": 0.68
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/tr/kaen/ultimate_1",
+       "text": "Güneş benimle — SOLAR IMPACT!",
+       "durationSec": 1.92
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/tr/kaen/elim_1",
+       "text": "Kül oldun!",
+       "durationSec": 0.56
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/tr/kaen/victory_1",
+       "text": "Ateş daima kazanır!",
+       "durationSec": 1.43
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/tr/kaen/defeat_1",
+       "text": "Kor hâlâ yanıyor...",
+       "durationSec": 1.27
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/tr/kaen/taunt_1",
+       "text": "Isındın mı?",
+       "durationSec": 0.82
+      }
+     ]
+    }
+   },
+   "yuki": {
+    "speaker": 64,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/tr/yuki/select_1",
+       "text": "Kar taneleri kadar zarif.",
+       "durationSec": 1.9
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/tr/yuki/throw_1",
+       "text": "Hah.",
+       "durationSec": 0.3
+      },
+      {
+       "file": "voice/tr/yuki/throw_2",
+       "text": "Don!",
+       "durationSec": 0.68
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/tr/yuki/charged_1",
+       "text": "Kristalleş.",
+       "durationSec": 0.96
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/tr/yuki/hit_1",
+       "text": "Kh...",
+       "durationSec": 0.76
+      },
+      {
+       "file": "voice/tr/yuki/hit_2",
+       "text": "Nasıl cüret edersin!",
+       "durationSec": 1.6
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/tr/yuki/catch_1",
+       "text": "Yakalandı.",
+       "durationSec": 0.99
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/tr/yuki/perfect_1",
+       "text": "Tahmin edilebilir.",
+       "durationSec": 1.34
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/tr/yuki/ability_1",
+       "text": "Buz!",
+       "durationSec": 0.64
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/tr/yuki/ultimate_1",
+       "text": "Her şey dursun — ABSOLUTE ZERO!",
+       "durationSec": 2.7
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/tr/yuki/elim_1",
+       "text": "Sonsuza dek donuk.",
+       "durationSec": 1.68
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/tr/yuki/victory_1",
+       "text": "Taç bana yakışıyor.",
+       "durationSec": 1.39
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/tr/yuki/defeat_1",
+       "text": "Bu... sadece bir çözülme.",
+       "durationSec": 1.73
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/tr/yuki/taunt_1",
+       "text": "Üşüdün mü?",
+       "durationSec": 0.92
+      }
+     ]
+    }
+   },
+   "kage": {
+    "speaker": 892,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/tr/kage/select_1",
+       "text": "...Gölgeler hazır.",
+       "durationSec": 1.22
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/tr/kage/throw_1",
+       "text": "Hm.",
+       "durationSec": 0.61
+      },
+      {
+       "file": "voice/tr/kage/throw_2",
+       "text": "Şşt.",
+       "durationSec": 0.85
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/tr/kage/charged_1",
+       "text": "Karanlık.",
+       "durationSec": 0.66
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/tr/kage/hit_1",
+       "text": "...!",
+       "durationSec": 0.53
+      },
+      {
+       "file": "voice/tr/kage/hit_2",
+       "text": "Tsk.",
+       "durationSec": 0.85
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/tr/kage/catch_1",
+       "text": "Tahmin ettim.",
+       "durationSec": 0.86
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/tr/kage/perfect_1",
+       "text": "Çok açık.",
+       "durationSec": 0.86
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/tr/kage/ability_1",
+       "text": "Gölge.",
+       "durationSec": 0.65
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/tr/kage/ultimate_1",
+       "text": "Işık sönsün — ECLIPSE.",
+       "durationSec": 1.66
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/tr/kage/elim_1",
+       "text": "Gece seni yuttu.",
+       "durationSec": 1.26
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/tr/kage/victory_1",
+       "text": "Hiç burada değildim.",
+       "durationSec": 1.62
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/tr/kage/defeat_1",
+       "text": "Gölgeler geri çekilir...",
+       "durationSec": 1.68
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/tr/kage/taunt_1",
+       "text": "Neredeyim?",
+       "durationSec": 0.79
+      }
+     ]
+    }
+   },
+   "akari": {
+    "speaker": 840,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/tr/akari/select_1",
+       "text": "Işık bizimle olsun!",
+       "durationSec": 1.78
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/tr/akari/throw_1",
+       "text": "Hey!",
+       "durationSec": 0.5
+      },
+      {
+       "file": "voice/tr/akari/throw_2",
+       "text": "Yaa!",
+       "durationSec": 0.53
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/tr/akari/charged_1",
+       "text": "Parla!",
+       "durationSec": 0.68
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/tr/akari/hit_1",
+       "text": "Kyaa!",
+       "durationSec": 0.65
+      },
+      {
+       "file": "voice/tr/akari/hit_2",
+       "text": "Ah!",
+       "durationSec": 0.44
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/tr/akari/catch_1",
+       "text": "Yakaladım!",
+       "durationSec": 0.97
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/tr/akari/perfect_1",
+       "text": "Işık yolu gösterdi!",
+       "durationSec": 1.49
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/tr/akari/ability_1",
+       "text": "İyileş!",
+       "durationSec": 0.88
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/tr/akari/ultimate_1",
+       "text": "Kutsal alan — DIVINE ARENA!",
+       "durationSec": 2.29
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/tr/akari/elim_1",
+       "text": "Üzgünüm!",
+       "durationSec": 1.57
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/tr/akari/victory_1",
+       "text": "Hep birlikte başardık!",
+       "durationSec": 2.12
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/tr/akari/defeat_1",
+       "text": "Işık yine doğacak...",
+       "durationSec": 2.16
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/tr/akari/taunt_1",
+       "text": "Pes etme!",
+       "durationSec": 0.9
+      }
+     ]
+    }
+   },
+   "goran": {
+    "speaker": 332,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/tr/goran/select_1",
+       "text": "Kütle hazır.",
+       "durationSec": 0.93
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/tr/goran/throw_1",
+       "text": "Hmph!",
+       "durationSec": 0.66
+      },
+      {
+       "file": "voice/tr/goran/throw_2",
+       "text": "Hoo!",
+       "durationSec": 0.5
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/tr/goran/charged_1",
+       "text": "Ağırlık!",
+       "durationSec": 0.71
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/tr/goran/hit_1",
+       "text": "Hn.",
+       "durationSec": 0.67
+      },
+      {
+       "file": "voice/tr/goran/hit_2",
+       "text": "Bu kadar mı?",
+       "durationSec": 0.79
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/tr/goran/catch_1",
+       "text": "Kalsın.",
+       "durationSec": 0.76
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/tr/goran/perfect_1",
+       "text": "Çekim kaçınılmaz.",
+       "durationSec": 2.17
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/tr/goran/ability_1",
+       "text": "Çek!",
+       "durationSec": 0.43
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/tr/goran/ultimate_1",
+       "text": "Her şey merkeze — BLACK CORE!",
+       "durationSec": 1.8
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/tr/goran/elim_1",
+       "text": "Yerine otur.",
+       "durationSec": 1.23
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/tr/goran/victory_1",
+       "text": "Sağlam durduk.",
+       "durationSec": 1.03
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/tr/goran/defeat_1",
+       "text": "Ağır bir ders...",
+       "durationSec": 0.96
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/tr/goran/taunt_1",
+       "text": "Gel bakalım.",
+       "durationSec": 0.79
+      }
+     ]
+    }
+   },
+   "sora": {
+    "speaker": 12,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/tr/sora/select_1",
+       "text": "Rüzgârı yakala!",
+       "durationSec": 1.88
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/tr/sora/throw_1",
+       "text": "Fuu!",
+       "durationSec": 0.49
+      },
+      {
+       "file": "voice/tr/sora/throw_2",
+       "text": "Uç!",
+       "durationSec": 0.55
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/tr/sora/charged_1",
+       "text": "Fırtına!",
+       "durationSec": 0.77
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/tr/sora/hit_1",
+       "text": "Ay!",
+       "durationSec": 0.37
+      },
+      {
+       "file": "voice/tr/sora/hit_2",
+       "text": "Hey!",
+       "durationSec": 0.54
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/tr/sora/catch_1",
+       "text": "Kaptım!",
+       "durationSec": 0.48
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/tr/sora/perfect_1",
+       "text": "Rüzgâr fısıldadı!",
+       "durationSec": 1.71
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/tr/sora/ability_1",
+       "text": "Esinti!",
+       "durationSec": 0.77
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/tr/sora/ultimate_1",
+       "text": "Gökten iniyor — TEMPEST DIVE!",
+       "durationSec": 1.9
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/tr/sora/elim_1",
+       "text": "Uçtun gittin!",
+       "durationSec": 1.03
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/tr/sora/victory_1",
+       "text": "Gökyüzü benim!",
+       "durationSec": 1.39
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/tr/sora/defeat_1",
+       "text": "Rüzgâr döner...",
+       "durationSec": 1.12
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/tr/sora/taunt_1",
+       "text": "Yukarı bak!",
+       "durationSec": 0.87
+      }
+     ]
+    }
+   },
+   "ren": {
+    "speaker": 700,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/tr/ren/select_1",
+       "text": "Saat işliyor.",
+       "durationSec": 1.01
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/tr/ren/throw_1",
+       "text": "Hah!",
+       "durationSec": 0.39
+      },
+      {
+       "file": "voice/tr/ren/throw_2",
+       "text": "Kes!",
+       "durationSec": 0.61
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/tr/ren/charged_1",
+       "text": "An geldi.",
+       "durationSec": 0.82
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/tr/ren/hit_1",
+       "text": "Nh.",
+       "durationSec": 0.74
+      },
+      {
+       "file": "voice/tr/ren/hit_2",
+       "text": "Hesapta yoktu.",
+       "durationSec": 1.45
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/tr/ren/catch_1",
+       "text": "Zamanında.",
+       "durationSec": 1.07
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/tr/ren/perfect_1",
+       "text": "Kusursuz an.",
+       "durationSec": 1.13
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/tr/ren/ability_1",
+       "text": "Dur!",
+       "durationSec": 0.53
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/tr/ren/ultimate_1",
+       "text": "Zaman kırılsın — CHRONO BREAK!",
+       "durationSec": 2.55
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/tr/ren/elim_1",
+       "text": "Vaktin doldu.",
+       "durationSec": 1.11
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/tr/ren/victory_1",
+       "text": "Her saniye hesaplanmıştı.",
+       "durationSec": 2.51
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/tr/ren/defeat_1",
+       "text": "Bir sonraki an benim.",
+       "durationSec": 1.49
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/tr/ren/taunt_1",
+       "text": "Acele etme.",
+       "durationSec": 0.94
+      }
+     ]
+    }
+   },
+   "mika": {
+    "speaker": 424,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/tr/mika/select_1",
+       "text": "Sistemler çevrimiçi!",
+       "durationSec": 1.8
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/tr/mika/throw_1",
+       "text": "Hop!",
+       "durationSec": 0.45
+      },
+      {
+       "file": "voice/tr/mika/throw_2",
+       "text": "Hesaplandı!",
+       "durationSec": 0.83
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/tr/mika/charged_1",
+       "text": "Yükleme tamam!",
+       "durationSec": 1.09
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/tr/mika/hit_1",
+       "text": "Hata!",
+       "durationSec": 0.32
+      },
+      {
+       "file": "voice/tr/mika/hit_2",
+       "text": "Ah, veri kaybı!",
+       "durationSec": 1.46
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/tr/mika/catch_1",
+       "text": "Kayıt alındı!",
+       "durationSec": 0.92
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/tr/mika/perfect_1",
+       "text": "Tam beklediğim gibi!",
+       "durationSec": 1.97
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/tr/mika/ability_1",
+       "text": "Dağıt!",
+       "durationSec": 0.6
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/tr/mika/ultimate_1",
+       "text": "Aşırı hız modu — OVERCLOCK GRID!",
+       "durationSec": 2.39
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/tr/mika/elim_1",
+       "text": "Bağlantı kesildi!",
+       "durationSec": 1.25
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/tr/mika/victory_1",
+       "text": "Deney başarılı!",
+       "durationSec": 1.11
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/tr/mika/defeat_1",
+       "text": "Hata ayıklamam lazım...",
+       "durationSec": 1.54
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/tr/mika/taunt_1",
+       "text": "Seni taradım!",
+       "durationSec": 0.88
+      }
+     ]
+    }
+   },
+   "zen": {
+    "speaker": 724,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/tr/zen/select_1",
+       "text": "Zihin sakin, el kararlı.",
+       "durationSec": 2.12
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/tr/zen/throw_1",
+       "text": "Ha.",
+       "durationSec": 0.46
+      },
+      {
+       "file": "voice/tr/zen/throw_2",
+       "text": "Şimdi.",
+       "durationSec": 0.65
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/tr/zen/charged_1",
+       "text": "Odaklan.",
+       "durationSec": 0.96
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/tr/zen/hit_1",
+       "text": "Mm.",
+       "durationSec": 0.57
+      },
+      {
+       "file": "voice/tr/zen/hit_2",
+       "text": "Güzel atış.",
+       "durationSec": 1.25
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/tr/zen/catch_1",
+       "text": "Akış.",
+       "durationSec": 0.65
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/tr/zen/perfect_1",
+       "text": "Bir olduk.",
+       "durationSec": 0.88
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/tr/zen/ability_1",
+       "text": "Ki!",
+       "durationSec": 0.6
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/tr/zen/ultimate_1",
+       "text": "Bin noktaya tek nefes — THOUSAND POINTS!",
+       "durationSec": 2.43
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/tr/zen/elim_1",
+       "text": "Huzur bul.",
+       "durationSec": 1.08
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/tr/zen/victory_1",
+       "text": "Denge korundu.",
+       "durationSec": 0.95
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/tr/zen/defeat_1",
+       "text": "Öğrenecek çok şey var.",
+       "durationSec": 1.64
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/tr/zen/taunt_1",
+       "text": "Acele, yanlış hedefe götürür.",
+       "durationSec": 1.9
+      }
+     ]
+    }
+   },
+   "oni": {
+    "speaker": 496,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/tr/oni/select_1",
+       "text": "İblis uyandı!",
+       "durationSec": 1.02
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/tr/oni/throw_1",
+       "text": "Gaaah!",
+       "durationSec": 0.51
+      },
+      {
+       "file": "voice/tr/oni/throw_2",
+       "text": "Al!",
+       "durationSec": 0.44
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/tr/oni/charged_1",
+       "text": "Kan kaynıyor!",
+       "durationSec": 0.8
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/tr/oni/hit_1",
+       "text": "Haha! Daha!",
+       "durationSec": 1.02
+      },
+      {
+       "file": "voice/tr/oni/hit_2",
+       "text": "Grah!",
+       "durationSec": 0.52
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/tr/oni/catch_1",
+       "text": "Benim!",
+       "durationSec": 0.45
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/tr/oni/perfect_1",
+       "text": "Zayıf!",
+       "durationSec": 0.67
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/tr/oni/ability_1",
+       "text": "Kükre!",
+       "durationSec": 0.6
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/tr/oni/ultimate_1",
+       "text": "Zincirler koptu — RAMPAGE!",
+       "durationSec": 2.18
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/tr/oni/elim_1",
+       "text": "Ezildin!",
+       "durationSec": 0.74
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/tr/oni/victory_1",
+       "text": "İblis doydu!",
+       "durationSec": 1.01
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/tr/oni/defeat_1",
+       "text": "Bu... bitmedi!",
+       "durationSec": 0.82
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/tr/oni/taunt_1",
+       "text": "Korkuyor musun?",
+       "durationSec": 0.92
+      }
+     ]
+    }
+   },
+   "nami": {
+    "speaker": 540,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/tr/nami/select_1",
+       "text": "Dalgalar benimle.",
+       "durationSec": 1.25
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/tr/nami/throw_1",
+       "text": "Hah!",
+       "durationSec": 0.51
+      },
+      {
+       "file": "voice/tr/nami/throw_2",
+       "text": "Ak!",
+       "durationSec": 0.67
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/tr/nami/charged_1",
+       "text": "Gelgit!",
+       "durationSec": 0.67
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/tr/nami/hit_1",
+       "text": "Ah!",
+       "durationSec": 0.56
+      },
+      {
+       "file": "voice/tr/nami/hit_2",
+       "text": "Islandım...",
+       "durationSec": 0.73
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/tr/nami/catch_1",
+       "text": "Akıntıya kapıldı.",
+       "durationSec": 1.07
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/tr/nami/perfect_1",
+       "text": "Akış benden yana.",
+       "durationSec": 1.4
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/tr/nami/ability_1",
+       "text": "Su!",
+       "durationSec": 0.73
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/tr/nami/ultimate_1",
+       "text": "Okyanus kükresin — TSUNAMI!",
+       "durationSec": 1.92
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/tr/nami/elim_1",
+       "text": "Dalgalar seni aldı.",
+       "durationSec": 1.39
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/tr/nami/victory_1",
+       "text": "Gelgit döndü.",
+       "durationSec": 0.93
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/tr/nami/defeat_1",
+       "text": "Deniz sabırlıdır...",
+       "durationSec": 1.42
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/tr/nami/taunt_1",
+       "text": "Yüzmeyi bilir misin?",
+       "durationSec": 1.94
+      }
+     ]
+    }
+   }
+  },
+  "en": {
+   "rai": {
+    "speaker": 772,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/en/rai/select_1",
+       "text": "Ready to strike like lightning!",
+       "durationSec": 1.46
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/en/rai/throw_1",
+       "text": "Hah!",
+       "durationSec": 0.38
+      },
+      {
+       "file": "voice/en/rai/throw_2",
+       "text": "Take this!",
+       "durationSec": 0.74
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/en/rai/charged_1",
+       "text": "Fully charged!",
+       "durationSec": 0.97
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/en/rai/hit_1",
+       "text": "Ugh!",
+       "durationSec": 0.44
+      },
+      {
+       "file": "voice/en/rai/hit_2",
+       "text": "Tch!",
+       "durationSec": 0.57
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/en/rai/catch_1",
+       "text": "Got it!",
+       "durationSec": 0.51
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/en/rai/perfect_1",
+       "text": "Way too slow!",
+       "durationSec": 1.01
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/en/rai/ability_1",
+       "text": "Volt!",
+       "durationSec": 0.42
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/en/rai/ultimate_1",
+       "text": "Let the sky roar! Thunderstorm!",
+       "durationSec": 1.83
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/en/rai/elim_1",
+       "text": "Breaker's tripped!",
+       "durationSec": 0.86
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/en/rai/victory_1",
+       "text": "Nobody can stop me!",
+       "durationSec": 1.22
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/en/rai/defeat_1",
+       "text": "Next time...",
+       "durationSec": 0.72
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/en/rai/taunt_1",
+       "text": "Come on, catch me!",
+       "durationSec": 1.0
+      }
+     ]
+    }
+   },
+   "kaen": {
+    "speaker": 564,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/en/kaen/select_1",
+       "text": "Feel my fire!",
+       "durationSec": 0.84
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/en/kaen/throw_1",
+       "text": "Ooraa!",
+       "durationSec": 0.66
+      },
+      {
+       "file": "voice/en/kaen/throw_2",
+       "text": "Burn!",
+       "durationSec": 0.46
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/en/kaen/charged_1",
+       "text": "White hot!",
+       "durationSec": 0.66
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/en/kaen/hit_1",
+       "text": "Grr!",
+       "durationSec": 0.87
+      },
+      {
+       "file": "voice/en/kaen/hit_2",
+       "text": "Hah, is that it?",
+       "durationSec": 0.98
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/en/kaen/catch_1",
+       "text": "That one's hot!",
+       "durationSec": 0.85
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/en/kaen/perfect_1",
+       "text": "My flame can't be put out!",
+       "durationSec": 1.13
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/en/kaen/ability_1",
+       "text": "Blaze!",
+       "durationSec": 0.7
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/en/kaen/ultimate_1",
+       "text": "The sun is with me! Solar Impact!",
+       "durationSec": 2.03
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/en/kaen/elim_1",
+       "text": "You're ashes!",
+       "durationSec": 0.86
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/en/kaen/victory_1",
+       "text": "Fire always wins!",
+       "durationSec": 1.08
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/en/kaen/defeat_1",
+       "text": "The embers still burn...",
+       "durationSec": 1.12
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/en/kaen/taunt_1",
+       "text": "Warmed up yet?",
+       "durationSec": 0.76
+      }
+     ]
+    }
+   },
+   "yuki": {
+    "speaker": 64,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/en/yuki/select_1",
+       "text": "Graceful as falling snow.",
+       "durationSec": 1.6
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/en/yuki/throw_1",
+       "text": "Hah.",
+       "durationSec": 0.57
+      },
+      {
+       "file": "voice/en/yuki/throw_2",
+       "text": "Freeze!",
+       "durationSec": 0.61
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/en/yuki/charged_1",
+       "text": "Crystallize.",
+       "durationSec": 0.97
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/en/yuki/hit_1",
+       "text": "Kh...",
+       "durationSec": 0.73
+      },
+      {
+       "file": "voice/en/yuki/hit_2",
+       "text": "How dare you!",
+       "durationSec": 0.92
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/en/yuki/catch_1",
+       "text": "Caught.",
+       "durationSec": 0.48
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/en/yuki/perfect_1",
+       "text": "Predictable.",
+       "durationSec": 0.73
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/en/yuki/ability_1",
+       "text": "Ice!",
+       "durationSec": 0.63
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/en/yuki/ultimate_1",
+       "text": "Let everything stop. Absolute Zero!",
+       "durationSec": 2.83
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/en/yuki/elim_1",
+       "text": "Frozen forever.",
+       "durationSec": 1.02
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/en/yuki/victory_1",
+       "text": "The crown suits me.",
+       "durationSec": 1.13
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/en/yuki/defeat_1",
+       "text": "This is... merely a thaw.",
+       "durationSec": 1.46
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/en/yuki/taunt_1",
+       "text": "Feeling cold?",
+       "durationSec": 0.82
+      }
+     ]
+    }
+   },
+   "kage": {
+    "speaker": 892,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/en/kage/select_1",
+       "text": "...The shadows are ready.",
+       "durationSec": 1.13
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/en/kage/throw_1",
+       "text": "Hm.",
+       "durationSec": 0.31
+      },
+      {
+       "file": "voice/en/kage/throw_2",
+       "text": "Shh.",
+       "durationSec": 0.6
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/en/kage/charged_1",
+       "text": "Darkness.",
+       "durationSec": 0.64
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/en/kage/hit_1",
+       "text": "...!",
+       "durationSec": 0.38
+      },
+      {
+       "file": "voice/en/kage/hit_2",
+       "text": "Tsk.",
+       "durationSec": 0.48
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/en/kage/catch_1",
+       "text": "Saw it coming.",
+       "durationSec": 0.73
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/en/kage/perfect_1",
+       "text": "Too obvious.",
+       "durationSec": 0.75
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/en/kage/ability_1",
+       "text": "Shadow.",
+       "durationSec": 0.66
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/en/kage/ultimate_1",
+       "text": "Let the light die. Eclipse.",
+       "durationSec": 1.9
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/en/kage/elim_1",
+       "text": "The night swallowed you.",
+       "durationSec": 1.03
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/en/kage/victory_1",
+       "text": "I was never here.",
+       "durationSec": 0.9
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/en/kage/defeat_1",
+       "text": "The shadows withdraw...",
+       "durationSec": 1.23
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/en/kage/taunt_1",
+       "text": "Where am I?",
+       "durationSec": 0.79
+      }
+     ]
+    }
+   },
+   "akari": {
+    "speaker": 840,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/en/akari/select_1",
+       "text": "May the light be with us!",
+       "durationSec": 1.6
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/en/akari/throw_1",
+       "text": "Hey!",
+       "durationSec": 0.54
+      },
+      {
+       "file": "voice/en/akari/throw_2",
+       "text": "Yah!",
+       "durationSec": 0.53
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/en/akari/charged_1",
+       "text": "Shine!",
+       "durationSec": 0.68
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/en/akari/hit_1",
+       "text": "Kyah!",
+       "durationSec": 0.64
+      },
+      {
+       "file": "voice/en/akari/hit_2",
+       "text": "Ah!",
+       "durationSec": 0.56
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/en/akari/catch_1",
+       "text": "Got it!",
+       "durationSec": 0.67
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/en/akari/perfect_1",
+       "text": "The light showed the way!",
+       "durationSec": 1.36
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/en/akari/ability_1",
+       "text": "Heal!",
+       "durationSec": 0.5
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/en/akari/ultimate_1",
+       "text": "Sacred ground! Divine Arena!",
+       "durationSec": 2.34
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/en/akari/elim_1",
+       "text": "I'm sorry!",
+       "durationSec": 0.92
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/en/akari/victory_1",
+       "text": "We did it together!",
+       "durationSec": 1.18
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/en/akari/defeat_1",
+       "text": "The light will rise again...",
+       "durationSec": 1.52
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/en/akari/taunt_1",
+       "text": "Don't give up!",
+       "durationSec": 0.86
+      }
+     ]
+    }
+   },
+   "goran": {
+    "speaker": 332,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/en/goran/select_1",
+       "text": "Mass is ready.",
+       "durationSec": 0.77
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/en/goran/throw_1",
+       "text": "Hmph!",
+       "durationSec": 0.49
+      },
+      {
+       "file": "voice/en/goran/throw_2",
+       "text": "Hoo!",
+       "durationSec": 0.38
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/en/goran/charged_1",
+       "text": "Weight!",
+       "durationSec": 0.43
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/en/goran/hit_1",
+       "text": "Hn.",
+       "durationSec": 0.37
+      },
+      {
+       "file": "voice/en/goran/hit_2",
+       "text": "Is that all?",
+       "durationSec": 0.68
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/en/goran/catch_1",
+       "text": "It stays.",
+       "durationSec": 0.67
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/en/goran/perfect_1",
+       "text": "Gravity is inevitable.",
+       "durationSec": 1.2
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/en/goran/ability_1",
+       "text": "Pull!",
+       "durationSec": 0.51
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/en/goran/ultimate_1",
+       "text": "Everything to the center! Black Core!",
+       "durationSec": 1.82
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/en/goran/elim_1",
+       "text": "Sit down.",
+       "durationSec": 0.7
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/en/goran/victory_1",
+       "text": "We stood firm.",
+       "durationSec": 0.79
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/en/goran/defeat_1",
+       "text": "A heavy lesson...",
+       "durationSec": 0.8
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/en/goran/taunt_1",
+       "text": "Come on then.",
+       "durationSec": 0.54
+      }
+     ]
+    }
+   },
+   "sora": {
+    "speaker": 12,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/en/sora/select_1",
+       "text": "Catch the wind!",
+       "durationSec": 0.92
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/en/sora/throw_1",
+       "text": "Fuu!",
+       "durationSec": 0.43
+      },
+      {
+       "file": "voice/en/sora/throw_2",
+       "text": "Fly!",
+       "durationSec": 0.48
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/en/sora/charged_1",
+       "text": "Storm!",
+       "durationSec": 0.66
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/en/sora/hit_1",
+       "text": "Ow!",
+       "durationSec": 0.42
+      },
+      {
+       "file": "voice/en/sora/hit_2",
+       "text": "Hey!",
+       "durationSec": 0.54
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/en/sora/catch_1",
+       "text": "Snatched it!",
+       "durationSec": 0.63
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/en/sora/perfect_1",
+       "text": "The wind whispered to me!",
+       "durationSec": 1.05
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/en/sora/ability_1",
+       "text": "Breeze!",
+       "durationSec": 0.6
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/en/sora/ultimate_1",
+       "text": "Coming down from the sky! Tempest Dive!",
+       "durationSec": 2.26
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/en/sora/elim_1",
+       "text": "Blown away!",
+       "durationSec": 0.72
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/en/sora/victory_1",
+       "text": "The sky is mine!",
+       "durationSec": 0.93
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/en/sora/defeat_1",
+       "text": "The wind will turn...",
+       "durationSec": 0.86
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/en/sora/taunt_1",
+       "text": "Look up!",
+       "durationSec": 0.58
+      }
+     ]
+    }
+   },
+   "ren": {
+    "speaker": 700,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/en/ren/select_1",
+       "text": "The clock is ticking.",
+       "durationSec": 1.08
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/en/ren/throw_1",
+       "text": "Hah!",
+       "durationSec": 0.55
+      },
+      {
+       "file": "voice/en/ren/throw_2",
+       "text": "Cut!",
+       "durationSec": 0.45
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/en/ren/charged_1",
+       "text": "The moment has come.",
+       "durationSec": 1.23
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/en/ren/hit_1",
+       "text": "Nh.",
+       "durationSec": 0.61
+      },
+      {
+       "file": "voice/en/ren/hit_2",
+       "text": "That wasn't in the plan.",
+       "durationSec": 1.07
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/en/ren/catch_1",
+       "text": "Right on time.",
+       "durationSec": 0.88
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/en/ren/perfect_1",
+       "text": "A flawless moment.",
+       "durationSec": 1.0
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/en/ren/ability_1",
+       "text": "Halt!",
+       "durationSec": 0.51
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/en/ren/ultimate_1",
+       "text": "Let time shatter! Chrono Break!",
+       "durationSec": 2.14
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/en/ren/elim_1",
+       "text": "Your time is up.",
+       "durationSec": 0.96
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/en/ren/victory_1",
+       "text": "Every second was calculated.",
+       "durationSec": 1.49
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/en/ren/defeat_1",
+       "text": "The next moment is mine.",
+       "durationSec": 1.23
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/en/ren/taunt_1",
+       "text": "No need to rush.",
+       "durationSec": 1.23
+      }
+     ]
+    }
+   },
+   "mika": {
+    "speaker": 424,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/en/mika/select_1",
+       "text": "Systems online!",
+       "durationSec": 1.11
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/en/mika/throw_1",
+       "text": "Hop!",
+       "durationSec": 0.38
+      },
+      {
+       "file": "voice/en/mika/throw_2",
+       "text": "Calculated!",
+       "durationSec": 0.82
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/en/mika/charged_1",
+       "text": "Upload complete!",
+       "durationSec": 1.0
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/en/mika/hit_1",
+       "text": "Error!",
+       "durationSec": 0.51
+      },
+      {
+       "file": "voice/en/mika/hit_2",
+       "text": "Ah, data loss!",
+       "durationSec": 1.22
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/en/mika/catch_1",
+       "text": "Record saved!",
+       "durationSec": 0.92
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/en/mika/perfect_1",
+       "text": "Exactly as I predicted!",
+       "durationSec": 1.64
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/en/mika/ability_1",
+       "text": "Deploy!",
+       "durationSec": 0.66
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/en/mika/ultimate_1",
+       "text": "Overdrive mode! Overclock Grid!",
+       "durationSec": 2.33
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/en/mika/elim_1",
+       "text": "Connection lost!",
+       "durationSec": 0.95
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/en/mika/victory_1",
+       "text": "Experiment successful!",
+       "durationSec": 1.44
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/en/mika/defeat_1",
+       "text": "I need to debug...",
+       "durationSec": 1.14
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/en/mika/taunt_1",
+       "text": "I've scanned you!",
+       "durationSec": 0.85
+      }
+     ]
+    }
+   },
+   "zen": {
+    "speaker": 724,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/en/zen/select_1",
+       "text": "Calm mind, steady hand.",
+       "durationSec": 2.31
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/en/zen/throw_1",
+       "text": "Ha.",
+       "durationSec": 0.42
+      },
+      {
+       "file": "voice/en/zen/throw_2",
+       "text": "Now.",
+       "durationSec": 0.63
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/en/zen/charged_1",
+       "text": "Focus.",
+       "durationSec": 0.59
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/en/zen/hit_1",
+       "text": "Mm.",
+       "durationSec": 0.55
+      },
+      {
+       "file": "voice/en/zen/hit_2",
+       "text": "Nice shot.",
+       "durationSec": 0.65
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/en/zen/catch_1",
+       "text": "Flow.",
+       "durationSec": 0.45
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/en/zen/perfect_1",
+       "text": "We became one.",
+       "durationSec": 0.82
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/en/zen/ability_1",
+       "text": "Ki!",
+       "durationSec": 0.59
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/en/zen/ultimate_1",
+       "text": "A thousand points, one breath. Thousand Points!",
+       "durationSec": 2.72
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/en/zen/elim_1",
+       "text": "Find peace.",
+       "durationSec": 0.81
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/en/zen/victory_1",
+       "text": "Balance is kept.",
+       "durationSec": 1.06
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/en/zen/defeat_1",
+       "text": "Much left to learn.",
+       "durationSec": 0.96
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/en/zen/taunt_1",
+       "text": "Haste leads to the wrong target.",
+       "durationSec": 1.58
+      }
+     ]
+    }
+   },
+   "oni": {
+    "speaker": 496,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/en/oni/select_1",
+       "text": "The demon awakens!",
+       "durationSec": 1.1
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/en/oni/throw_1",
+       "text": "Gaaah!",
+       "durationSec": 0.45
+      },
+      {
+       "file": "voice/en/oni/throw_2",
+       "text": "Take it!",
+       "durationSec": 0.44
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/en/oni/charged_1",
+       "text": "My blood is boiling!",
+       "durationSec": 0.99
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/en/oni/hit_1",
+       "text": "Haha! More!",
+       "durationSec": 1.3
+      },
+      {
+       "file": "voice/en/oni/hit_2",
+       "text": "Grah!",
+       "durationSec": 0.38
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/en/oni/catch_1",
+       "text": "Mine!",
+       "durationSec": 0.46
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/en/oni/perfect_1",
+       "text": "Weak!",
+       "durationSec": 0.5
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/en/oni/ability_1",
+       "text": "Roar!",
+       "durationSec": 0.52
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/en/oni/ultimate_1",
+       "text": "The chains are broken! Rampage!",
+       "durationSec": 1.65
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/en/oni/elim_1",
+       "text": "Crushed!",
+       "durationSec": 0.5
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/en/oni/victory_1",
+       "text": "The demon is fed!",
+       "durationSec": 0.86
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/en/oni/defeat_1",
+       "text": "This... isn't over!",
+       "durationSec": 0.88
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/en/oni/taunt_1",
+       "text": "Are you scared?",
+       "durationSec": 0.79
+      }
+     ]
+    }
+   },
+   "nami": {
+    "speaker": 540,
+    "lines": {
+     "select": [
+      {
+       "file": "voice/en/nami/select_1",
+       "text": "The waves are with me.",
+       "durationSec": 1.03
+      }
+     ],
+     "throw": [
+      {
+       "file": "voice/en/nami/throw_1",
+       "text": "Hah!",
+       "durationSec": 0.57
+      },
+      {
+       "file": "voice/en/nami/throw_2",
+       "text": "Flow!",
+       "durationSec": 0.6
+      }
+     ],
+     "charged": [
+      {
+       "file": "voice/en/nami/charged_1",
+       "text": "High tide!",
+       "durationSec": 0.82
+      }
+     ],
+     "hit": [
+      {
+       "file": "voice/en/nami/hit_1",
+       "text": "Ah!",
+       "durationSec": 0.37
+      },
+      {
+       "file": "voice/en/nami/hit_2",
+       "text": "I'm soaked...",
+       "durationSec": 0.66
+      }
+     ],
+     "catch": [
+      {
+       "file": "voice/en/nami/catch_1",
+       "text": "Caught in the current.",
+       "durationSec": 0.86
+      }
+     ],
+     "perfect": [
+      {
+       "file": "voice/en/nami/perfect_1",
+       "text": "The current is on my side.",
+       "durationSec": 1.42
+      }
+     ],
+     "ability": [
+      {
+       "file": "voice/en/nami/ability_1",
+       "text": "Water!",
+       "durationSec": 0.53
+      }
+     ],
+     "ultimate": [
+      {
+       "file": "voice/en/nami/ultimate_1",
+       "text": "Let the ocean roar! Tsunami!",
+       "durationSec": 1.98
+      }
+     ],
+     "elim": [
+      {
+       "file": "voice/en/nami/elim_1",
+       "text": "The waves took you.",
+       "durationSec": 0.97
+      }
+     ],
+     "victory": [
+      {
+       "file": "voice/en/nami/victory_1",
+       "text": "The tide has turned.",
+       "durationSec": 0.97
+      }
+     ],
+     "defeat": [
+      {
+       "file": "voice/en/nami/defeat_1",
+       "text": "The sea is patient...",
+       "durationSec": 1.17
+      }
+     ],
+     "taunt": [
+      {
+       "file": "voice/en/nami/taunt_1",
+       "text": "Do you know how to swim?",
+       "durationSec": 1.18
+      }
+     ]
+    }
+   }
+  }
+ }
+}

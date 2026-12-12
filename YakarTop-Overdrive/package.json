@@ -4,7 +4,9 @@
   "private": true,
   "description": "YAKAR TOP: OVERDRIVE — özgün anime tarzı gerçek zamanlı çok oyunculu 3D yakar top oyunu",
   "packageManager": "pnpm@10.28.0",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev:web": "pnpm --filter @yt/web dev",
     "dev:server": "pnpm --filter @yt/game-server dev",
@@ -16,10 +18,11 @@
     "build:desktop": "pnpm --filter @yt/desktop dist",
     "typecheck": "tsc -p tsconfig.check.json --noEmit",
     "test": "vitest run",
-    "test:net": "tsx tests/network/run-network-tests.ts",
+    "test:net": "tsx tests/net/run-net-tests.ts",
     "assets:characters": "blender -b -P tools/asset-generation/blender/generate_characters.py",
-    "assets:audio": "tsx tools/asset-generation/audio/generate-audio.ts",
-    "assets:ui": "tsx tools/asset-generation/ui/generate-ui.ts"
+    "assets:audio": "python3 tools/asset-generation/audio/gen_sfx.py && python3 tools/asset-generation/audio/gen_music.py && tsx tools/asset-generation/export-voice-lines.ts && python3 tools/asset-generation/audio/fetch_models.py && python3 tools/asset-generation/audio/gen_voice.py --langs tr,en",
+    "assets:ui": "python3 tools/asset-generation/ui/fetch_fonts.py && node tools/asset-generation/ui/app_icons.mjs && python3 tools/asset-generation/ui/portraits.py",
+    "test:ui": "node tests/ui/ui-smoke.mjs"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
