@@ -1,0 +1,12 @@
+{
+  "name": "@yt/physics",
+  "version": "0.9.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "@yt/shared": "workspace:*"
+  }
+}

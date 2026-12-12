@@ -1,0 +1,18 @@
+{
+  "name": "@yt/game-engine",
+  "version": "0.9.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./sim": "./src/sim/index.ts",
+    "./render": "./src/render/index.ts"
+  },
+  "dependencies": {
+    "@yt/shared": "workspace:*",
+    "@yt/physics": "workspace:*",
+    "@yt/shaders": "workspace:*",
+    "@yt/audio": "workspace:*",
+    "three": "0.187.0"
+  },
+  "devDependencies": { "@types/three": "0.187.0" }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "@yt/audio",
+  "version": "0.9.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": { "@yt/shared": "workspace:*" }
+}

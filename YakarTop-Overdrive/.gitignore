@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-electron/
+.vite/
+*.log
+.env
+builds/desktop/*
+!builds/desktop/README.md
+renders/frames/
+renders/tmp/
+apps/game-server/data/replays/*.bin
+tests/reports/tmp/
+.DS_Store
+*.blend1

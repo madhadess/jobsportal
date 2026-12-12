@@ -1,0 +1,9 @@
+{
+  "name": "@yt/network",
+  "version": "0.9.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": { "@yt/shared": "workspace:*", "@yt/game-engine": "workspace:*", "@yt/physics": "workspace:*", "colyseus.js": "0.16.22" }
+}

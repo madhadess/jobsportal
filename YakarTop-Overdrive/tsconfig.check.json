@@ -1,0 +1,6 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": { "noEmit": true },
+  "include": ["packages/*/src/**/*", "apps/game-server/src/**/*", "apps/web/src/**/*", "apps/admin/src/**/*", "apps/desktop/src/**/*", "tests/**/*.ts", "tools/**/*.ts"],
+  "exclude": ["**/node_modules", "**/dist"]
+}
