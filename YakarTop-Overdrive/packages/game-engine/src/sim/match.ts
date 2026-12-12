@@ -1,7 +1,7 @@
 import {
   Action, BallState, Btn, DT, PHYS, Phase, Rng, StatusType, TICK_RATE, ULT, ENERGY, buildArenaLayout, emptyInput, emptyStats, getCharacter,
   secToTicks, pointInBox, lerp, clamp01, distXZ, type ArenaId, type ArenaLayout, type InputFrame, type MatchKind, type MatchResult, type MatchRules,
-  type PlayerInfo, type SimEvent, type Snapshot, type TeamSize, type Vec3, type Highlight, PFlag,
+  type PlayerInfo, type SimEvent, type Snapshot, type SelfState, type TeamSize, type Vec3, type Highlight, PFlag,
 } from '@yt/shared';
 import { ArenaPhysics, initPhysics, type Rapier } from '@yt/physics';
 import { computeMoveMods, isIFrame, newMoveState, stepMovement, startAction, type MoveEvent } from './movement';
@@ -100,7 +100,7 @@ export class MatchSim {
       statuses: [], shield: 0, shieldT: 0, empower: null, passEmpower: null, counterT: 0, counterStanceT: 0, counterMod: null, staticCharge: 0,
       dashEndThrow: null, dashContact: null,
       input: { ...emptyInput(0), yaw }, inputQueue: [], lastSeq: 0, lastInputTick: 0, history: [], lastDamagers: [], lastPasser: null,
-      stats: emptyStats(), afkT: 0, pendingHits: [], rttTicks: 0, respawnT: 0, dodgedBalls: new Set(), roundDamage: 0,
+      stats: emptyStats(), afkT: 0, wentAfk: false, pendingHits: [], rttTicks: 0, respawnT: 0, dodgedBalls: new Set(), roundDamage: 0,
       checkpoint: 0, parkourStart: 0, parkourTargets: 0,
     };
     this.players.push(p);
@@ -132,6 +132,9 @@ export class MatchSim {
     if (!p || p.info.isBot) return;
     if (input.seq <= p.lastSeq) return;
     if (p.inputQueue.some((q) => q.seq === input.seq)) return;
+    // AFK nedeniyle devralan yedek bot: oyuncu yeniden aktif girdi gönderirse kontrolü geri ver
+    const sb = this.bots.get(idx);
+    if (sb?.standIn && p.info.connected && (input.buttons !== 0 || Math.abs(input.mx) + Math.abs(input.mz) > 0.2)) { this.bots.delete(idx); p.afkT = 0; }
     p.inputQueue.push(input);
     p.inputQueue.sort((a, b) => a.seq - b.seq);
     if (p.inputQueue.length > 8) p.inputQueue.splice(0, p.inputQueue.length - 8);
@@ -433,6 +436,7 @@ export class MatchSim {
       if (!p.info.isBot && !this.bots.has(p.idx)) {
         p.afkT++;
         if (p.afkT === secToTicks(this.rules.afkKickSec) && !this.trainingMode) {
+          p.wentAfk = true;
           this.bots.set(p.idx, new BotBrain(this, p, 'normal', false, true));
         }
       }
@@ -483,6 +487,15 @@ export class MatchSim {
     if (!p.info.connected && !p.info.isBot) f |= PFlag.Disconnected;
     if (p.ms.onIce) f |= PFlag.OnIce;
     return f;
+  }
+
+  /** Yalnızca oyuncunun kendisine giden tam hareket durumu (istemci uzlaştırması için). */
+  selfState(idx: number): SelfState | 0 {
+    const p = this.players[idx];
+    if (!p) return 0;
+    const ms = p.ms, q = (v: number) => Math.round(v * 10000);
+    return [ms.coyote, ms.jumpBuf, ms.wallT, Math.round(ms.wallN.x * 1000), Math.round(ms.wallN.z * 1000), ms.wallLock, ms.knockT, ms.groundMover, ms.prevButtons,
+      ms.sprinting ? 1 : 0, ms.onIce ? 1 : 0, ms.airT, p.inputQueue.length, q(ms.pos.x), q(ms.pos.y), q(ms.pos.z), q(ms.vel.x), q(ms.vel.y), q(ms.vel.z), p.catchCd, p.charging ? 1 : 0, Math.round(p.energy * 100)];
   }
 
   snapshot(events: SimEvent[]): Snapshot {

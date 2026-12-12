@@ -1,0 +1,634 @@
+{
+  "date": "2026-12-12T01:30:37.830Z",
+  "environment": {
+    "cpus": 4,
+    "node": "v22.23.5"
+  },
+  "outcomes": [
+    {
+      "name": "unranked-1v1 (gerçek istemciler)",
+      "ok": true,
+      "durationSec": 105.9,
+      "details": {
+        "mode": "unranked",
+        "teamSize": 1,
+        "players": 2,
+        "condition": "yerel",
+        "matchFoundSec": 0.7,
+        "matchStartSec": 0.8,
+        "durationSec": 104.4,
+        "score": [
+          2,
+          0
+        ],
+        "winner": 0,
+        "rounds": 2,
+        "events": {
+          "elims": 0,
+          "throws": 35,
+          "catches": 0,
+          "hits": 7
+        },
+        "dbPlayers": 2,
+        "humanPlayers": 2,
+        "replayFrames": 3102,
+        "replayInputs": 12392,
+        "replayFinalScore": [
+          2,
+          0
+        ],
+        "net": {
+          "avgRttMs": 2,
+          "reconciles": [
+            3101,
+            3101
+          ],
+          "corrections": [
+            476,
+            545
+          ],
+          "teleports": [
+            1,
+            5
+          ],
+          "avgPredErrorM": [
+            0.138,
+            0.145
+          ],
+          "maxPredErrorM": 2.076,
+          "avgSnapshotsPerSec": 32,
+          "interpDelayTicks": [
+            4.8,
+            4.8
+          ],
+          "snapshotsReceived": [
+            3103,
+            3103
+          ],
+          "botInputs": [
+            {
+              "throws": 21,
+              "catchPresses": 0,
+              "abilities": 28,
+              "dodges": 1
+            },
+            {
+              "throws": 17,
+              "catchPresses": 1,
+              "abilities": 20,
+              "dodges": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "unranked-2v2 (gerçek istemciler)",
+      "ok": true,
+      "durationSec": 158.7,
+      "details": {
+        "mode": "unranked",
+        "teamSize": 2,
+        "players": 4,
+        "condition": "yerel",
+        "matchFoundSec": 0.8,
+        "matchStartSec": 0.9,
+        "durationSec": 157.1,
+        "score": [
+          1,
+          2
+        ],
+        "winner": 1,
+        "rounds": 3,
+        "events": {
+          "elims": 0,
+          "throws": 78,
+          "catches": 1,
+          "hits": 11
+        },
+        "dbPlayers": 4,
+        "humanPlayers": 4,
+        "replayFrames": 4680,
+        "replayInputs": 37432,
+        "replayFinalScore": [
+          1,
+          2
+        ],
+        "net": {
+          "avgRttMs": 2,
+          "reconciles": [
+            4680,
+            4680,
+            4680,
+            4680
+          ],
+          "corrections": [
+            558,
+            529,
+            522,
+            632
+          ],
+          "teleports": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "avgPredErrorM": [
+            0.099,
+            0.085,
+            0.087,
+            0.078
+          ],
+          "maxPredErrorM": 0.558,
+          "avgSnapshotsPerSec": 32,
+          "interpDelayTicks": [
+            4.8,
+            4.8,
+            4.8,
+            4.8
+          ],
+          "snapshotsReceived": [
+            4681,
+            4681,
+            4681,
+            4681
+          ],
+          "botInputs": [
+            {
+              "throws": 17,
+              "catchPresses": 1,
+              "abilities": 41,
+              "dodges": 2
+            },
+            {
+              "throws": 23,
+              "catchPresses": 1,
+              "abilities": 41,
+              "dodges": 2
+            },
+            {
+              "throws": 19,
+              "catchPresses": 1,
+              "abilities": 45,
+              "dodges": 3
+            },
+            {
+              "throws": 22,
+              "catchPresses": 1,
+              "abilities": 30,
+              "dodges": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "unranked-3v3 (gerçek istemciler)",
+      "ok": true,
+      "durationSec": 107,
+      "details": {
+        "mode": "unranked",
+        "teamSize": 3,
+        "players": 6,
+        "condition": "yerel",
+        "matchFoundSec": 1.2,
+        "matchStartSec": 1.3,
+        "durationSec": 105.4,
+        "score": [
+          0,
+          2
+        ],
+        "winner": 1,
+        "rounds": 2,
+        "events": {
+          "elims": 1,
+          "throws": 78,
+          "catches": 1,
+          "hits": 10
+        },
+        "dbPlayers": 6,
+        "humanPlayers": 6,
+        "replayFrames": 3120,
+        "replayInputs": 37428,
+        "replayFinalScore": [
+          0,
+          2
+        ],
+        "net": {
+          "avgRttMs": 2,
+          "reconciles": [
+            3120,
+            3120,
+            3120,
+            3120,
+            3120,
+            3120
+          ],
+          "corrections": [
+            321,
+            387,
+            201,
+            325,
+            399,
+            357
+          ],
+          "teleports": [
+            1,
+            1,
+            1,
+            9,
+            1,
+            1
+          ],
+          "avgPredErrorM": [
+            0.156,
+            0.1,
+            0.134,
+            0.124,
+            0.101,
+            0.114
+          ],
+          "maxPredErrorM": 2.089,
+          "avgSnapshotsPerSec": 31,
+          "interpDelayTicks": [
+            5.4,
+            4.9,
+            5.4,
+            4.9,
+            5.4,
+            5.4
+          ],
+          "snapshotsReceived": [
+            3121,
+            3121,
+            3121,
+            3121,
+            3121,
+            3121
+          ],
+          "botInputs": [
+            {
+              "throws": 18,
+              "catchPresses": 5,
+              "abilities": 28,
+              "dodges": 2
+            },
+            {
+              "throws": 13,
+              "catchPresses": 0,
+              "abilities": 19,
+              "dodges": 2
+            },
+            {
+              "throws": 9,
+              "catchPresses": 2,
+              "abilities": 12,
+              "dodges": 2
+            },
+            {
+              "throws": 16,
+              "catchPresses": 2,
+              "abilities": 25,
+              "dodges": 3
+            },
+            {
+              "throws": 18,
+              "catchPresses": 1,
+              "abilities": 17,
+              "dodges": 0
+            },
+            {
+              "throws": 9,
+              "catchPresses": 6,
+              "abilities": 22,
+              "dodges": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "unranked-4v4 (gerçek istemciler)",
+      "ok": true,
+      "durationSec": 159.3,
+      "details": {
+        "mode": "unranked",
+        "teamSize": 4,
+        "players": 8,
+        "condition": "yerel",
+        "matchFoundSec": 1.2,
+        "matchStartSec": 1.3,
+        "durationSec": 157.7,
+        "score": [
+          1,
+          2
+        ],
+        "winner": 1,
+        "rounds": 3,
+        "events": {
+          "elims": 0,
+          "throws": 133,
+          "catches": 3,
+          "hits": 9
+        },
+        "dbPlayers": 8,
+        "humanPlayers": 8,
+        "replayFrames": 4680,
+        "replayInputs": 74864,
+        "replayFinalScore": [
+          1,
+          2
+        ],
+        "net": {
+          "avgRttMs": 2,
+          "reconciles": [
+            4680,
+            4680,
+            4680,
+            4680,
+            4680,
+            4680,
+            4680,
+            4680
+          ],
+          "corrections": [
+            672,
+            603,
+            482,
+            512,
+            676,
+            714,
+            483,
+            761
+          ],
+          "teleports": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            9
+          ],
+          "avgPredErrorM": [
+            0.096,
+            0.119,
+            0.115,
+            0.121,
+            0.097,
+            0.099,
+            0.118,
+            0.096
+          ],
+          "maxPredErrorM": 2.402,
+          "avgSnapshotsPerSec": 32,
+          "interpDelayTicks": [
+            6.3,
+            6.3,
+            6.3,
+            6.3,
+            6.3,
+            4.9,
+            5,
+            6.6
+          ],
+          "snapshotsReceived": [
+            4681,
+            4681,
+            4681,
+            4681,
+            4681,
+            4681,
+            4681,
+            4681
+          ],
+          "botInputs": [
+            {
+              "throws": 14,
+              "catchPresses": 2,
+              "abilities": 30,
+              "dodges": 3
+            },
+            {
+              "throws": 13,
+              "catchPresses": 1,
+              "abilities": 33,
+              "dodges": 4
+            },
+            {
+              "throws": 22,
+              "catchPresses": 3,
+              "abilities": 45,
+              "dodges": 2
+            },
+            {
+              "throws": 19,
+              "catchPresses": 2,
+              "abilities": 44,
+              "dodges": 2
+            },
+            {
+              "throws": 17,
+              "catchPresses": 1,
+              "abilities": 39,
+              "dodges": 3
+            },
+            {
+              "throws": 18,
+              "catchPresses": 0,
+              "abilities": 30,
+              "dodges": 1
+            },
+            {
+              "throws": 23,
+              "catchPresses": 0,
+              "abilities": 45,
+              "dodges": 1
+            },
+            {
+              "throws": 10,
+              "catchPresses": 2,
+              "abilities": 27,
+              "dodges": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "unranked-5v5 (gerçek istemciler)",
+      "ok": true,
+      "durationSec": 106.9,
+      "details": {
+        "mode": "unranked",
+        "teamSize": 5,
+        "players": 10,
+        "condition": "yerel",
+        "matchFoundSec": 0.8,
+        "matchStartSec": 0.9,
+        "durationSec": 105.3,
+        "score": [
+          0,
+          2
+        ],
+        "winner": 1,
+        "rounds": 2,
+        "events": {
+          "elims": 0,
+          "throws": 93,
+          "catches": 2,
+          "hits": 8
+        },
+        "dbPlayers": 10,
+        "humanPlayers": 10,
+        "replayFrames": 3120,
+        "replayInputs": 62380,
+        "replayFinalScore": [
+          0,
+          2
+        ],
+        "net": {
+          "avgRttMs": 3,
+          "reconciles": [
+            3120,
+            3120,
+            3120,
+            3120,
+            3120,
+            3120,
+            3120,
+            3120,
+            3120,
+            3120
+          ],
+          "corrections": [
+            368,
+            381,
+            416,
+            389,
+            373,
+            328,
+            395,
+            387,
+            342,
+            453
+          ],
+          "teleports": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            1,
+            1,
+            1,
+            10
+          ],
+          "avgPredErrorM": [
+            0.123,
+            0.135,
+            0.121,
+            0.129,
+            0.124,
+            0.122,
+            0.169,
+            0.102,
+            0.137,
+            0.129
+          ],
+          "maxPredErrorM": 2.661,
+          "avgSnapshotsPerSec": 32,
+          "interpDelayTicks": [
+            10.6,
+            10.4,
+            10.7,
+            10.7,
+            10.7,
+            10.7,
+            10.7,
+            10.7,
+            10.7,
+            10.4
+          ],
+          "snapshotsReceived": [
+            3121,
+            3121,
+            3121,
+            3121,
+            3121,
+            3121,
+            3121,
+            3121,
+            3121,
+            3121
+          ],
+          "botInputs": [
+            {
+              "throws": 8,
+              "catchPresses": 4,
+              "abilities": 33,
+              "dodges": 1
+            },
+            {
+              "throws": 4,
+              "catchPresses": 2,
+              "abilities": 28,
+              "dodges": 0
+            },
+            {
+              "throws": 10,
+              "catchPresses": 0,
+              "abilities": 28,
+              "dodges": 1
+            },
+            {
+              "throws": 5,
+              "catchPresses": 4,
+              "abilities": 19,
+              "dodges": 0
+            },
+            {
+              "throws": 13,
+              "catchPresses": 3,
+              "abilities": 22,
+              "dodges": 1
+            },
+            {
+              "throws": 4,
+              "catchPresses": 4,
+              "abilities": 20,
+              "dodges": 0
+            },
+            {
+              "throws": 16,
+              "catchPresses": 5,
+              "abilities": 34,
+              "dodges": 0
+            },
+            {
+              "throws": 15,
+              "catchPresses": 2,
+              "abilities": 19,
+              "dodges": 1
+            },
+            {
+              "throws": 10,
+              "catchPresses": 1,
+              "abilities": 18,
+              "dodges": 2
+            },
+            {
+              "throws": 10,
+              "catchPresses": 2,
+              "abilities": 24,
+              "dodges": 2
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

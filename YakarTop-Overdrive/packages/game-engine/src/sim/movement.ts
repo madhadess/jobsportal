@@ -47,7 +47,7 @@ export function actionMoveMul(action: Action, castSlot: number, characterId: str
     case Action.Fake: return 0.6;
     case Action.CatchStance: return 0.55;
     case Action.Parry: return 0.4;
-    case Action.Pickup: return 0.85;
+    case Action.Pickup: return 1; // yalnızca görsel; istemci tahmini sunucuyla uyumlu kalsın
     case Action.Hitstun: return 0.25;
     case Action.Cast: {
       if (castSlot < 0) return 0.45;

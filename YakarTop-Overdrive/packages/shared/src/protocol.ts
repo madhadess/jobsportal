@@ -1,5 +1,5 @@
 import type { Vec3 } from './math';
-import type { InputFrame, PlayerInfo, SimEvent, TeamSize, MatchKind, MatchResult, StatusType, Phase } from './types';
+import type { InputFrame, PlayerInfo, SimEvent, TeamSize, MatchKind, MatchResult, StatusType, Phase, BotLevel, LoadoutCosmetics } from './types';
 import type { MatchRules } from './rules';
 import type { ArenaId } from './arenas';
 
@@ -13,8 +13,8 @@ export const MsgS = {
   Chat: 'ch',
   Notice: 'n',
   LobbyState: 'ls',
-  SeatReservation: 'seat',
-  QueueStatus: 'q',
+  Emote: 'em',
+  Kicked: 'kk',
 } as const;
 
 /** İstemci -> sunucu mesaj tipleri */
@@ -29,8 +29,9 @@ export const MsgC = {
   StartMatch: 'sm',
   AddBot: 'ab',
   RemoveBot: 'rb',
-  Queue: 'qj',
-  LeaveQueue: 'ql',
+  Configure: 'cfg',
+  Kick: 'kk',
+  Rematch: 'rm',
 } as const;
 
 export interface WelcomeMsg {
@@ -47,7 +48,16 @@ export interface WelcomeMsg {
   seed: number;
   spectator: boolean;
   region: string;
+  players: PlayerInfo[];
+  spectatorDelayTicks: number;
 }
+
+/** Sunucunun yalnızca ilgili istemciye gönderdiği, kendi oyuncusunun tam hareket durumu (uzlaştırma için). */
+export type SelfState = [coyote: number, jumpBuf: number, wallT: number, wnx: number, wnz: number, wallLock: number, knockT: number, groundMover: number, prevButtons: number, sprinting: number, onIce: number, airT: number, inputQueue: number,
+  /** Yüksek hassasiyetli konum/hız (×10000) — anlık görüntüdeki 1 cm nicemleme uzlaştırmada hata üretmesin */
+  px: number, py: number, pz: number, vx: number, vy: number, vz: number, catchCd: number, charging: number, energy: number];
+/** Anlık görüntü mesajı: [kodlanmış anlık görüntü, kendi durumu veya 0] */
+export type SnapshotMsg = [unknown[], SelfState | 0];
 
 export interface SnapStatus { type: StatusType; ticks: number; mag: number }
 
@@ -74,6 +84,8 @@ export interface SnapPlayer {
 export const PFlag = {
   Grounded: 1, Alive: 2, Charging: 4, Catching: 8, IFrames: 16, Sprinting: 32, Stealth: 64, CounterReady: 128,
   WallSlide: 256, Floating: 512, CounterStance: 1024, Afk: 2048, Disconnected: 4096, OnIce: 8192, Parry: 16384,
+  /** Sunucu bu oyuncunun konumunu izleyiciden gizledi (görünmezlik; duvar hilesine karşı). */
+  Hidden: 32768,
 } as const;
 
 export interface SnapBall {
@@ -175,12 +187,46 @@ export function decodeInput(a: unknown): InputFrame | null {
 export interface RosterMsg { players: PlayerInfo[]; spectators: number; host?: string }
 export interface ResultMsg { result: MatchResult; rewards?: Record<number, { xp: number; coins: number; mmrDelta?: number; newMmr?: number; rank?: string }> }
 
+/** Özel oda yapılandırması (oda sahibi değiştirir, sunucu doğrular). */
+export interface CustomConfig {
+  arenaId: ArenaId; teamSize: TeamSize; roundsToWin: number; roundTimeSec: number; startHp: number; ballCount: number;
+  barrier: boolean; shrink: boolean; allowDuplicates: boolean; botLevel: BotLevel; spectators: boolean; ffa: boolean;
+}
+
+export interface LobbySeat {
+  idx: number; team: number; name: string; userId?: number; characterId: string; locked: boolean; ready: boolean;
+  isBot: boolean; botLevel?: BotLevel; connected: boolean; platform?: string; level?: number; rank?: string; cosmetics?: LoadoutCosmetics; partyId?: string;
+}
+
 export interface LobbyStateMsg {
-  code: string;
-  host: string;
+  stage: 'select' | 'match' | 'ended';
+  kind: MatchKind;
   teamSize: TeamSize;
   arenaId: ArenaId;
-  kind: MatchKind;
-  members: { sessionId: string; name: string; team: number; characterId: string; ready: boolean; isBot: boolean; botLevel?: string; platform?: string }[];
-  status: 'open' | 'starting' | 'in_match';
+  code: string;
+  hostIdx: number;
+  seats: LobbySeat[];
+  you: number;                 // bu istemcinin koltuk indeksi (-1 = seyirci)
+  selectEndsAt: number;        // ms (epoch) — 0: zamanlayıcı yok
+  config: CustomConfig | null;
+  spectators: number;
+  uniquePerTeam: boolean;
+  region: string;
 }
+
+/** Ana bağlantı (hub) — sıra, parti, davet ve bildirimler */
+export const HubS = {
+  State: 'hs', Notify: 'nt', MatchFound: 'mf', Queue: 'qu', Party: 'pu', Invite: 'inv', Friends: 'fu', Error: 'err', Online: 'on',
+} as const;
+export const HubC = {
+  Queue: 'q', CancelQueue: 'cq', PartyInvite: 'pi', PartyAccept: 'pa', PartyDecline: 'pd', PartyLeave: 'pl', PartyKick: 'pk',
+  RoomInvite: 'ri', Status: 'st', Ping: 'pi2',
+} as const;
+
+export type QueueMode = 'ranked' | 'unranked' | 'ffa';
+export interface QueueRequest { mode: QueueMode; teamSize: TeamSize; region?: string }
+export interface QueueStatusMsg { state: 'idle' | 'searching' | 'found'; mode?: QueueMode; teamSize?: TeamSize; since?: number; estimateSec?: number; playersInQueue?: number; window?: number }
+export interface PartyMember { userId: number; name: string; level: number; leader: boolean; ready: boolean }
+export interface PartyMsg { id: string; members: PartyMember[]; leader: number }
+export interface MatchFoundMsg { reservation: unknown; matchId: string; kind: MatchKind; teamSize: TeamSize; arenaId: ArenaId }
+export interface InviteMsg { kind: 'party' | 'room'; from: { userId: number; name: string }; partyId?: string; roomId?: string; code?: string; expiresAt: number }

@@ -1,0 +1,20 @@
+{
+ "characters": {
+  "rai": {
+   "id": "rai",
+   "verts": 11656,
+   "faces": 11452,
+   "height": 1.74,
+   "anims": {},
+   "bytes": 688244,
+   "seconds": 0.5,
+   "preview": [
+    "/home/user/jobsportal/YakarTop-Overdrive/renders/characters/rai_preview_0.png",
+    "/home/user/jobsportal/YakarTop-Overdrive/renders/characters/rai_preview_1.png",
+    "/home/user/jobsportal/YakarTop-Overdrive/renders/characters/rai_preview_face.png"
+   ]
+  }
+ },
+ "generator": "tools/asset-generation/blender/generate_characters.py",
+ "blender": "4.0.2"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@yt/asset-generation",
+  "version": "0.9.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "specs": "tsx export-specs.ts",
+    "characters": "tsx export-specs.ts && blender -b -noaudio -P blender/generate_characters.py",
+    "audio": "tsx audio/generate-audio.ts",
+    "ui": "tsx ui/generate-ui.ts"
+  },
+  "dependencies": { "@yt/shared": "workspace:*" }
+}

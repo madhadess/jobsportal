@@ -12,3 +12,8 @@ apps/game-server/data/replays/*.bin
 tests/reports/tmp/
 .DS_Store
 *.blend1
+__pycache__/
+*.pyc
+tests/reports/replays/
+tests/reports/net-server.log
+renders/characters/*_preview_*.png

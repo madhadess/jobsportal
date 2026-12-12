@@ -1,0 +1,925 @@
+[
+  {
+    "id": "rai",
+    "name": "RAI",
+    "element": 1,
+    "palette": {
+      "primary": "#14161f",
+      "secondary": "#f5d62a",
+      "accent": "#3fe7ff",
+      "emissive": "#7ff3ff",
+      "hair": "#f8e45c",
+      "hairShade": "#c9952a",
+      "skin": "#f3c9a8",
+      "eye": "#3fe7ff",
+      "eye2": "#e9fdff",
+      "outline": "#0b0b12"
+    },
+    "model": {
+      "height": 1.74,
+      "build": "athletic",
+      "shoulder": 0.62,
+      "hip": 0.5,
+      "limb": 0.5,
+      "headScale": 1,
+      "hair": {
+        "style": "spiky_short",
+        "volume": 1.1,
+        "length": 0.4
+      },
+      "top": "jacket_open",
+      "bottom": "cargo",
+      "shoes": "sneakers",
+      "accessories": [
+        "headphones",
+        "wrist_wraps",
+        "belt"
+      ],
+      "face": {
+        "eye": "sharp",
+        "brow": "angry",
+        "mouth": "grin",
+        "mark": "none",
+        "lashes": false
+      }
+    },
+    "anim": {
+      "throw": "overhand_whip",
+      "catch": "one_hand_snatch",
+      "victory": "fist_lightning",
+      "idle": "bouncy_boxer",
+      "run": "sprinter",
+      "handed": "R",
+      "energy": 0.95
+    },
+    "gender": "m",
+    "abilities": [
+      {
+        "id": "rai_thunder_dash",
+        "slot": 0,
+        "name": "Thunder Dash"
+      },
+      {
+        "id": "rai_volt_shot",
+        "slot": 1,
+        "name": "Volt Shot"
+      },
+      {
+        "id": "rai_static_trap",
+        "slot": 2,
+        "name": "Static Trap"
+      },
+      {
+        "id": "rai_thunderstorm",
+        "slot": 3,
+        "name": "Thunderstorm"
+      }
+    ]
+  },
+  {
+    "id": "kaen",
+    "name": "KAEN",
+    "element": 2,
+    "palette": {
+      "primary": "#9c1a12",
+      "secondary": "#2a1612",
+      "accent": "#ffb02e",
+      "emissive": "#ff6a1f",
+      "hair": "#ff4a1c",
+      "hairShade": "#9c160c",
+      "skin": "#e2a57d",
+      "eye": "#ffb02e",
+      "eye2": "#fff1c2",
+      "outline": "#1a0805"
+    },
+    "model": {
+      "height": 1.86,
+      "build": "athletic",
+      "shoulder": 0.78,
+      "hip": 0.55,
+      "limb": 0.66,
+      "headScale": 0.95,
+      "hair": {
+        "style": "wild_flame",
+        "volume": 1.3,
+        "length": 0.6
+      },
+      "top": "vest_wraps",
+      "bottom": "pants",
+      "shoes": "boots",
+      "accessories": [
+        "gauntlets",
+        "scarf",
+        "belt"
+      ],
+      "face": {
+        "eye": "fierce",
+        "brow": "angry",
+        "mouth": "fang",
+        "mark": "scar",
+        "lashes": false
+      }
+    },
+    "anim": {
+      "throw": "two_hand_heave",
+      "catch": "hug_heavy",
+      "victory": "flame_roar",
+      "idle": "proud_stance",
+      "run": "brawler",
+      "handed": "R",
+      "energy": 0.85
+    },
+    "gender": "m",
+    "abilities": [
+      {
+        "id": "kaen_flame_ball",
+        "slot": 0,
+        "name": "Flame Ball"
+      },
+      {
+        "id": "kaen_heat_wave",
+        "slot": 1,
+        "name": "Heat Wave"
+      },
+      {
+        "id": "kaen_burning_ground",
+        "slot": 2,
+        "name": "Burning Ground"
+      },
+      {
+        "id": "kaen_solar_impact",
+        "slot": 3,
+        "name": "Solar Impact"
+      }
+    ]
+  },
+  {
+    "id": "yuki",
+    "name": "YUKI",
+    "element": 3,
+    "palette": {
+      "primary": "#eef6ff",
+      "secondary": "#7fb8ff",
+      "accent": "#b9a4ff",
+      "emissive": "#9fe8ff",
+      "hair": "#dff1ff",
+      "hairShade": "#8aa9d6",
+      "skin": "#fbe3d6",
+      "eye": "#6fd6ff",
+      "eye2": "#ffffff",
+      "outline": "#1b2340"
+    },
+    "model": {
+      "height": 1.66,
+      "build": "slim",
+      "shoulder": 0.45,
+      "hip": 0.5,
+      "limb": 0.42,
+      "headScale": 1.04,
+      "hair": {
+        "style": "hime_long",
+        "volume": 1,
+        "length": 1
+      },
+      "top": "coat_long",
+      "bottom": "skirt_pleated",
+      "shoes": "heels_boots",
+      "accessories": [
+        "crown_tiara",
+        "cape"
+      ],
+      "face": {
+        "eye": "calm",
+        "brow": "soft",
+        "mouth": "neutral",
+        "mark": "star",
+        "lashes": true
+      }
+    },
+    "anim": {
+      "throw": "dance_twirl",
+      "catch": "spin_catch",
+      "victory": "curtsy_snow",
+      "idle": "elegant_still",
+      "run": "elegant",
+      "handed": "L",
+      "energy": 0.7
+    },
+    "gender": "f",
+    "abilities": [
+      {
+        "id": "yuki_frost_shot",
+        "slot": 0,
+        "name": "Frost Shot"
+      },
+      {
+        "id": "yuki_ice_wall",
+        "slot": 1,
+        "name": "Ice Wall"
+      },
+      {
+        "id": "yuki_frozen_step",
+        "slot": 2,
+        "name": "Frozen Step"
+      },
+      {
+        "id": "yuki_absolute_zero",
+        "slot": 3,
+        "name": "Absolute Zero"
+      }
+    ]
+  },
+  {
+    "id": "kage",
+    "name": "KAGE",
+    "element": 4,
+    "palette": {
+      "primary": "#121018",
+      "secondary": "#3b2160",
+      "accent": "#ff3dd8",
+      "emissive": "#a24dff",
+      "hair": "#2b2338",
+      "hairShade": "#120d1a",
+      "skin": "#e9c3a8",
+      "eye": "#ff3dd8",
+      "eye2": "#ffd1f6",
+      "outline": "#050308"
+    },
+    "model": {
+      "height": 1.76,
+      "build": "lean",
+      "shoulder": 0.55,
+      "hip": 0.48,
+      "limb": 0.46,
+      "headScale": 0.98,
+      "hair": {
+        "style": "shadow_bangs",
+        "volume": 1,
+        "length": 0.55
+      },
+      "top": "hoodie",
+      "bottom": "tights",
+      "shoes": "tabi",
+      "accessories": [
+        "mask_lower",
+        "scarf",
+        "arm_blades"
+      ],
+      "face": {
+        "eye": "narrow",
+        "brow": "flat",
+        "mouth": "smirk",
+        "mark": "tattoo_lines",
+        "lashes": false
+      }
+    },
+    "anim": {
+      "throw": "sidearm_spin",
+      "catch": "backhand_flip",
+      "victory": "vanish_pose",
+      "idle": "crouched_ninja",
+      "run": "ninja",
+      "handed": "L",
+      "energy": 0.9
+    },
+    "gender": "m",
+    "abilities": [
+      {
+        "id": "kage_shadow_dash",
+        "slot": 0,
+        "name": "Shadow Dash"
+      },
+      {
+        "id": "kage_phantom_clone",
+        "slot": 1,
+        "name": "Phantom Clone"
+      },
+      {
+        "id": "kage_dark_curve",
+        "slot": 2,
+        "name": "Dark Curve"
+      },
+      {
+        "id": "kage_eclipse",
+        "slot": 3,
+        "name": "Eclipse"
+      }
+    ]
+  },
+  {
+    "id": "akari",
+    "name": "AKARI",
+    "element": 5,
+    "palette": {
+      "primary": "#fffaf0",
+      "secondary": "#f4c24d",
+      "accent": "#ff8fc8",
+      "emissive": "#fff1b0",
+      "hair": "#ffd9a0",
+      "hairShade": "#d99a57",
+      "skin": "#ffe2cf",
+      "eye": "#ffb347",
+      "eye2": "#fff6d9",
+      "outline": "#3a2414"
+    },
+    "model": {
+      "height": 1.6,
+      "build": "petite",
+      "shoulder": 0.42,
+      "hip": 0.5,
+      "limb": 0.42,
+      "headScale": 1.06,
+      "hair": {
+        "style": "high_ponytail",
+        "volume": 1.05,
+        "length": 0.9
+      },
+      "top": "kimono_top",
+      "bottom": "skirt_pleated",
+      "shoes": "boots",
+      "accessories": [
+        "halo",
+        "hair_ribbon",
+        "belt"
+      ],
+      "face": {
+        "eye": "round",
+        "brow": "raised",
+        "mouth": "smile",
+        "mark": "none",
+        "lashes": true
+      }
+    },
+    "anim": {
+      "throw": "underhand_flick",
+      "catch": "two_hand_chest",
+      "victory": "prayer_glow",
+      "idle": "gentle_sway",
+      "run": "skippy",
+      "handed": "R",
+      "energy": 0.8
+    },
+    "gender": "f",
+    "abilities": [
+      {
+        "id": "akari_healing_pulse",
+        "slot": 0,
+        "name": "Healing Pulse"
+      },
+      {
+        "id": "akari_light_shield",
+        "slot": 1,
+        "name": "Light Shield"
+      },
+      {
+        "id": "akari_energy_pass",
+        "slot": 2,
+        "name": "Energy Pass"
+      },
+      {
+        "id": "akari_divine_arena",
+        "slot": 3,
+        "name": "Divine Arena"
+      }
+    ]
+  },
+  {
+    "id": "goran",
+    "name": "GORAN",
+    "element": 6,
+    "palette": {
+      "primary": "#3a3f4a",
+      "secondary": "#8a6a3a",
+      "accent": "#8f6bff",
+      "emissive": "#7b5cff",
+      "hair": "#2a2a2e",
+      "hairShade": "#111114",
+      "skin": "#c58c66",
+      "eye": "#8f6bff",
+      "eye2": "#e6deff",
+      "outline": "#0b0b10"
+    },
+    "model": {
+      "height": 1.95,
+      "build": "heavy",
+      "shoulder": 0.95,
+      "hip": 0.7,
+      "limb": 0.85,
+      "headScale": 0.9,
+      "hair": {
+        "style": "cropped_band",
+        "volume": 0.9,
+        "length": 0.2
+      },
+      "top": "armor_heavy",
+      "bottom": "cargo",
+      "shoes": "armored",
+      "accessories": [
+        "shoulder_pad",
+        "gauntlets",
+        "chest_core"
+      ],
+      "face": {
+        "eye": "calm",
+        "brow": "flat",
+        "mouth": "neutral",
+        "mark": "scar",
+        "lashes": false
+      }
+    },
+    "anim": {
+      "throw": "shotput",
+      "catch": "hug_heavy",
+      "victory": "ground_pound",
+      "idle": "heavy_breath",
+      "run": "heavy",
+      "handed": "R",
+      "energy": 0.6
+    },
+    "gender": "m",
+    "abilities": [
+      {
+        "id": "goran_gravity_pull",
+        "slot": 0,
+        "name": "Gravity Pull"
+      },
+      {
+        "id": "goran_iron_guard",
+        "slot": 1,
+        "name": "Iron Guard"
+      },
+      {
+        "id": "goran_ground_breaker",
+        "slot": 2,
+        "name": "Ground Breaker"
+      },
+      {
+        "id": "goran_black_core",
+        "slot": 3,
+        "name": "Black Core"
+      }
+    ]
+  },
+  {
+    "id": "sora",
+    "name": "SORA",
+    "element": 7,
+    "palette": {
+      "primary": "#e9fff6",
+      "secondary": "#4fd1a5",
+      "accent": "#7fc8ff",
+      "emissive": "#8dffc8",
+      "hair": "#9ff5d0",
+      "hairShade": "#3aa58a",
+      "skin": "#f6d2b8",
+      "eye": "#3ad7a0",
+      "eye2": "#e8fff6",
+      "outline": "#0f2a24"
+    },
+    "model": {
+      "height": 1.62,
+      "build": "petite",
+      "shoulder": 0.44,
+      "hip": 0.46,
+      "limb": 0.42,
+      "headScale": 1.05,
+      "hair": {
+        "style": "windswept_bob",
+        "volume": 1.15,
+        "length": 0.5
+      },
+      "top": "crop_jacket",
+      "bottom": "shorts",
+      "shoes": "sneakers",
+      "accessories": [
+        "goggles",
+        "scarf",
+        "wrist_wraps"
+      ],
+      "face": {
+        "eye": "round",
+        "brow": "raised",
+        "mouth": "grin",
+        "mark": "none",
+        "lashes": true
+      }
+    },
+    "anim": {
+      "throw": "jump_spike",
+      "catch": "spin_catch",
+      "victory": "wind_spin",
+      "idle": "floaty",
+      "run": "glide",
+      "handed": "R",
+      "energy": 1
+    },
+    "gender": "f",
+    "abilities": [
+      {
+        "id": "sora_gale_leap",
+        "slot": 0,
+        "name": "Gale Leap"
+      },
+      {
+        "id": "sora_tailwind_shot",
+        "slot": 1,
+        "name": "Tailwind Shot"
+      },
+      {
+        "id": "sora_cyclone",
+        "slot": 2,
+        "name": "Cyclone"
+      },
+      {
+        "id": "sora_tempest_dive",
+        "slot": 3,
+        "name": "Tempest Dive"
+      }
+    ]
+  },
+  {
+    "id": "ren",
+    "name": "REN",
+    "element": 8,
+    "palette": {
+      "primary": "#1b2440",
+      "secondary": "#c9d6ff",
+      "accent": "#3de0d0",
+      "emissive": "#3de0d0",
+      "hair": "#1d2f4f",
+      "hairShade": "#0c1424",
+      "skin": "#efc6a6",
+      "eye": "#3de0d0",
+      "eye2": "#d9fffb",
+      "outline": "#070b16"
+    },
+    "model": {
+      "height": 1.8,
+      "build": "athletic",
+      "shoulder": 0.6,
+      "hip": 0.5,
+      "limb": 0.5,
+      "headScale": 0.97,
+      "hair": {
+        "style": "topknot",
+        "volume": 1,
+        "length": 0.7
+      },
+      "top": "kimono_top",
+      "bottom": "hakama",
+      "shoes": "tabi",
+      "accessories": [
+        "clock_emblem",
+        "coat_tails",
+        "belt"
+      ],
+      "face": {
+        "eye": "sharp",
+        "brow": "flat",
+        "mouth": "neutral",
+        "mark": "none",
+        "lashes": false
+      }
+    },
+    "anim": {
+      "throw": "iai_draw",
+      "catch": "blade_parry",
+      "victory": "sheath_bow",
+      "idle": "iai_ready",
+      "run": "samurai",
+      "handed": "R",
+      "energy": 0.75
+    },
+    "gender": "m",
+    "abilities": [
+      {
+        "id": "ren_counter_stance",
+        "slot": 0,
+        "name": "Counter Stance"
+      },
+      {
+        "id": "ren_time_slip",
+        "slot": 1,
+        "name": "Time Slip"
+      },
+      {
+        "id": "ren_stasis_field",
+        "slot": 2,
+        "name": "Stasis Field"
+      },
+      {
+        "id": "ren_chrono_break",
+        "slot": 3,
+        "name": "Chrono Break"
+      }
+    ]
+  },
+  {
+    "id": "mika",
+    "name": "MIKA",
+    "element": 9,
+    "palette": {
+      "primary": "#fdfbff",
+      "secondary": "#ff4fa8",
+      "accent": "#45f0ff",
+      "emissive": "#45f0ff",
+      "hair": "#ff7ac0",
+      "hairShade": "#b8347a",
+      "skin": "#fde0cf",
+      "eye": "#45f0ff",
+      "eye2": "#ffffff",
+      "outline": "#1c0a1a"
+    },
+    "model": {
+      "height": 1.6,
+      "build": "petite",
+      "shoulder": 0.43,
+      "hip": 0.48,
+      "limb": 0.42,
+      "headScale": 1.06,
+      "hair": {
+        "style": "twin_buns",
+        "volume": 1.05,
+        "length": 0.6
+      },
+      "top": "bodysuit",
+      "bottom": "shorts",
+      "shoes": "boots",
+      "accessories": [
+        "visor",
+        "headphones",
+        "belt"
+      ],
+      "face": {
+        "eye": "round",
+        "brow": "raised",
+        "mouth": "smile",
+        "mark": "tear_mark",
+        "lashes": true
+      }
+    },
+    "anim": {
+      "throw": "tech_snap",
+      "catch": "palm_absorb",
+      "victory": "peace_hologram",
+      "idle": "fidget_tech",
+      "run": "bouncy",
+      "handed": "R",
+      "energy": 0.9
+    },
+    "gender": "f",
+    "abilities": [
+      {
+        "id": "mika_holo_decoy",
+        "slot": 0,
+        "name": "Holo Decoy"
+      },
+      {
+        "id": "mika_pulse_drone",
+        "slot": 1,
+        "name": "Pulse Drone"
+      },
+      {
+        "id": "mika_smart_ball",
+        "slot": 2,
+        "name": "Smart Ball"
+      },
+      {
+        "id": "mika_overclock_grid",
+        "slot": 3,
+        "name": "Overclock Grid"
+      }
+    ]
+  },
+  {
+    "id": "zen",
+    "name": "ZEN",
+    "element": 10,
+    "palette": {
+      "primary": "#f3ece0",
+      "secondary": "#2f8f6a",
+      "accent": "#ff9b3d",
+      "emissive": "#ffb347",
+      "hair": "#3a2c22",
+      "hairShade": "#1a120c",
+      "skin": "#d7a27c",
+      "eye": "#ff9b3d",
+      "eye2": "#fff0dc",
+      "outline": "#14100c"
+    },
+    "model": {
+      "height": 1.78,
+      "build": "lean",
+      "shoulder": 0.58,
+      "hip": 0.5,
+      "limb": 0.48,
+      "headScale": 0.96,
+      "hair": {
+        "style": "side_braid",
+        "volume": 0.9,
+        "length": 0.8
+      },
+      "top": "kimono_top",
+      "bottom": "hakama",
+      "shoes": "tabi",
+      "accessories": [
+        "wrist_wraps",
+        "shell_charm",
+        "belt"
+      ],
+      "face": {
+        "eye": "droopy",
+        "brow": "soft",
+        "mouth": "smile",
+        "mark": "tattoo_lines",
+        "lashes": false
+      }
+    },
+    "anim": {
+      "throw": "palm_strike",
+      "catch": "palm_absorb",
+      "victory": "meditate_float",
+      "idle": "zen_balance",
+      "run": "calm",
+      "handed": "R",
+      "energy": 0.55
+    },
+    "gender": "m",
+    "abilities": [
+      {
+        "id": "zen_focus_shot",
+        "slot": 0,
+        "name": "Focus"
+      },
+      {
+        "id": "zen_chi_burst",
+        "slot": 1,
+        "name": "Chi Burst"
+      },
+      {
+        "id": "zen_meridian_mark",
+        "slot": 2,
+        "name": "Meridian Mark"
+      },
+      {
+        "id": "zen_thousand_points",
+        "slot": 3,
+        "name": "Thousand Points"
+      }
+    ]
+  },
+  {
+    "id": "oni",
+    "name": "ONI",
+    "element": 11,
+    "palette": {
+      "primary": "#1a0a0e",
+      "secondary": "#c4142b",
+      "accent": "#f2e6d0",
+      "emissive": "#ff2340",
+      "hair": "#e8e2d8",
+      "hairShade": "#8f8578",
+      "skin": "#d99c80",
+      "eye": "#ff2340",
+      "eye2": "#ffe0e4",
+      "outline": "#0a0204"
+    },
+    "model": {
+      "height": 1.84,
+      "build": "athletic",
+      "shoulder": 0.72,
+      "hip": 0.52,
+      "limb": 0.6,
+      "headScale": 0.96,
+      "hair": {
+        "style": "feral_mane",
+        "volume": 1.35,
+        "length": 0.85
+      },
+      "top": "jacket_open",
+      "bottom": "hakama",
+      "shoes": "boots",
+      "accessories": [
+        "horns",
+        "wrist_wraps",
+        "mask_lower"
+      ],
+      "face": {
+        "eye": "fierce",
+        "brow": "angry",
+        "mouth": "fang",
+        "mark": "tattoo_lines",
+        "lashes": false
+      }
+    },
+    "anim": {
+      "throw": "spin_360",
+      "catch": "one_hand_snatch",
+      "victory": "horn_flex",
+      "idle": "feral_hunch",
+      "run": "feral",
+      "handed": "R",
+      "energy": 1
+    },
+    "gender": "m",
+    "abilities": [
+      {
+        "id": "oni_demon_rush",
+        "slot": 0,
+        "name": "Demon Rush"
+      },
+      {
+        "id": "oni_oni_roar",
+        "slot": 1,
+        "name": "Oni Roar"
+      },
+      {
+        "id": "oni_blood_pact",
+        "slot": 2,
+        "name": "Blood Pact"
+      },
+      {
+        "id": "oni_rampage",
+        "slot": 3,
+        "name": "Rampage"
+      }
+    ]
+  },
+  {
+    "id": "nami",
+    "name": "NAMI",
+    "element": 12,
+    "palette": {
+      "primary": "#0f3d63",
+      "secondary": "#2fa8ff",
+      "accent": "#ff8a6b",
+      "emissive": "#6ff2ff",
+      "hair": "#2b7fd8",
+      "hairShade": "#123f7a",
+      "skin": "#e8b996",
+      "eye": "#2fd8ff",
+      "eye2": "#e6fdff",
+      "outline": "#04121f"
+    },
+    "model": {
+      "height": 1.7,
+      "build": "slim",
+      "shoulder": 0.48,
+      "hip": 0.52,
+      "limb": 0.45,
+      "headScale": 1.02,
+      "hair": {
+        "style": "wavy_long",
+        "volume": 1.1,
+        "length": 0.95
+      },
+      "top": "bodysuit",
+      "bottom": "skirt_pleated",
+      "shoes": "sneakers",
+      "accessories": [
+        "ear_fins",
+        "shell_charm",
+        "scarf"
+      ],
+      "face": {
+        "eye": "droopy",
+        "brow": "soft",
+        "mouth": "smirk",
+        "mark": "none",
+        "lashes": true
+      }
+    },
+    "anim": {
+      "throw": "wave_whip",
+      "catch": "kneel_scoop",
+      "victory": "wave_dance",
+      "idle": "flowing_wave",
+      "run": "fluid",
+      "handed": "L",
+      "energy": 0.8
+    },
+    "gender": "f",
+    "abilities": [
+      {
+        "id": "nami_tide_shot",
+        "slot": 0,
+        "name": "Tide Shot"
+      },
+      {
+        "id": "nami_riptide",
+        "slot": 1,
+        "name": "Riptide"
+      },
+      {
+        "id": "nami_bubble_guard",
+        "slot": 2,
+        "name": "Bubble Guard"
+      },
+      {
+        "id": "nami_tsunami",
+        "slot": 3,
+        "name": "Tsunami"
+      }
+    ]
+  }
+]

@@ -55,6 +55,8 @@ export interface SimPlayer {
   lastPasser: { idx: number; tick: number } | null;
   stats: PlayerMatchStats;
   afkT: number;
+  /** AFK nedeniyle yedek bota devredildi mi (maç sonu cezası için) */
+  wentAfk: boolean;
   pendingHits: PendingHit[];
   rttTicks: number;
   respawnT: number;
