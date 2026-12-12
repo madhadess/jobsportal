@@ -21,7 +21,8 @@ const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, '../..');
 const PORT = 25670 + Math.floor(Math.random() * 200);
 const BASE = `http://127.0.0.1:${PORT}`;
-const DB = { host: '127.0.0.1', user: 'yakartop', password: 'dev-only-password', database: 'yakartop_test' };
+const MYSQL_SOCKET = process.env.MYSQL_SOCKET ?? (existsSync('/var/run/mysqld/mysqld.sock') ? '/var/run/mysqld/mysqld.sock' : undefined);
+const DB = { host: '127.0.0.1', user: 'yakartop', password: 'dev-only-password', database: 'yakartop_test', ...(MYSQL_SOCKET ? { socketPath: MYSQL_SOCKET } : {}) };
 const ADMIN = { user: 'testkurucu', pass: 'TestKurucu2026!' };
 
 interface TestOutcome { name: string; ok: boolean; durationSec: number; details: Record<string, unknown>; error?: string }
@@ -35,7 +36,7 @@ function log(...a: unknown[]) { console.log(`[net ${new Date().toISOString().sli
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 async function resetDb(): Promise<void> {
-  const c = await mysql.createConnection({ host: DB.host, user: 'root' }).catch(() => mysql.createConnection({ host: DB.host, user: DB.user, password: DB.password }));
+  const c = await mysql.createConnection({ host: DB.host, user: 'root', ...(MYSQL_SOCKET ? { socketPath: MYSQL_SOCKET } : {}) }).catch(() => mysql.createConnection({ host: DB.host, user: DB.user, password: DB.password, ...(MYSQL_SOCKET ? { socketPath: MYSQL_SOCKET } : {}) }));
   await c.query('DROP DATABASE IF EXISTS yakartop_test');
   await c.query('CREATE DATABASE yakartop_test CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci');
   await c.end();
@@ -44,7 +45,7 @@ async function resetDb(): Promise<void> {
 async function startServer(): Promise<void> {
   server = spawn(process.execPath, ['--import', 'tsx', 'apps/game-server/src/index.ts'], {
     cwd: root,
-    env: { ...process.env, PORT: String(PORT), MYSQL_DATABASE: DB.database, NODE_ENV: 'development', RATE_LIMIT_MULT: '50', BOOTSTRAP_ADMIN_USER: ADMIN.user, BOOTSTRAP_ADMIN_PASSWORD: ADMIN.pass,
+    env: { ...process.env, PORT: String(PORT), MYSQL_DATABASE: DB.database, ...(MYSQL_SOCKET ? { MYSQL_SOCKET } : {}), NODE_ENV: 'development', RATE_LIMIT_MULT: '50', BOOTSTRAP_ADMIN_USER: ADMIN.user, BOOTSTRAP_ADMIN_PASSWORD: ADMIN.pass,
       REPLAY_DIR: resolve(root, 'tests/reports/replays'), SNAPSHOT_RATE: '30', SPECTATOR_DELAY_SEC: '2' },
     stdio: ['ignore', 'pipe', 'pipe'],
   });
@@ -415,7 +416,7 @@ async function securityTest(): Promise<void> {
 // ─────────────────────────────── Ana akış ───────────────────────────────
 async function main(): Promise<void> {
   const only = process.argv.slice(2);
-  const want = (n: string) => !only.length || only.some((o) => n.includes(o));
+  const want = (n: string) => !only.length || only.some((o) => n.startsWith(o));
   await resetDb();
   await startServer();
   try {

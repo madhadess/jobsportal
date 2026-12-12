@@ -51,6 +51,12 @@ export const config = {
     host: env('MYSQL_HOST', '127.0.0.1'), port: num('MYSQL_PORT', 3306), user: env('MYSQL_USER', 'yakartop'),
     password: env('MYSQL_PASSWORD', 'dev-only-password'), database: env('MYSQL_DATABASE', 'yakartop'),
     connectionLimit: num('MYSQL_POOL', 12),
+    /** Yerel geliştirme: Unix soketi (caching_sha2_password için güvenli kanal sayılır) */
+    ...(process.env.MYSQL_SOCKET ? { socketPath: process.env.MYSQL_SOCKET } : {}),
+    /** Üretim: sunucu ↔ MySQL TLS. MYSQL_SSL_CA verilirse sertifika doğrulanır. */
+    ...(env('MYSQL_SSL', 'false') === 'true'
+      ? { ssl: process.env.MYSQL_SSL_CA ? { ca: readFileSync(process.env.MYSQL_SSL_CA, 'utf8'), rejectUnauthorized: true } : { rejectUnauthorized: env('MYSQL_SSL_VERIFY', 'true') === 'true' } }
+      : {}),
   },
   redisUrl: env('REDIS_URL', 'redis://127.0.0.1:6379'),
   /** Çok süreçli ölçekleme için Colyseus Redis presence/driver */

@@ -5,14 +5,2700 @@
    "verts": 11656,
    "faces": 11452,
    "height": 1.74,
-   "anims": {},
-   "bytes": 688244,
-   "seconds": 0.5,
-   "preview": [
-    "/home/user/jobsportal/YakarTop-Overdrive/renders/characters/rai_preview_0.png",
-    "/home/user/jobsportal/YakarTop-Overdrive/renders/characters/rai_preview_1.png",
-    "/home/user/jobsportal/YakarTop-Overdrive/renders/characters/rai_preview_face.png"
-   ]
+   "anims": {
+    "idle": {
+     "duration": 2.0333,
+     "loop": true,
+     "events": {}
+    },
+    "run": {
+     "duration": 0.5333,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "sprint": {
+     "duration": 0.4333,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "run_back": {
+     "duration": 0.6667,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_left": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_right": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "jump": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {}
+    },
+    "fall": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "land": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "double_jump": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "wall_jump": {
+     "duration": 0.4667,
+     "loop": false,
+     "events": {}
+    },
+    "dash": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "roll": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "slide": {
+     "duration": 0.7,
+     "loop": true,
+     "events": {}
+    },
+    "charge": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "throw": {
+     "duration": 0.5333,
+     "loop": false,
+     "events": {
+      "release": 0.18
+     }
+    },
+    "throw_air": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "release": 0.22
+     }
+    },
+    "pass": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {
+      "release": 0.3
+     }
+    },
+    "feint": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "catch_stance": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "catch": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "perfect_catch": {
+     "duration": 0.7,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "hit": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "knockdown": {
+     "duration": 0.9,
+     "loop": false,
+     "events": {}
+    },
+    "getup": {
+     "duration": 0.8,
+     "loop": false,
+     "events": {}
+    },
+    "eliminated": {
+     "duration": 1.2,
+     "loop": false,
+     "events": {}
+    },
+    "stunned": {
+     "duration": 1.0,
+     "loop": true,
+     "events": {}
+    },
+    "pickup": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "steal": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "ability1": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability2": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability3": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ultimate": {
+     "duration": 1.4,
+     "loop": false,
+     "events": {
+      "cast": 0.55
+     }
+    },
+    "victory": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "defeat": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "emote": {
+     "duration": 1.8,
+     "loop": false,
+     "events": {}
+    },
+    "intro": {
+     "duration": 1.6,
+     "loop": false,
+     "events": {}
+    },
+    "blink": {
+     "duration": 0.1667,
+     "loop": false,
+     "events": {},
+     "additive": true
+    }
+   },
+   "bytes": 1628240,
+   "seconds": 4.0
+  },
+  "kaen": {
+   "id": "kaen",
+   "verts": 16076,
+   "faces": 15657,
+   "height": 1.86,
+   "anims": {
+    "idle": {
+     "duration": 2.1,
+     "loop": true,
+     "events": {}
+    },
+    "run": {
+     "duration": 0.5667,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "sprint": {
+     "duration": 0.4667,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "run_back": {
+     "duration": 0.6667,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_left": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_right": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "jump": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {}
+    },
+    "fall": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "land": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "double_jump": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "wall_jump": {
+     "duration": 0.4667,
+     "loop": false,
+     "events": {}
+    },
+    "dash": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "roll": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "slide": {
+     "duration": 0.7,
+     "loop": true,
+     "events": {}
+    },
+    "charge": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "throw": {
+     "duration": 0.5333,
+     "loop": false,
+     "events": {
+      "release": 0.18
+     }
+    },
+    "throw_air": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "release": 0.22
+     }
+    },
+    "pass": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {
+      "release": 0.3
+     }
+    },
+    "feint": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "catch_stance": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "catch": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "perfect_catch": {
+     "duration": 0.7,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "hit": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "knockdown": {
+     "duration": 0.9,
+     "loop": false,
+     "events": {}
+    },
+    "getup": {
+     "duration": 0.8,
+     "loop": false,
+     "events": {}
+    },
+    "eliminated": {
+     "duration": 1.2,
+     "loop": false,
+     "events": {}
+    },
+    "stunned": {
+     "duration": 1.0,
+     "loop": true,
+     "events": {}
+    },
+    "pickup": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "steal": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "ability1": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability2": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability3": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ultimate": {
+     "duration": 1.4,
+     "loop": false,
+     "events": {
+      "cast": 0.55
+     }
+    },
+    "victory": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "defeat": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "emote": {
+     "duration": 1.8,
+     "loop": false,
+     "events": {}
+    },
+    "intro": {
+     "duration": 1.6,
+     "loop": false,
+     "events": {}
+    },
+    "blink": {
+     "duration": 0.1667,
+     "loop": false,
+     "events": {},
+     "additive": true
+    }
+   },
+   "bytes": 1882084,
+   "seconds": 4.6
+  },
+  "yuki": {
+   "id": "yuki",
+   "verts": 12879,
+   "faces": 12698,
+   "height": 1.66,
+   "anims": {
+    "idle": {
+     "duration": 2.2333,
+     "loop": true,
+     "events": {}
+    },
+    "run": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "sprint": {
+     "duration": 0.4667,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "run_back": {
+     "duration": 0.6667,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_left": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_right": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "jump": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {}
+    },
+    "fall": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "land": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "double_jump": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "wall_jump": {
+     "duration": 0.4667,
+     "loop": false,
+     "events": {}
+    },
+    "dash": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "roll": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "slide": {
+     "duration": 0.7,
+     "loop": true,
+     "events": {}
+    },
+    "charge": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "throw": {
+     "duration": 0.5333,
+     "loop": false,
+     "events": {
+      "release": 0.18
+     }
+    },
+    "throw_air": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "release": 0.22
+     }
+    },
+    "pass": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {
+      "release": 0.3
+     }
+    },
+    "feint": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "catch_stance": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "catch": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "perfect_catch": {
+     "duration": 0.7,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "hit": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "knockdown": {
+     "duration": 0.9,
+     "loop": false,
+     "events": {}
+    },
+    "getup": {
+     "duration": 0.8,
+     "loop": false,
+     "events": {}
+    },
+    "eliminated": {
+     "duration": 1.2,
+     "loop": false,
+     "events": {}
+    },
+    "stunned": {
+     "duration": 1.0,
+     "loop": true,
+     "events": {}
+    },
+    "pickup": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "steal": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "ability1": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability2": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability3": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ultimate": {
+     "duration": 1.4,
+     "loop": false,
+     "events": {
+      "cast": 0.55
+     }
+    },
+    "victory": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "defeat": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "emote": {
+     "duration": 1.8,
+     "loop": false,
+     "events": {}
+    },
+    "intro": {
+     "duration": 1.6,
+     "loop": false,
+     "events": {}
+    },
+    "blink": {
+     "duration": 0.1667,
+     "loop": false,
+     "events": {},
+     "additive": true
+    }
+   },
+   "bytes": 1698728,
+   "seconds": 4.2
+  },
+  "kage": {
+   "id": "kage",
+   "verts": 11437,
+   "faces": 11262,
+   "height": 1.76,
+   "anims": {
+    "idle": {
+     "duration": 2.0667,
+     "loop": true,
+     "events": {}
+    },
+    "run": {
+     "duration": 0.5667,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "sprint": {
+     "duration": 0.4333,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "run_back": {
+     "duration": 0.6667,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_left": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_right": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "jump": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {}
+    },
+    "fall": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "land": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "double_jump": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "wall_jump": {
+     "duration": 0.4667,
+     "loop": false,
+     "events": {}
+    },
+    "dash": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "roll": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "slide": {
+     "duration": 0.7,
+     "loop": true,
+     "events": {}
+    },
+    "charge": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "throw": {
+     "duration": 0.5333,
+     "loop": false,
+     "events": {
+      "release": 0.18
+     }
+    },
+    "throw_air": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "release": 0.22
+     }
+    },
+    "pass": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {
+      "release": 0.3
+     }
+    },
+    "feint": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "catch_stance": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "catch": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "perfect_catch": {
+     "duration": 0.7,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "hit": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "knockdown": {
+     "duration": 0.9,
+     "loop": false,
+     "events": {}
+    },
+    "getup": {
+     "duration": 0.8,
+     "loop": false,
+     "events": {}
+    },
+    "eliminated": {
+     "duration": 1.2,
+     "loop": false,
+     "events": {}
+    },
+    "stunned": {
+     "duration": 1.0,
+     "loop": true,
+     "events": {}
+    },
+    "pickup": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "steal": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "ability1": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability2": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability3": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ultimate": {
+     "duration": 1.4,
+     "loop": false,
+     "events": {
+      "cast": 0.55
+     }
+    },
+    "victory": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "defeat": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "emote": {
+     "duration": 1.8,
+     "loop": false,
+     "events": {}
+    },
+    "intro": {
+     "duration": 1.6,
+     "loop": false,
+     "events": {}
+    },
+    "blink": {
+     "duration": 0.1667,
+     "loop": false,
+     "events": {},
+     "additive": true
+    }
+   },
+   "bytes": 1591916,
+   "seconds": 4.0
+  },
+  "akari": {
+   "id": "akari",
+   "verts": 11369,
+   "faces": 11141,
+   "height": 1.6,
+   "anims": {
+    "idle": {
+     "duration": 2.1333,
+     "loop": true,
+     "events": {}
+    },
+    "run": {
+     "duration": 0.5667,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "sprint": {
+     "duration": 0.4667,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "run_back": {
+     "duration": 0.6667,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_left": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_right": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "jump": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {}
+    },
+    "fall": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "land": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "double_jump": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "wall_jump": {
+     "duration": 0.4667,
+     "loop": false,
+     "events": {}
+    },
+    "dash": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "roll": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "slide": {
+     "duration": 0.7,
+     "loop": true,
+     "events": {}
+    },
+    "charge": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "throw": {
+     "duration": 0.5333,
+     "loop": false,
+     "events": {
+      "release": 0.18
+     }
+    },
+    "throw_air": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "release": 0.22
+     }
+    },
+    "pass": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {
+      "release": 0.3
+     }
+    },
+    "feint": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "catch_stance": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "catch": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "perfect_catch": {
+     "duration": 0.7,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "hit": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "knockdown": {
+     "duration": 0.9,
+     "loop": false,
+     "events": {}
+    },
+    "getup": {
+     "duration": 0.8,
+     "loop": false,
+     "events": {}
+    },
+    "eliminated": {
+     "duration": 1.2,
+     "loop": false,
+     "events": {}
+    },
+    "stunned": {
+     "duration": 1.0,
+     "loop": true,
+     "events": {}
+    },
+    "pickup": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "steal": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "ability1": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability2": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability3": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ultimate": {
+     "duration": 1.4,
+     "loop": false,
+     "events": {
+      "cast": 0.55
+     }
+    },
+    "victory": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "defeat": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "emote": {
+     "duration": 1.8,
+     "loop": false,
+     "events": {}
+    },
+    "intro": {
+     "duration": 1.6,
+     "loop": false,
+     "events": {}
+    },
+    "blink": {
+     "duration": 0.1667,
+     "loop": false,
+     "events": {},
+     "additive": true
+    }
+   },
+   "bytes": 1608076,
+   "seconds": 4.0
+  },
+  "goran": {
+   "id": "goran",
+   "verts": 11992,
+   "faces": 11812,
+   "height": 1.95,
+   "anims": {
+    "idle": {
+     "duration": 2.3,
+     "loop": true,
+     "events": {}
+    },
+    "run": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "sprint": {
+     "duration": 0.5,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "run_back": {
+     "duration": 0.6667,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_left": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_right": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "jump": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {}
+    },
+    "fall": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "land": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "double_jump": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "wall_jump": {
+     "duration": 0.4667,
+     "loop": false,
+     "events": {}
+    },
+    "dash": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "roll": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "slide": {
+     "duration": 0.7,
+     "loop": true,
+     "events": {}
+    },
+    "charge": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "throw": {
+     "duration": 0.5333,
+     "loop": false,
+     "events": {
+      "release": 0.18
+     }
+    },
+    "throw_air": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "release": 0.22
+     }
+    },
+    "pass": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {
+      "release": 0.3
+     }
+    },
+    "feint": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "catch_stance": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "catch": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "perfect_catch": {
+     "duration": 0.7,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "hit": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "knockdown": {
+     "duration": 0.9,
+     "loop": false,
+     "events": {}
+    },
+    "getup": {
+     "duration": 0.8,
+     "loop": false,
+     "events": {}
+    },
+    "eliminated": {
+     "duration": 1.2,
+     "loop": false,
+     "events": {}
+    },
+    "stunned": {
+     "duration": 1.0,
+     "loop": true,
+     "events": {}
+    },
+    "pickup": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "steal": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "ability1": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability2": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability3": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ultimate": {
+     "duration": 1.4,
+     "loop": false,
+     "events": {
+      "cast": 0.55
+     }
+    },
+    "victory": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "defeat": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "emote": {
+     "duration": 1.8,
+     "loop": false,
+     "events": {}
+    },
+    "intro": {
+     "duration": 1.6,
+     "loop": false,
+     "events": {}
+    },
+    "blink": {
+     "duration": 0.1667,
+     "loop": false,
+     "events": {},
+     "additive": true
+    }
+   },
+   "bytes": 1645128,
+   "seconds": 4.0
+  },
+  "sora": {
+   "id": "sora",
+   "verts": 12590,
+   "faces": 12324,
+   "height": 1.62,
+   "anims": {
+    "idle": {
+     "duration": 2.0,
+     "loop": true,
+     "events": {}
+    },
+    "run": {
+     "duration": 0.5333,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "sprint": {
+     "duration": 0.4333,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "run_back": {
+     "duration": 0.6667,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_left": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_right": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "jump": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {}
+    },
+    "fall": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "land": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "double_jump": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "wall_jump": {
+     "duration": 0.4667,
+     "loop": false,
+     "events": {}
+    },
+    "dash": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "roll": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "slide": {
+     "duration": 0.7,
+     "loop": true,
+     "events": {}
+    },
+    "charge": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "throw": {
+     "duration": 0.5333,
+     "loop": false,
+     "events": {
+      "release": 0.18
+     }
+    },
+    "throw_air": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "release": 0.22
+     }
+    },
+    "pass": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {
+      "release": 0.3
+     }
+    },
+    "feint": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "catch_stance": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "catch": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "perfect_catch": {
+     "duration": 0.7,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "hit": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "knockdown": {
+     "duration": 0.9,
+     "loop": false,
+     "events": {}
+    },
+    "getup": {
+     "duration": 0.8,
+     "loop": false,
+     "events": {}
+    },
+    "eliminated": {
+     "duration": 1.2,
+     "loop": false,
+     "events": {}
+    },
+    "stunned": {
+     "duration": 1.0,
+     "loop": true,
+     "events": {}
+    },
+    "pickup": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "steal": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "ability1": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability2": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability3": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ultimate": {
+     "duration": 1.4,
+     "loop": false,
+     "events": {
+      "cast": 0.55
+     }
+    },
+    "victory": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "defeat": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "emote": {
+     "duration": 1.8,
+     "loop": false,
+     "events": {}
+    },
+    "intro": {
+     "duration": 1.6,
+     "loop": false,
+     "events": {}
+    },
+    "blink": {
+     "duration": 0.1667,
+     "loop": false,
+     "events": {},
+     "additive": true
+    }
+   },
+   "bytes": 1677928,
+   "seconds": 4.2
+  },
+  "ren": {
+   "id": "ren",
+   "verts": 9997,
+   "faces": 9774,
+   "height": 1.8,
+   "anims": {
+    "idle": {
+     "duration": 2.1667,
+     "loop": true,
+     "events": {}
+    },
+    "run": {
+     "duration": 0.5667,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "sprint": {
+     "duration": 0.4667,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "run_back": {
+     "duration": 0.6667,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_left": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_right": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "jump": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {}
+    },
+    "fall": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "land": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "double_jump": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "wall_jump": {
+     "duration": 0.4667,
+     "loop": false,
+     "events": {}
+    },
+    "dash": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "roll": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "slide": {
+     "duration": 0.7,
+     "loop": true,
+     "events": {}
+    },
+    "charge": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "throw": {
+     "duration": 0.5333,
+     "loop": false,
+     "events": {
+      "release": 0.18
+     }
+    },
+    "throw_air": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "release": 0.22
+     }
+    },
+    "pass": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {
+      "release": 0.3
+     }
+    },
+    "feint": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "catch_stance": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "catch": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "perfect_catch": {
+     "duration": 0.7,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "hit": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "knockdown": {
+     "duration": 0.9,
+     "loop": false,
+     "events": {}
+    },
+    "getup": {
+     "duration": 0.8,
+     "loop": false,
+     "events": {}
+    },
+    "eliminated": {
+     "duration": 1.2,
+     "loop": false,
+     "events": {}
+    },
+    "stunned": {
+     "duration": 1.0,
+     "loop": true,
+     "events": {}
+    },
+    "pickup": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "steal": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "ability1": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability2": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability3": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ultimate": {
+     "duration": 1.4,
+     "loop": false,
+     "events": {
+      "cast": 0.55
+     }
+    },
+    "victory": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "defeat": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "emote": {
+     "duration": 1.8,
+     "loop": false,
+     "events": {}
+    },
+    "intro": {
+     "duration": 1.6,
+     "loop": false,
+     "events": {}
+    },
+    "blink": {
+     "duration": 0.1667,
+     "loop": false,
+     "events": {},
+     "additive": true
+    }
+   },
+   "bytes": 1526052,
+   "seconds": 4.0
+  },
+  "mika": {
+   "id": "mika",
+   "verts": 8778,
+   "faces": 8673,
+   "height": 1.6,
+   "anims": {
+    "idle": {
+     "duration": 2.0667,
+     "loop": true,
+     "events": {}
+    },
+    "run": {
+     "duration": 0.5667,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "sprint": {
+     "duration": 0.4333,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "run_back": {
+     "duration": 0.6667,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_left": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_right": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "jump": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {}
+    },
+    "fall": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "land": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "double_jump": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "wall_jump": {
+     "duration": 0.4667,
+     "loop": false,
+     "events": {}
+    },
+    "dash": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "roll": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "slide": {
+     "duration": 0.7,
+     "loop": true,
+     "events": {}
+    },
+    "charge": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "throw": {
+     "duration": 0.5333,
+     "loop": false,
+     "events": {
+      "release": 0.18
+     }
+    },
+    "throw_air": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "release": 0.22
+     }
+    },
+    "pass": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {
+      "release": 0.3
+     }
+    },
+    "feint": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "catch_stance": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "catch": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "perfect_catch": {
+     "duration": 0.7,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "hit": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "knockdown": {
+     "duration": 0.9,
+     "loop": false,
+     "events": {}
+    },
+    "getup": {
+     "duration": 0.8,
+     "loop": false,
+     "events": {}
+    },
+    "eliminated": {
+     "duration": 1.2,
+     "loop": false,
+     "events": {}
+    },
+    "stunned": {
+     "duration": 1.0,
+     "loop": true,
+     "events": {}
+    },
+    "pickup": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "steal": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "ability1": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability2": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability3": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ultimate": {
+     "duration": 1.4,
+     "loop": false,
+     "events": {
+      "cast": 0.55
+     }
+    },
+    "victory": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "defeat": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "emote": {
+     "duration": 1.8,
+     "loop": false,
+     "events": {}
+    },
+    "intro": {
+     "duration": 1.6,
+     "loop": false,
+     "events": {}
+    },
+    "blink": {
+     "duration": 0.1667,
+     "loop": false,
+     "events": {},
+     "additive": true
+    }
+   },
+   "bytes": 1452704,
+   "seconds": 3.7
+  },
+  "zen": {
+   "id": "zen",
+   "verts": 11933,
+   "faces": 11699,
+   "height": 1.78,
+   "anims": {
+    "idle": {
+     "duration": 2.3667,
+     "loop": true,
+     "events": {}
+    },
+    "run": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "sprint": {
+     "duration": 0.5,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "run_back": {
+     "duration": 0.6667,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_left": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_right": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "jump": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {}
+    },
+    "fall": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "land": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "double_jump": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "wall_jump": {
+     "duration": 0.4667,
+     "loop": false,
+     "events": {}
+    },
+    "dash": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "roll": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "slide": {
+     "duration": 0.7,
+     "loop": true,
+     "events": {}
+    },
+    "charge": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "throw": {
+     "duration": 0.5333,
+     "loop": false,
+     "events": {
+      "release": 0.18
+     }
+    },
+    "throw_air": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "release": 0.22
+     }
+    },
+    "pass": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {
+      "release": 0.3
+     }
+    },
+    "feint": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "catch_stance": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "catch": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "perfect_catch": {
+     "duration": 0.7,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "hit": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "knockdown": {
+     "duration": 0.9,
+     "loop": false,
+     "events": {}
+    },
+    "getup": {
+     "duration": 0.8,
+     "loop": false,
+     "events": {}
+    },
+    "eliminated": {
+     "duration": 1.2,
+     "loop": false,
+     "events": {}
+    },
+    "stunned": {
+     "duration": 1.0,
+     "loop": true,
+     "events": {}
+    },
+    "pickup": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "steal": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "ability1": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability2": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability3": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ultimate": {
+     "duration": 1.4,
+     "loop": false,
+     "events": {
+      "cast": 0.55
+     }
+    },
+    "victory": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "defeat": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "emote": {
+     "duration": 1.8,
+     "loop": false,
+     "events": {}
+    },
+    "intro": {
+     "duration": 1.6,
+     "loop": false,
+     "events": {}
+    },
+    "blink": {
+     "duration": 0.1667,
+     "loop": false,
+     "events": {},
+     "additive": true
+    }
+   },
+   "bytes": 1628776,
+   "seconds": 4.1
+  },
+  "oni": {
+   "id": "oni",
+   "verts": 14803,
+   "faces": 14548,
+   "height": 1.84,
+   "anims": {
+    "idle": {
+     "duration": 2.0,
+     "loop": true,
+     "events": {}
+    },
+    "run": {
+     "duration": 0.5333,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "sprint": {
+     "duration": 0.4333,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "run_back": {
+     "duration": 0.6667,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_left": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_right": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "jump": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {}
+    },
+    "fall": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "land": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "double_jump": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "wall_jump": {
+     "duration": 0.4667,
+     "loop": false,
+     "events": {}
+    },
+    "dash": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "roll": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "slide": {
+     "duration": 0.7,
+     "loop": true,
+     "events": {}
+    },
+    "charge": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "throw": {
+     "duration": 0.5333,
+     "loop": false,
+     "events": {
+      "release": 0.18
+     }
+    },
+    "throw_air": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "release": 0.22
+     }
+    },
+    "pass": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {
+      "release": 0.3
+     }
+    },
+    "feint": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "catch_stance": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "catch": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "perfect_catch": {
+     "duration": 0.7,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "hit": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "knockdown": {
+     "duration": 0.9,
+     "loop": false,
+     "events": {}
+    },
+    "getup": {
+     "duration": 0.8,
+     "loop": false,
+     "events": {}
+    },
+    "eliminated": {
+     "duration": 1.2,
+     "loop": false,
+     "events": {}
+    },
+    "stunned": {
+     "duration": 1.0,
+     "loop": true,
+     "events": {}
+    },
+    "pickup": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "steal": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "ability1": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability2": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability3": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ultimate": {
+     "duration": 1.4,
+     "loop": false,
+     "events": {
+      "cast": 0.55
+     }
+    },
+    "victory": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "defeat": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "emote": {
+     "duration": 1.8,
+     "loop": false,
+     "events": {}
+    },
+    "intro": {
+     "duration": 1.6,
+     "loop": false,
+     "events": {}
+    },
+    "blink": {
+     "duration": 0.1667,
+     "loop": false,
+     "events": {},
+     "additive": true
+    }
+   },
+   "bytes": 1814608,
+   "seconds": 4.4
+  },
+  "nami": {
+   "id": "nami",
+   "verts": 10017,
+   "faces": 9785,
+   "height": 1.7,
+   "anims": {
+    "idle": {
+     "duration": 2.1333,
+     "loop": true,
+     "events": {}
+    },
+    "run": {
+     "duration": 0.5667,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "sprint": {
+     "duration": 0.4667,
+     "loop": true,
+     "events": {
+      "footL": 0.0,
+      "footR": 0.5
+     }
+    },
+    "run_back": {
+     "duration": 0.6667,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_left": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "strafe_right": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "jump": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {}
+    },
+    "fall": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "land": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "double_jump": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "wall_jump": {
+     "duration": 0.4667,
+     "loop": false,
+     "events": {}
+    },
+    "dash": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "roll": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "slide": {
+     "duration": 0.7,
+     "loop": true,
+     "events": {}
+    },
+    "charge": {
+     "duration": 0.8,
+     "loop": true,
+     "events": {}
+    },
+    "throw": {
+     "duration": 0.5333,
+     "loop": false,
+     "events": {
+      "release": 0.18
+     }
+    },
+    "throw_air": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "release": 0.22
+     }
+    },
+    "pass": {
+     "duration": 0.4,
+     "loop": false,
+     "events": {
+      "release": 0.3
+     }
+    },
+    "feint": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {}
+    },
+    "catch_stance": {
+     "duration": 0.6,
+     "loop": true,
+     "events": {}
+    },
+    "catch": {
+     "duration": 0.5,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "perfect_catch": {
+     "duration": 0.7,
+     "loop": false,
+     "events": {
+      "contact": 0.15
+     }
+    },
+    "hit": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "knockdown": {
+     "duration": 0.9,
+     "loop": false,
+     "events": {}
+    },
+    "getup": {
+     "duration": 0.8,
+     "loop": false,
+     "events": {}
+    },
+    "eliminated": {
+     "duration": 1.2,
+     "loop": false,
+     "events": {}
+    },
+    "stunned": {
+     "duration": 1.0,
+     "loop": true,
+     "events": {}
+    },
+    "pickup": {
+     "duration": 0.3333,
+     "loop": false,
+     "events": {}
+    },
+    "steal": {
+     "duration": 0.4333,
+     "loop": false,
+     "events": {}
+    },
+    "ability1": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability2": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ability3": {
+     "duration": 0.6,
+     "loop": false,
+     "events": {
+      "cast": 0.42
+     }
+    },
+    "ultimate": {
+     "duration": 1.4,
+     "loop": false,
+     "events": {
+      "cast": 0.55
+     }
+    },
+    "victory": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "defeat": {
+     "duration": 2.4,
+     "loop": true,
+     "events": {}
+    },
+    "emote": {
+     "duration": 1.8,
+     "loop": false,
+     "events": {}
+    },
+    "intro": {
+     "duration": 1.6,
+     "loop": false,
+     "events": {}
+    },
+    "blink": {
+     "duration": 0.1667,
+     "loop": false,
+     "events": {},
+     "additive": true
+    }
+   },
+   "bytes": 1541652,
+   "seconds": 3.6
   }
  },
  "generator": "tools/asset-generation/blender/generate_characters.py",

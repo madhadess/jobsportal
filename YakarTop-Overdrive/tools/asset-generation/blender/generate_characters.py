@@ -226,6 +226,9 @@ def build_character(spec, opts):
     info = {'id': cid, 'verts': nv, 'faces': nf, 'height': skel.H, 'anims': {}}
     if not opts['noanim']:
         info['anims'] = yt_anim.build_all(arm, spec, skel)
+    if opts.get('noexport'):
+        info['arm'], info['obj'] = arm, obj
+        return info
     os.makedirs(OUT_DIR, exist_ok=True)
     path = os.path.join(OUT_DIR, f'{cid}.glb')
     bpy.ops.object.select_all(action='SELECT')

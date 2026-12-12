@@ -96,6 +96,9 @@ def build_arm(skel, s, mat='skin', scale=1.0, add=0.0, u0=0.0, u1=1.0, flare=0.0
     # u0..u1 aralığını kes
     n = len(pts)
     i0, i1 = int(round(u0 * (n - 1))), int(round(u1 * (n - 1)))
+    if i1 <= i0:
+        i1 = min(n - 1, i0 + 1)
+        i0 = i1 - 1
     pts = pts[i0:i1 + 1]
 
     def rf(u):
@@ -160,6 +163,9 @@ def build_leg(skel, s, mat='skin', scale=1.0, add=0.0, u0=0.0, u1=1.0, flare=0.0
     pts = catmull(leg_path(skel, s), 4)
     n = len(pts)
     i0, i1 = int(round(u0 * (n - 1))), int(round(u1 * (n - 1)))
+    if i1 <= i0:
+        i1 = min(n - 1, i0 + 1)
+        i0 = i1 - 1
     pts = pts[i0:i1 + 1]
 
     def rf(u):
