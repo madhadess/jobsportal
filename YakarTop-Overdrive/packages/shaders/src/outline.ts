@@ -39,6 +39,8 @@ export function createOutlineMaterial(o: OutlineOptions = {}): THREE.MeshBasicMa
         {
           #ifdef USE_SKINNING
             vec3 oN = normalize( transformedNormal );
+          #elif defined( USE_INSTANCING )
+            vec3 oN = normalize( normalMatrix * ( mat3( instanceMatrix ) * normal ) );
           #else
             vec3 oN = normalize( normalMatrix * normal );
           #endif

@@ -18,3 +18,7 @@ tests/reports/replays/
 tests/reports/net-server.log
 renders/characters/*_preview_*.png
 dump.rdb
+
+# indirilen TTS / ASR modelleri (betikle yeniden indirilir, depoya girmez)
+tools/asset-generation/audio/models/
+tools/asset-generation/audio/cache/

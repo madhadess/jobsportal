@@ -111,21 +111,26 @@ export function createShockwaveMaterial(color: THREE.ColorRepresentation = 0xfff
 }
 
 /** Kalkan / enerji kubbesi / top aurası: fresnel + altıgen desen + nabız. */
-export function createFieldMaterial(color: THREE.ColorRepresentation = 0x66ccff, hex = 1): THREE.ShaderMaterial {
+/**
+ * Enerji alanı (kalkan kubbesi, bariyer, bölge duvarı). map: 0 = küre (kubbe), 1 = düzlem (yerel xy, metre),
+ * 2 = silindir (açı × yarıçap, y). Altıgen desen her eşlemede yaklaşık 1 m hücre boyutunda kalır.
+ */
+export function createFieldMaterial(color: THREE.ColorRepresentation = 0x66ccff, hex = 1, map: 0 | 1 | 2 = 0, cell = 1): THREE.ShaderMaterial {
   return new THREE.ShaderMaterial({
     name: 'field', ...ADD, side: THREE.DoubleSide,
-    uniforms: { uColor: { value: new THREE.Color(color) }, uIntensity: { value: 1 }, uHex: { value: hex }, uHit: { value: 0 }, uTime: toonGlobals.uTime },
+    defines: { FIELD_MAP: map },
+    uniforms: { uColor: { value: new THREE.Color(color) }, uIntensity: { value: 1 }, uHex: { value: hex }, uHit: { value: 0 }, uTime: toonGlobals.uTime, uCell: { value: cell } },
     vertexShader: /* glsl */ `
-      varying vec3 vN; varying vec3 vV; varying vec3 vP;
+      varying vec3 vN; varying vec3 vV; varying vec3 vP; varying vec3 vW;
       void main() {
-        vP = position;
+        vP = position; vW = ( modelMatrix * vec4( position, 1.0 ) ).xyz;
         vec4 mv = modelViewMatrix * vec4( position, 1.0 );
         vN = normalize( normalMatrix * normal ); vV = normalize( -mv.xyz );
         gl_Position = projectionMatrix * mv;
       }`,
     fragmentShader: /* glsl */ `
-      uniform vec3 uColor; uniform float uIntensity, uHex, uHit, uTime;
-      varying vec3 vN; varying vec3 vV; varying vec3 vP;
+      uniform vec3 uColor; uniform float uIntensity, uHex, uHit, uTime, uCell;
+      varying vec3 vN; varying vec3 vV; varying vec3 vP; varying vec3 vW;
       ${NOISE_GLSL}
       float hexDist( vec2 p ) {
         p = abs( p );
@@ -140,11 +145,20 @@ export function createFieldMaterial(color: THREE.ColorRepresentation = 0x66ccff,
       void main() {
         float f = 1.0 - abs( dot( normalize( vN ), normalize( vV ) ) );
         float fres = pow( f, 2.2 );
-        vec3 n = normalize( vP );
-        vec2 uv = vec2( atan( n.z, n.x ) * 2.0, n.y * 3.0 ) * 2.5;
+        #if FIELD_MAP == 1
+          // eksene hizalı dikey düzlemler: x veya z sabittir → toplam yatay koordinat verir (dünya metresi)
+          vec2 uv = vec2( vW.x + vW.z, vW.y ) / uCell; float hy = vW.y;
+        #elif FIELD_MAP == 2
+          vec2 uv = vec2( atan( vP.z, vP.x ) * length( vP.xz ), vP.y ) / uCell; float hy = vP.y;
+        #else
+          vec3 n = normalize( vP );
+          vec2 uv = vec2( atan( n.z, n.x ) * 2.0, n.y * 3.0 ) * 2.5; float hy = n.y * 3.0;
+        #endif
         vec4 hc = hexCoord( uv );
-        float edge = smoothstep( 0.42, 0.5, hexDist( hc.xy ) ) * uHex;
-        float pulse = 0.5 + 0.5 * sin( uTime * 3.0 - n.y * 6.0 + hash12( hc.zw ) * 6.28 );
+        // ekran uzayı türeviyle kenar kalınlığı: uzakta/eğik açıda desen soluklaşır (moiré önlenir)
+        float fw = clamp( length( fwidth( uv ) ) * 1.5, 0.0, 1.0 );
+        float edge = smoothstep( 0.42 - fw * 0.1, 0.5, hexDist( hc.xy ) ) * uHex * ( 1.0 - fw );
+        float pulse = 0.5 + 0.5 * sin( uTime * 3.0 - hy * 2.0 + hash12( hc.zw ) * 6.28 );
         float a = fres * 0.9 + edge * ( 0.25 + 0.35 * pulse ) + uHit * ( 0.4 + edge );
         a *= uIntensity;
         if ( a < 0.003 ) discard;

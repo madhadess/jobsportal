@@ -159,6 +159,7 @@ export class LocalMatchTransport implements GameTransport {
   }
 
   send(type: string, msg?: unknown): void {
+    if (!this.sim || this.closed) return; // start() henüz bitmedi
     if (type === MsgC.Ping) {
       const t = (msg as { t?: number })?.t ?? 0;
       const p = this.opts.you >= 0 ? this.sim.players[this.opts.you] : null;
@@ -169,6 +170,7 @@ export class LocalMatchTransport implements GameTransport {
     }
   }
   sendInput(i: InputFrame): void {
+    if (!this.sim || this.closed) return;
     const raw = encodeInput(i);
     this.deliverToServer(() => { const inp = decodeInput(raw); if (inp && this.opts.you >= 0) this.sim.pushInput(this.opts.you, inp); });
   }

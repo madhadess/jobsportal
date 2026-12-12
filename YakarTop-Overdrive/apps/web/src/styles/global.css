@@ -1,0 +1,11 @@
+:root {
+  --bg: #070814; --bg2: #0e1024; --panel: rgba(16, 18, 40, 0.82); --panel2: rgba(26, 30, 62, 0.9);
+  --line: rgba(120, 140, 255, 0.25); --text: #eef0ff; --dim: #9aa0c8; --accent: #45f0ff; --accent2: #ff3d8a; --gold: #ffd23f;
+  --team0: #38b6ff; --team1: #ff4d5e; --ok: #5dff9a; --warn: #ffb347; --bad: #ff4d5e;
+  --font: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --display: "Arial Black", "Segoe UI Black", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; height: 100%; background: var(--bg); color: var(--text); font-family: var(--font); overflow: hidden; user-select: none; }
+.boot { position: fixed; inset: 0; display: grid; place-items: center; font: 900 italic 42px var(--display); letter-spacing: 2px; color: var(--accent); }
+button { font-family: inherit; }

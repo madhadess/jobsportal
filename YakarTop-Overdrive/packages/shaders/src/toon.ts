@@ -70,7 +70,7 @@ export interface ToonOptions {
 }
 
 export interface SurfacePattern {
-  /** 0 yok, 1 ızgara/panel, 2 taş blok, 3 metal plaka, 4 buz kristal, 5 kumaş/halı, 6 neon şerit, 7 cam */
+  /** 0 yok, 1 ızgara/panel, 2 taş blok, 3 metal plaka, 4 buz kristal, 5 kumaş/ahşap, 6 neon şerit, 7 cam, 8 lav kayası, 9 pencereler */
   type: number;
   color2: THREE.ColorRepresentation;
   lineColor: THREE.ColorRepresentation;
@@ -118,6 +118,9 @@ varying vec3 vToonWorld;
 varying vec3 vToonWorldN;
 float gToonShadow = 1.0;
 float gToonLit = 0.0;
+// 1.0 yalnızca ilk yönlü ışıkta (anahtar ışık): gölge tarafı tonu (uShade) yalnızca ondan gelir.
+// Diğer ışıklar (kenar, nokta, efekt ışıkları) sadece aydınlık tarafa ekler → cel kontrastı korunur.
+float gToonKeyW = 0.0;
 ${NOISE_GLSL}
 `;
 
@@ -177,6 +180,15 @@ vec3 surfacePattern( vec3 p, vec3 n ) {
     vec2 g = abs( fract( uv ) - 0.5 );
     line = smoothstep( 0.48, 0.495, max( g.x, g.y ) );
     mixv = 0.3;
+  } else if ( uSurf == 9 ) { // gökdelen pencereleri
+    vec2 w = uv * vec2( 1.0, 1.6 );
+    vec2 cell = floor( w );
+    vec2 f = fract( w );
+    float win = step( 0.2, f.x ) * step( f.x, 0.8 ) * step( 0.25, f.y ) * step( f.y, 0.8 );
+    float on = step( 0.55, hash12( cell + floor( uTime * 0.05 + hash12( cell ) * 3.0 ) ) );
+    glow = win * on * ( an.y > 0.6 ? 0.0 : 1.0 );
+    mixv = win * 0.5;
+    line = 0.0;
   } else if ( uSurf == 8 ) { // lav kayası (çatlaklardan parıltı)
     float v = voronoi2( uv * 0.8 );
     glow = ( 1.0 - smoothstep( 0.0, 0.07, v ) ) * ( 0.6 + 0.4 * sin( uTime * 1.7 + p.x * 0.4 ) );
@@ -195,7 +207,8 @@ void RE_Direct_Toon( const in IncidentLight directLight, const in vec3 geometryP
   float lit = smoothstep( uThreshold - uSoft, uThreshold + uSoft, ndl );
   lit *= smoothstep( 0.35, 0.65, gToonShadow );
   gToonLit = max( gToonLit, lit );
-  vec3 band = mix( uShade, vec3( 1.0 ), lit );
+  float keyW = gToonKeyW; gToonKeyW = 0.0;
+  vec3 band = mix( uShade * keyW, vec3( 1.0 ), lit );
   reflectedLight.directDiffuse += material.diffuseColor * directLight.color * band;
   #ifdef TOON_SPEC
   vec3 h = normalize( directLight.direction + geometryViewDir );
@@ -327,9 +340,12 @@ function patchedLightsBegin(): string {
   if (_patched) return _patched;
   const src = THREE.ShaderChunk.lights_fragment_begin;
   // Gölge katsayısını ışık rengine çarpmak yerine cel-bandına aktar
-  _patched = src.replace(/directLight\.color \*= \( directLight\.visible && receiveShadow \) \?/g, 'gToonShadow = ( directLight.visible && receiveShadow ) ?');
-  if (_patched === src) console.warn('[toon] lights_fragment_begin yaması uygulanamadı; gölgeler varsayılan şekilde çalışacak');
-  return _patched;
+  let out = src.replace(/directLight\.color \*= \( directLight\.visible && receiveShadow \) \?/g, 'gToonShadow = ( directLight.visible && receiveShadow ) ?');
+  out = out.replace('DirectionalLight directionalLight;', 'DirectionalLight directionalLight; gToonKeyW = 1.0;');
+  if (!out.includes('gToonKeyW = 1.0;')) console.warn('[toon] anahtar ışık yaması uygulanamadı');
+  if (out === src) console.warn('[toon] lights_fragment_begin yaması uygulanamadı; gölgeler varsayılan şekilde çalışacak');
+  _patched = out;
+  return out;
 }
 
 /** Bir toon materyalinin parametrelerini sonradan değiştirmek için. */

@@ -73,7 +73,7 @@ export const ARENAS: ArenaDef[] = [
     id: 'sky_temple', name: 'SKY TEMPLE', subtitle: 'Bulutların Üstündeki Mabet',
     lore: 'Gökyüzü manastırının bulutların üzerinde süzülen antik avlusu. Kopuk taş adalar, asma köprüler ve rüzgâr akımları savaşçıları dikey bir mücadeleye zorlar.',
     features: ['Asılı köprüler', 'Uçurumlar', 'Rüzgâr akımları', 'Zıplama platformları', 'Yüzen taş adalar'],
-    theme: { skyTop: '#3d7fe0', skyHorizon: '#ffd9b0', skyBottom: '#f6f2ff', fog: '#e9e4ff', fogDensity: 0.008, ambient: '#ffe6cc', ambientIntensity: 0.75, sun: '#fff1d6', sunIntensity: 2.0, sunDir: { x: 0.5, y: 0.9, z: -0.2 }, accent: '#ffcf5a', accent2: '#5ad1ff', floor: '#cfc6b4', floor2: '#a89c86', wall: '#d8cfbd', music: 'arena_sky', ambience: 'wind_high', weather: 'clouds' },
+    theme: { skyTop: '#3d7fe0', skyHorizon: '#ffd9b0', skyBottom: '#f6f2ff', fog: '#e2d9f5', fogDensity: 0.0045, ambient: '#ffe6cc', ambientIntensity: 0.75, sun: '#fff1d6', sunIntensity: 2.0, sunDir: { x: 0.5, y: 0.9, z: -0.2 }, accent: '#ffcf5a', accent2: '#5ad1ff', floor: '#c2b59c', floor2: '#9a8b72', wall: '#c9bda5', music: 'arena_sky', ambience: 'wind_high', weather: 'clouds' },
     enabled: true,
   },
   {
@@ -87,7 +87,7 @@ export const ARENAS: ArenaDef[] = [
     id: 'frozen_kingdom', name: 'FROZEN KINGDOM', subtitle: 'Kristal Sarayın Buz Avlusu',
     lore: 'Kuzey Kristal Hanedanı\'nın donmuş sarayı. Kaygan zeminler, buz tünelleri ve kar fırtınası arasında kırılabilir buz kütleleri taktiksel siperler sunar.',
     features: ['Kaygan zeminler', 'Buz tünelleri', 'Kırılabilir buz engelleri', 'Kar fırtınası', 'Dikey platformlar'],
-    theme: { skyTop: '#1b2a52', skyHorizon: '#9fc4ff', skyBottom: '#e6f2ff', fog: '#cfe2ff', fogDensity: 0.014, ambient: '#bcd6ff', ambientIntensity: 0.8, sun: '#e9f4ff', sunIntensity: 1.5, sunDir: { x: -0.3, y: 0.7, z: -0.5 }, accent: '#7fd8ff', accent2: '#b9a4ff', floor: '#dbe9f7', floor2: '#a9c6e6', wall: '#c4daf0', music: 'arena_frozen', ambience: 'blizzard', weather: 'snow' },
+    theme: { skyTop: '#1b2a52', skyHorizon: '#9fc4ff', skyBottom: '#e6f2ff', fog: '#a9c4ea', fogDensity: 0.0065, ambient: '#bcd6ff', ambientIntensity: 0.8, sun: '#e9f4ff', sunIntensity: 1.5, sunDir: { x: -0.3, y: 0.7, z: -0.5 }, accent: '#7fd8ff', accent2: '#b9a4ff', floor: '#c9dcf0', floor2: '#98b8de', wall: '#a8c4e6', music: 'arena_frozen', ambience: 'blizzard', weather: 'snow' },
     enabled: true,
   },
   {
