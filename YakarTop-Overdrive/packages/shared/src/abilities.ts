@@ -42,7 +42,9 @@ export interface ZoneTick {
   allyDamageMul?: number;       // içerideki müttefiklerin aldığı hasar çarpanı
 }
 
-export type EffectSpec =
+export type EffectSpec = EffectCore & { delay?: number };
+
+export type EffectCore =
   | { type: 'dash'; distance: number; ticks: number; dir?: 'move' | 'aim' | 'back'; iframes?: boolean; contactDamage?: number; contactKnockback?: number; contactStatus?: StatusSpec; endThrow?: ThrowMod }
   | { type: 'blink'; distance: number; dir?: 'move' | 'aim' | 'back' }
   | { type: 'rewind'; seconds: number }
@@ -52,7 +54,7 @@ export type EffectSpec =
   | { type: 'multi_throw'; count: number; spreadDeg: number; mod: ThrowMod; speed: number; pitchDeg?: number; fromAir?: boolean }
   | { type: 'zone'; radius: number; ticks: number; at: EffectTarget; range?: number; armTicks?: number; follow?: boolean; velocity?: number; tick: ZoneTick }
   | { type: 'wall'; width: number; height: number; thickness: number; ticks: number; hp: number; range: number }
-  | { type: 'aoe'; radius: number; at: EffectTarget; range?: number; damage: number; knockback: number; status?: StatusSpec; ballEffect?: 'push' | 'launch' | 'deflect'; crossBarrier?: boolean }
+  | { type: 'aoe'; radius: number; at: EffectTarget; range?: number; damage: number; knockback: number; status?: StatusSpec; ballEffect?: 'push' | 'launch' | 'deflect'; crossBarrier?: boolean; groundOnly?: boolean }
   | { type: 'heal'; amount: number; radius: number; selfAmount?: number }
   | { type: 'shield'; target: 'self' | 'ally_aim' | 'self_and_nearest' | 'allies'; hits: number; ticks: number; radius?: number }
   | { type: 'status_self'; status: StatusSpec }

@@ -89,7 +89,7 @@ export interface Snapshot {
   phase: Phase;
   phaseTicks: number;
   round: number;
-  score: [number, number];
+  score: number[];
   suddenDeath: boolean;
   zone: { halfX: number; minZ: number; maxZ: number; active: boolean };
   players: SnapPlayer[];
@@ -110,7 +110,7 @@ const da = (v: number) => v / 1000;
 
 export function encodeSnapshot(s: Snapshot): unknown[] {
   return [
-    s.tick, s.phase, s.phaseTicks, s.round, s.score[0], s.score[1], s.suddenDeath ? 1 : 0,
+    s.tick, s.phase, s.phaseTicks, s.round, s.score, 0, s.suddenDeath ? 1 : 0,
     [Math.round(s.zone.halfX * Q), Math.round(s.zone.minZ * Q), Math.round(s.zone.maxZ * Q), s.zone.active ? 1 : 0],
     s.players.map((p) => [
       p.idx, ...qv(p.pos), ...qv(p.vel), qa(p.yaw), qa(p.pitch), Math.round(p.hp * 10), Math.round(p.energy * 10), Math.round(p.ult * 10),
@@ -130,7 +130,7 @@ export function decodeSnapshot(a: unknown[]): Snapshot {
   const z = a[7] as number[];
   return {
     tick: a[0] as number, phase: a[1] as Phase, phaseTicks: a[2] as number, round: a[3] as number,
-    score: [a[4] as number, a[5] as number], suddenDeath: a[6] === 1,
+    score: a[4] as number[], suddenDeath: a[6] === 1,
     zone: { halfX: z[0]! / Q, minZ: z[1]! / Q, maxZ: z[2]! / Q, active: z[3] === 1 },
     players: (a[8] as number[][]).map((r) => {
       const st = r[29] as unknown as number[];

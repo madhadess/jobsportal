@@ -74,6 +74,12 @@ export type SimEvent =
   | { t: 'shield'; p: number; b: number; pos: Vec3 }
   | { t: 'bounce'; b: number; pos: Vec3; spd: number; wall: boolean; live: boolean }
   | { t: 'clash'; a: number; b: number; pos: Vec3 }
+  | { t: 'explode'; pos: Vec3; r: number; el: Element; p: number }
+  | { t: 'chain'; from: Vec3; to: Vec3; el: Element }
+  | { t: 'blink'; p: number; from: Vec3; to: Vec3 }
+  | { t: 'checkpoint'; p: number; n: number }
+  | { t: 'target'; p: number; id: number; left: number }
+  | { t: 'parkour_done'; p: number; ticks: number }
   | { t: 'dodge'; p: number; b: number }
   | { t: 'move'; p: number; m: 'dash' | 'roll' | 'slide' | 'airdash' | 'jump' | 'walljump' | 'doublejump' | 'land' }
   | { t: 'cast'; p: number; ab: string; slot: number; phase: 'start' | 'fire' | 'cancel'; pos: Vec3; dir: Vec3 }
@@ -123,7 +129,7 @@ export interface PlayerMatchStats {
 export const emptyStats = (): PlayerMatchStats => ({ throws: 0, hits: 0, catches: 0, perfectCatches: 0, passes: 0, damage: 0, damageTaken: 0, eliminations: 0, assists: 0, dodges: 0, deaths: 0, abilitiesUsed: 0, ultsUsed: 0, steals: 0, parries: 0 });
 
 export interface MatchResult {
-  matchId: string; arenaId: string; teamSize: TeamSize; kind: MatchKind; winner: number; score: [number, number];
+  matchId: string; arenaId: string; teamSize: TeamSize; kind: MatchKind; winner: number; score: number[];
   rounds: { winner: number; reason: string; ticks: number }[];
   players: MatchResultPlayer[]; durationTicks: number; startedAt: number; endedAt: number; highlights: Highlight[];
 }
